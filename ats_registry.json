@@ -7005,6 +7005,21 @@
       ],
       "status": "active"
     },
+    "ashby:junction": {
+      "ats": "ashby",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "Junction",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "Junction",
+      "sources": [
+        "yc-hiring-careers"
+      ],
+      "status": "active"
+    },
     "ashby:k-id": {
       "ats": "ashby",
       "baseline_complete": false,
@@ -12557,6 +12572,21 @@
       ],
       "status": "active"
     },
+    "ashby:speechmatics": {
+      "ats": "ashby",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "Speechmatics",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "speechmatics",
+      "sources": [
+        "simplify"
+      ],
+      "status": "active"
+    },
     "ashby:spellbrush": {
       "ats": "ashby",
       "baseline_complete": false,
@@ -15590,6 +15620,996 @@
       "promoted_until": null,
       "retry_after": null,
       "slug": "8020-consulting",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:a16z-games": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 1,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "a16z-games",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "a16z-games",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "candidate"
+    },
+    "gem:a16z-speedrun": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "a16z-speedrun",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "a16z-speedrun",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:aalis-management-consulting": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "aalis-management-consulting",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "aalis-management-consulting",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:aarden-ai": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "aarden-ai",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "aarden-ai",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:ablejobs-co": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "ablejobs-co",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "ablejobs-co",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:abstract-ventures": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "abstract-ventures",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "abstract-ventures",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:abundant": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "abundant",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "abundant",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:accel": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "accel",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "accel",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:accelera-talent": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 1,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "accelera-talent",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "accelera-talent",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "candidate"
+    },
+    "gem:acceleragp": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "acceleragp",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "acceleragp",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:accellor": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "accellor",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "accellor",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:accelos": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "accelos",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "accelos",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:accesskeypot-com": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "accesskeypot-com",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "accesskeypot-com",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:acelasolutions": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "acelasolutions",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "acelasolutions",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:acely": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "acely",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "acely",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:achedin-in": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "achedin-in",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "achedin-in",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:acre": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "acre",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "acre",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:adaptional-ai": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "adaptional-ai",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "adaptional-ai",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:adaptiq-co": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "adaptiq-co",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "adaptiq-co",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:adaptive-talent": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "adaptive-talent",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "adaptive-talent",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:adfairy": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "adfairy",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "adfairy",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:advancelevelllc-com": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "advancelevelllc-com",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "advancelevelllc-com",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:advenio-people": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "advenio-people",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "advenio-people",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:advisorey-com": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "advisorey-com",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "advisorey-com",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:aeropay": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "aeropay",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "aeropay",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:afori": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "afori",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "afori",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:afterquery": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "afterquery",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "afterquery",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:agenta-ai": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "agenta-ai",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "agenta-ai",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:agentio": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "agentio",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "agentio",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:agentnoon": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "agentnoon",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "agentnoon",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:agora": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "agora",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "agora",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:agorafinance-xyz": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 1,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "agorafinance-xyz",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "agorafinance-xyz",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "candidate"
+    },
+    "gem:ai-talent-flow": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "ai-talent-flow",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "ai-talent-flow",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:aidemocracyfoundation-org": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "aidemocracyfoundation-org",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "aidemocracyfoundation-org",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:aionex-xyz": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "aionex-xyz",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "aionex-xyz",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:aiphrodite-ai": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "aiphrodite-ai",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "aiphrodite-ai",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:air-labs-inc-": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "air-labs-inc-",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "air-labs-inc-",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:airbase": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "airbase",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "airbase",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:airbaseteam-com": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "airbaseteam-com",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "airbaseteam-com",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:airframe": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "airframe",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "airframe",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:airsignal-com": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "airsignal-com",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "airsignal-com",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:airtable-ats": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "airtable-ats",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "airtable-ats",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:airvet-com": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "airvet-com",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "airvet-com",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:aisle3agency-com": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "aisle3agency-com",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "aisle3agency-com",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:alaika-advisory-com": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "alaika-advisory-com",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "alaika-advisory-com",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:albacore": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "albacore",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "albacore",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:aldara": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "aldara",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "aldara",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:alden-health": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "alden-health",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "alden-health",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:alex-and-ani": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "alex-and-ani",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "alex-and-ani",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:align-builders": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "align-builders",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "align-builders",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:aligning-talent-consultants": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "aligning-talent-consultants",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "aligning-talent-consultants",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:alinia-ai": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "alinia-ai",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "alinia-ai",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:alitheon": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "alitheon",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "alitheon",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:alleviatehealth-care": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "alleviatehealth-care",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "alleviatehealth-care",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:alljoined-com": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "alljoined-com",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "alljoined-com",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:alluxio-com": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "alluxio-com",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "alluxio-com",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:alpacahealth-io": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "alpacahealth-io",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "alpacahealth-io",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:alphaprobusiness-com": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "alphaprobusiness-com",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "alphaprobusiness-com",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:alpharun": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "alpharun",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "alpharun",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:alquistrobotics-com": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "alquistrobotics-com",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "alquistrobotics-com",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:altara": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "altara",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "altara",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:altara-co": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 1,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "altara-co",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "altara-co",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "candidate"
+    },
+    "gem:amae-health": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "amae-health",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "amae-health",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:ambassador-recruiting-services": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "ambassador-recruiting-services",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "ambassador-recruiting-services",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:ampz-energy": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "ampz-energy",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "ampz-energy",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
+    "gem:amya-agency": {
+      "ats": "gem",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "amya-agency",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "amya-agency",
       "sources": [
         "wayback-cdx"
       ],
@@ -21008,12 +22028,12 @@
     "gem:janie-ai": {
       "ats": "gem",
       "baseline_complete": false,
-      "failure_count": 3,
+      "failure_count": 4,
       "feed": "general",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-11-28",
       "name": "janie-ai",
       "promoted_until": null,
-      "retry_after": "2026-11-28",
+      "retry_after": "2026-12-28",
       "slug": "janie-ai",
       "sources": [
         "wayback-cdx"
@@ -21145,12 +22165,12 @@
     "gem:joinaeonic-com": {
       "ats": "gem",
       "baseline_complete": false,
-      "failure_count": 3,
+      "failure_count": 4,
       "feed": "general",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-11-28",
       "name": "joinaeonic-com",
       "promoted_until": null,
-      "retry_after": "2026-11-28",
+      "retry_after": "2026-12-28",
       "slug": "joinaeonic-com",
       "sources": [
         "wayback-cdx"
@@ -21207,12 +22227,12 @@
     "gem:joinformal-com": {
       "ats": "gem",
       "baseline_complete": false,
-      "failure_count": 3,
+      "failure_count": 4,
       "feed": "general",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-11-28",
       "name": "joinformal-com",
       "promoted_until": null,
-      "retry_after": "2026-11-28",
+      "retry_after": "2026-12-28",
       "slug": "joinformal-com",
       "sources": [
         "wayback-cdx"
@@ -29978,6 +30998,21 @@
       ],
       "status": "active"
     },
+    "greenhouse:abacusfinancegroup": {
+      "ats": "greenhouse",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "abacusfinancegroup",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "abacusfinancegroup",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
     "greenhouse:abacusinsights": {
       "ats": "greenhouse",
       "baseline_complete": true,
@@ -33333,12 +34368,12 @@
     "greenhouse:cti": {
       "ats": "greenhouse",
       "baseline_complete": false,
-      "failure_count": 5,
+      "failure_count": 6,
       "feed": "general",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-11-28",
       "name": "CTI",
       "promoted_until": null,
-      "retry_after": "2026-11-28",
+      "retry_after": "2026-12-28",
       "slug": "cti",
       "sources": [
         "simplify"
@@ -57877,6 +58912,21 @@
       "status": "active",
       "url": "https://bcbsla.wd1.myworkdayjobs.com/wday/cxs/bcbsla/external/jobs"
     },
+    "workday:https://bcbsma.wd5.myworkdayjobs.com/wday/cxs/bcbsma/bcbsma/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "Blue Cross Blue Shield of Massachusetts",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://bcbsma.wd5.myworkdayjobs.com/wday/cxs/bcbsma/bcbsma/jobs"
+    },
     "workday:https://bcbsnc.wd5.myworkdayjobs.com/wday/cxs/bcbsnc/bcbsnc/jobs": {
       "ats": "workday",
       "baseline_complete": true,
@@ -58594,6 +59644,21 @@
       ],
       "status": "active",
       "url": "https://bpinternational.wd3.myworkdayjobs.com/wday/cxs/bpinternational/bpPrivateExternalCareersSite/jobs"
+    },
+    "workday:https://bracco.wd103.myworkdayjobs.com/wday/cxs/bracco/braccocareers/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "Bracco",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://bracco.wd103.myworkdayjobs.com/wday/cxs/bracco/braccocareers/jobs"
     },
     "workday:https://brambles.wd5.myworkdayjobs.com/wday/cxs/brambles/brambles_careers/jobs": {
       "ats": "workday",
@@ -60324,6 +61389,21 @@
       "status": "active",
       "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/wday/cxs/clearwateranalytics/Clearwater_Analytics_Careers/jobs"
     },
+    "workday:https://clemson.wd12.myworkdayjobs.com/wday/cxs/clemson/clemson_careers/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "Clemson University",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://clemson.wd12.myworkdayjobs.com/wday/cxs/clemson/Clemson_Careers/jobs"
+    },
     "workday:https://cliftonlarsonallen.wd1.myworkdayjobs.com/wday/cxs/cliftonlarsonallen/cla/jobs": {
       "ats": "workday",
       "baseline_complete": false,
@@ -62007,6 +63087,22 @@
       "status": "active",
       "url": "https://drivetime.wd1.myworkdayjobs.com/wday/cxs/drivetime/DriveTime/jobs"
     },
+    "workday:https://dssmith.wd3.myworkdayjobs.com/wday/cxs/dssmith/careers/jobs": {
+      "ats": "workday",
+      "baseline_complete": true,
+      "failure_count": 0,
+      "feed": "general",
+      "last_success": "2026-11-28",
+      "last_verified": "2026-11-28",
+      "name": "DS Smith",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://dssmith.wd3.myworkdayjobs.com/wday/cxs/dssmith/careers/jobs"
+    },
     "workday:https://dssmith.wd3.myworkdayjobs.com/wday/cxs/dssmith/dss_internal/jobs": {
       "ats": "workday",
       "baseline_complete": true,
@@ -62028,7 +63124,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-15",
       "name": "Daimler Truck",
       "promoted_until": null,
@@ -62060,7 +63156,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-09-03",
       "name": "DuBois Chemicals",
       "promoted_until": null,
@@ -62124,10 +63220,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-28",
       "name": "Dyson",
-      "promoted_until": "2027-02-19",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -62140,10 +63236,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-18",
       "name": "Early Warning",
-      "promoted_until": null,
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -62188,7 +63284,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-14",
       "name": "Ensign-Bickford Aerospace & Defense Company",
       "promoted_until": null,
@@ -62204,7 +63300,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-28",
       "name": "Ensign-Bickford Industries",
       "promoted_until": null,
@@ -62220,10 +63316,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-28",
       "name": "Echo Global Logistics",
-      "promoted_until": "2027-02-19",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -62236,10 +63332,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-15",
       "name": "Ecolab",
-      "promoted_until": "2027-02-19",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -62284,10 +63380,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-18",
       "name": "Edwards Lifesciences",
-      "promoted_until": "2027-02-19",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -62364,10 +63460,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-18",
       "name": "CareBridge",
-      "promoted_until": "2027-02-19",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -62508,10 +63604,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-28",
       "name": "Sompo International Holdings",
-      "promoted_until": "2027-02-19",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -62524,7 +63620,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-18",
       "name": "ENOVIS",
       "promoted_until": null,
@@ -62636,7 +63732,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-14",
       "name": "Equifax",
       "promoted_until": "2027-02-19",
@@ -62652,10 +63748,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-15",
       "name": "Equifax",
-      "promoted_until": "2027-02-19",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -62668,7 +63764,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-18",
       "name": "Equinix",
       "promoted_until": "2027-01-05",
@@ -62764,10 +63860,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-09-23",
       "name": "Essex",
-      "promoted_until": "2027-02-19",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -62796,7 +63892,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-13",
       "name": "Etsy",
       "promoted_until": "2027-02-19",
@@ -62891,7 +63987,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-28",
       "name": "Evolent",
       "promoted_until": null,
@@ -62939,7 +64035,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-28",
       "name": "Exelixis",
       "promoted_until": null,
@@ -62971,7 +64067,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-14",
       "name": "Expedia Group",
       "promoted_until": "2027-01-05",
@@ -62987,10 +64083,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-18",
       "name": "Extra Space Storage",
-      "promoted_until": "2027-02-19",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -63003,7 +64099,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-13",
       "name": "FactSet",
       "promoted_until": "2027-01-05",
@@ -63019,10 +64115,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-15",
       "name": "Faith Technologies",
-      "promoted_until": "2027-02-19",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -63115,10 +64211,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-18",
       "name": "Ferguson",
-      "promoted_until": "2027-02-19",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -63179,7 +64275,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-15",
       "name": "F5",
       "promoted_until": null,
@@ -63258,7 +64354,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-18",
       "name": "Fifth Third Bank",
       "promoted_until": null,
@@ -63274,7 +64370,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-28",
       "name": "Fidelity International",
       "promoted_until": null,
@@ -63370,7 +64466,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-13",
       "name": "Fidelity National Information Services",
       "promoted_until": "2027-01-05",
@@ -63386,7 +64482,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-13",
       "name": "Fiserv",
       "promoted_until": "2027-01-06",
@@ -63402,7 +64498,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-10-23",
       "name": "Flexera",
       "promoted_until": null,
@@ -63435,7 +64531,7 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-09-22",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-13",
       "name": "Teledyne",
       "promoted_until": "2026-12-28",
@@ -63499,7 +64595,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-28",
       "name": "Flutter",
       "promoted_until": null,
@@ -63547,7 +64643,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-15",
       "name": "Fidelity Investments",
       "promoted_until": "2026-12-31",
@@ -63612,7 +64708,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-11-14",
       "name": "Fort Bend County",
       "promoted_until": null,
@@ -63628,7 +64724,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-13",
       "name": "Four Seasons",
       "promoted_until": "2026-12-27",
@@ -63645,10 +64741,10 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-09-21",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-14",
       "name": "FOX",
-      "promoted_until": "2027-02-19",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -63661,7 +64757,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-28",
       "name": "FOX",
       "promoted_until": "2027-01-06",
@@ -63834,7 +64930,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-11-21",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-28",
       "name": "Great American Insurance Company",
       "promoted_until": null,
@@ -63864,13 +64960,13 @@
     "workday:https://gapinc.wd1.myworkdayjobs.com/wday/cxs/gapinc/gapinc/jobs": {
       "ats": "workday",
       "baseline_complete": true,
-      "failure_count": 1,
+      "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-11-21",
-      "last_success": "2026-10-08",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-18",
       "name": "GAP",
-      "promoted_until": "2027-01-05",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -63979,7 +65075,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-08",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-13",
       "name": "GE Healthcare",
       "promoted_until": "2027-01-05",
@@ -63995,10 +65091,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-08",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-18",
       "name": "Geico",
-      "promoted_until": "2027-01-05",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -64043,10 +65139,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-08",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-18",
       "name": "Generac",
-      "promoted_until": "2027-01-06",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -64090,7 +65186,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-13",
       "name": "Genuine Parts Company",
       "promoted_until": "2027-01-07",
@@ -64138,7 +65234,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-09-26",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-13",
       "name": "Georgetown University",
       "promoted_until": null,
@@ -64170,7 +65266,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-15",
       "name": "GE Vernova",
       "promoted_until": "2027-01-07",
@@ -64186,7 +65282,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-09-26",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-18",
       "name": "Bank of America",
       "promoted_until": null,
@@ -64202,10 +65298,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-15",
       "name": "Bank of America",
-      "promoted_until": "2027-01-07",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -64281,10 +65377,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-13",
       "name": "GlobalFoundries",
-      "promoted_until": "2027-01-07",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -64297,7 +65393,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-09-26",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-15",
       "name": "RTX",
       "promoted_until": null,
@@ -64330,7 +65426,7 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-09-19",
-      "last_success": "2026-09-26",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-14",
       "name": "Globus Medical",
       "promoted_until": null,
@@ -64409,10 +65505,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-19",
       "name": "Goodwin",
-      "promoted_until": "2027-01-07",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -64441,10 +65537,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-18",
       "name": "Graco",
-      "promoted_until": "2027-01-07",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -64490,7 +65586,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-09-26",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-15",
       "name": "G-Research",
       "promoted_until": null,
@@ -64506,7 +65602,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-09-26",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-28",
       "name": "Greystar Worldwide",
       "promoted_until": null,
@@ -64522,7 +65618,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-15",
       "name": "GSK",
       "promoted_until": "2027-01-02",
@@ -64745,7 +65841,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-09-26",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-18",
       "name": "Hamilton Lane",
       "promoted_until": null,
@@ -64889,10 +65985,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-19",
       "name": "HCSC",
-      "promoted_until": "2026-12-28",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -64905,10 +66001,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-28",
       "name": "HD Supply",
-      "promoted_until": "2027-01-07",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -64937,10 +66033,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-14",
       "name": "Healthfirst",
-      "promoted_until": "2027-01-07",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -65001,10 +66097,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-19",
       "name": "Kraft Heinz",
-      "promoted_until": "2027-01-07",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -65064,7 +66160,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-09-26",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-19",
       "name": "Howard Hughes Medical Institute (HHMI)",
       "promoted_until": null,
@@ -65113,10 +66209,10 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-10-02",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-19",
       "name": "Hitachi",
-      "promoted_until": "2027-01-07",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -65161,10 +66257,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-19",
       "name": "HNTB",
-      "promoted_until": "2027-01-07",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -65224,7 +66320,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-09-26",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-19",
       "name": "Holman",
       "promoted_until": null,
@@ -65256,10 +66352,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-15",
       "name": "Horizon media",
-      "promoted_until": "2027-01-07",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -65304,7 +66400,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-15",
       "name": "Hewlett Packard (HP)",
       "promoted_until": "2027-01-07",
@@ -65320,10 +66416,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-15",
       "name": "Hewlett Packard Enterprise",
-      "promoted_until": "2027-01-07",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -65337,10 +66433,10 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-08-25",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-13",
       "name": "Hewlett Packard Enterprise",
-      "promoted_until": "2027-01-07",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -65402,10 +66498,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-19",
       "name": "Hospital for Special Surgery (HSS)",
-      "promoted_until": "2027-01-07",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -65418,10 +66514,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-09",
+      "last_success": "2026-11-28",
       "last_verified": "2026-08-28",
       "name": "HUB International",
-      "promoted_until": "2027-01-07",
+      "promoted_until": "2027-02-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -65432,8 +66528,9 @@
     "workday:https://humana.wd5.myworkdayjobs.com/wday/cxs/humana/centerwell_external_career_site/jobs": {
       "ats": "workday",
       "baseline_complete": true,
-      "failure_count": 0,
+      "failure_count": 1,
       "feed": "general",
+      "last_failure": "2026-11-28",
       "last_success": "2026-10-03",
       "last_verified": "2026-08-28",
       "name": "CenterWell",
@@ -67957,6 +69054,21 @@
       "status": "active",
       "url": "https://lvvwd.wd1.myworkdayjobs.com/wday/cxs/lvvwd/lvvwdwaterjobs/jobs"
     },
+    "workday:https://lyreco.wd3.myworkdayjobs.com/wday/cxs/lyreco/lyreco_careers/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "Lyreco",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://lyreco.wd3.myworkdayjobs.com/wday/cxs/lyreco/Lyreco_Careers/jobs"
+    },
     "workday:https://lyten.wd503.myworkdayjobs.com/wday/cxs/lyten/lyten_external_career_site/jobs": {
       "ats": "workday",
       "baseline_complete": true,
@@ -68228,6 +69340,21 @@
       ],
       "status": "active",
       "url": "https://masco.wd1.myworkdayjobs.com/wday/cxs/masco/Masco/jobs"
+    },
+    "workday:https://masseyservices.wd5.myworkdayjobs.com/wday/cxs/masseyservices/masseyservices/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "Massey Services",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://masseyservices.wd5.myworkdayjobs.com/wday/cxs/masseyservices/masseyservices/jobs"
     },
     "workday:https://massgeneralbrigham.wd1.myworkdayjobs.com/wday/cxs/massgeneralbrigham/mgbexternal/jobs": {
       "ats": "workday",
@@ -72704,6 +73831,21 @@
       "status": "active",
       "url": "https://restauranttechnologies.wd5.myworkdayjobs.com/wday/cxs/restauranttechnologies/RT/jobs"
     },
+    "workday:https://resurgent.wd1.myworkdayjobs.com/wday/cxs/resurgent/resurgent/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "Resurgent Capital Services",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://resurgent.wd1.myworkdayjobs.com/wday/cxs/resurgent/resurgent/jobs"
+    },
     "workday:https://revantage.wd1.myworkdayjobs.com/wday/cxs/revantage/revantage/jobs": {
       "ats": "workday",
       "baseline_complete": true,
@@ -75885,6 +77027,21 @@
       "status": "active",
       "url": "https://trimedx.wd1.myworkdayjobs.com/wday/cxs/trimedx/TMX/jobs"
     },
+    "workday:https://trinzic.wd115.myworkdayjobs.com/wday/cxs/trinzic/trinzic_careers/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "Trinzic",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://trinzic.wd115.myworkdayjobs.com/wday/cxs/trinzic/Trinzic_Careers/jobs"
+    },
     "workday:https://triumf.wd10.myworkdayjobs.com/wday/cxs/triumf/careers-at-triumf-job-postings/jobs": {
       "ats": "workday",
       "baseline_complete": false,
@@ -76591,6 +77748,21 @@
       "status": "active",
       "url": "https://upenn.wd1.myworkdayjobs.com/wday/cxs/upenn/careers-at-penn/jobs"
     },
+    "workday:https://upenn.wd1.myworkdayjobs.com/wday/cxs/upenn/psom/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "University of Pennsylvania",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://upenn.wd1.myworkdayjobs.com/wday/cxs/upenn/PSOM/jobs"
+    },
     "workday:https://usaa.wd1.myworkdayjobs.com/wday/cxs/usaa/usaajobswd/jobs": {
       "ats": "workday",
       "baseline_complete": false,
@@ -76842,6 +78014,21 @@
       ],
       "status": "active",
       "url": "https://vantagedc.wd1.myworkdayjobs.com/wday/cxs/vantagedc/Vantage/jobs"
+    },
+    "workday:https://vantiva.wd103.myworkdayjobs.com/wday/cxs/vantiva/vantiva/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-11-28",
+      "name": "Vantiva",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://vantiva.wd103.myworkdayjobs.com/wday/cxs/vantiva/vantiva/jobs"
     },
     "workday:https://vantive.wd108.myworkdayjobs.com/wday/cxs/vantive/vantive/jobs": {
       "ats": "workday",
@@ -78173,7 +79360,7 @@
   },
   "cursors": {
     "candidates": 545,
-    "discovery_prefix": 0,
+    "discovery_prefix": 1,
     "shards": {
       "0": 675,
       "1": 1010,
@@ -78181,9 +79368,9 @@
       "3": 1002,
       "4": 1088,
       "5": 1076,
-      "6": 772
+      "6": 844
     },
-    "yc_companies": 279
+    "yc_companies": 282
   },
   "schema_version": 1
 }
