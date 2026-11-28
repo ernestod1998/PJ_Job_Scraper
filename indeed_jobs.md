@@ -1,63 +1,57 @@
 # 🟦 Indeed — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-11-28 09:23 UTC*
+*Last updated: 2026-11-28 21:52 UTC*
 
-**12 new role(s)** since last run · 31 total in last 24h
+**11 new role(s)** since last run · 22 total in last 24h
 
-### [Program Coordinator](https://www.indeed.com/viewjob?jk=436e9da25a5071d4) — Safe Haven Detox
+### [Public Relations Coordinator](https://www.indeed.com/viewjob?jk=593e4ddd47252bcf) — Fabric Media
 - 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $40k–$64k/yr
+- 💰 **Salary:** $2000–$5000/mo
 - 🕒 **Posted:** 2026-11-28
 
-### [Entry Level Business Sales Representative](https://www.indeed.com/viewjob?jk=8ac7bc8b057714d1) — Connect LA
-- 📍 **Location:** Cerritos, CA, USA
-- 💰 **Salary:** $62k–$78k/yr
-- 🕒 **Posted:** 2026-11-28
-
-### [Home Care Marketing & Business Development Representative](https://www.indeed.com/viewjob?jk=69859f926bf80cf1) — Pacific Home Care Services
-- 📍 **Location:** Woodland Hills, CA, USA
-- 💰 **Salary:** $20–$25/hr
-- 🕒 **Posted:** 2026-11-28
-
-### [Operations Coordinator - Beverly Hills, CA](https://www.indeed.com/viewjob?jk=bd372ad3f17e3210) — Tiffany & Co.
-- 📍 **Location:** Beverly Hills, CA, USA
-- 💰 **Salary:** $26.35–$35.65/hr
-- 🕒 **Posted:** 2026-11-27
-
-### [Clinical Operations & Business Development Coordinator (LVN)](https://www.indeed.com/viewjob?jk=b975c4afb45171c5) — Harmonia Home Health
-- 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $73k–$77k/yr
-- 🕒 **Posted:** 2026-11-27
-
-### [Entry Level Business Sales Representative](https://www.indeed.com/viewjob?jk=ae1304ae39b5799e) — Connect LA
-- 📍 **Location:** Cerritos, CA, USA
-- 💰 **Salary:** $62k–$78k/yr
-- 🕒 **Posted:** 2026-11-28
-
-### [Assistant Project Manager](https://www.indeed.com/viewjob?jk=76b3a5ce6fa328a0) — EPD Solutions, Inc
-- 📍 **Location:** Irvine, CA, USA
-- 💰 **Salary:** $94k–$105k/yr
-- 🕒 **Posted:** 2026-11-27
-
-### [Booking Assistant/ Event coordinator Sales](https://www.indeed.com/viewjob?jk=fb3d94d8d7beb0f3) — Homestead Bowl
-- 📍 **Location:** Cupertino, CA, USA
-- 💰 **Salary:** $20–$25/hr
-- 🕒 **Posted:** 2026-11-27
-
-### [Implementation Specialist – Healthcare Software](https://www.indeed.com/viewjob?jk=dbaee1972951f146) — Premier Global Links
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $130k–$204k/yr
-- 🕒 **Posted:** 2026-11-28
-
-### [Construction Sales Representative – Commission Based](https://www.indeed.com/viewjob?jk=5ac1bd41e1befb9d) — Astare construction llc
-- 📍 **Location:** San Francisco Bay Area, CA, USA
-- 🕒 **Posted:** 2026-11-28
-
-### [Administrative Coordinator **Rehab Medicine/Manhattan**](https://www.indeed.com/viewjob?jk=d8bc3acaac98ea5c) — NYU Langone Health
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $66k–$92k/yr
-- 🕒 **Posted:** 2026-11-28
-
-### [Outside Sales Representative](https://www.indeed.com/viewjob?jk=ceec893ba4dd560d) — BlockRock South LLC
-- 📍 **Location:** Chicago, IL, USA
+### [Social Media Manager](https://www.indeed.com/viewjob?jk=84796134acd269fd) — Gaspullz
+- 📍 **Location:** Burbank, CA, USA
 - 💰 **Salary:** $40k–$100k/yr
-- 🕒 **Posted:** 2026-11-27
+- 🕒 **Posted:** 2026-11-28
+
+### [Entry Level Sales and Marketing Assistant](https://www.indeed.com/viewjob?jk=427d22dddda316d5) — Reacao Inc
+- 📍 **Location:** Long Beach, CA, USA
+- 💰 **Salary:** $700–$1200/wk
+- 🕒 **Posted:** 2026-11-28
+
+### [Part-time Client Services Coordinator/ Admin. Assistant for small tax/ investment advisory firm](https://www.indeed.com/viewjob?jk=935fad31edbf4a98) — Allied Tax Planners
+- 📍 **Location:** Dublin, CA, USA
+- 💰 **Salary:** $27/hr
+- 🕒 **Posted:** 2026-11-28
+
+### [Digital Marketing Executive OPEN](https://www.indeed.com/viewjob?jk=491d05bf804dd4ee) — Aryson Technologies
+- 📍 **Location:** San Jose, CA, USA
+- 🕒 **Posted:** 2026-11-28
+
+### [Green Infrastructure Program Coordinator](https://www.indeed.com/viewjob?jk=8c81d7f680df291c) — New York City Department of Environmental Protection
+- 📍 **Location:** Manhattan, NY, USA
+- 💰 **Salary:** $63k–$72k/yr
+- 🕒 **Posted:** 2026-11-28
+
+### [COMMUNITY COORDINATOR](https://www.indeed.com/viewjob?jk=b716a8a0d917814e) — FIRE DEPARTMENT
+- 📍 **Location:** Brooklyn, NY, USA
+- 💰 **Salary:** $63k–$95k/yr
+- 🕒 **Posted:** 2026-11-28
+
+### [Administrative Coordinator](https://www.indeed.com/viewjob?jk=632429deb352e3e3) — Department of Finance
+- 📍 **Location:** Manhattan, NY, USA
+- 💰 **Salary:** $63k–$72k/yr
+- 🕒 **Posted:** 2026-11-28
+
+### [Marketing Coordinator](https://www.indeed.com/viewjob?jk=12b8988c6f98fd90) — Papercliff Co.
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $52k–$63k/yr
+- 🕒 **Posted:** 2026-11-28
+
+### [Marketing Coordinator](https://www.indeed.com/viewjob?jk=d978e847f768f2b1) — Lumenflex Co.
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $52k–$63k/yr
+- 🕒 **Posted:** 2026-11-28
+
+### [Industrial Machine Inside Sales](https://www.indeed.com/viewjob?jk=d7da92f9a0990150) — Metal-Tech Off Road
+- 📍 **Location:** Suwanee, GA, USA
+- 🕒 **Posted:** 2026-11-28
