@@ -1,92 +1,76 @@
 # 🔥 LinkedIn — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-11-28 09:30 UTC*
+*Last updated: 2026-11-28 21:42 UTC*
 
-**21 new role(s)** since last run · 33 total in last 4h
+**18 new role(s)** since last run · 18 total in last 4h
 
-### [Executive Assistant](https://www.linkedin.com/jobs/view/4488467959/) — Universal Music Group
-- 📍 **Location:** Santa Monica, CA
-- 🕒 **Posted:** 2026-11-28
-
-### [Outside Sales Representative](https://www.linkedin.com/jobs/view/4488451578/) — Spectrum
-- 📍 **Location:** El Segundo, CA
-- 💰 **Salary:** $33,200.00/yr - $66,000.00/yr
-- 🕒 **Posted:** 2026-11-28
-
-### [Virtual Sales Representative - Sleep - Remote](https://www.linkedin.com/jobs/view/4470046486/) — EVERSANA
+### [Collections/Client Relations Coordinator](https://www.linkedin.com/jobs/view/4413100680/) — Fox Rothschild
 - 📍 **Location:** Los Angeles, CA
-- 💰 **Salary:** $95,000.00/yr - $115,000.00/yr
 - 🕒 **Posted:** 2026-11-28
 
-### [Seasonal Part-Time RedZone Production Assistant](https://www.linkedin.com/jobs/view/4477725809/) — National Football League (NFL)
-- 📍 **Location:** Inglewood, CA
+### [Executive Assistant](https://www.linkedin.com/jobs/view/4471654872/) — ektello
+- 📍 **Location:** El Segundo, CA
 - 🕒 **Posted:** 2026-11-28
 
-### [Executive Search Program Coordinator (Contract)](https://www.linkedin.com/jobs/view/4469663839/) — Micron Technology
+### [Client Services Representative](https://www.linkedin.com/jobs/view/4486275005/) — NVA General Practice
+- 📍 **Location:** Vacaville, CA
+- 🕒 **Posted:** 2026-11-28
+
+### [Client Services Representative](https://www.linkedin.com/jobs/view/4470192222/) — NVA General Practice
+- 📍 **Location:** Pleasanton, CA
+- 🕒 **Posted:** 2026-11-28
+
+### [1031 Exchange Sales Representative](https://www.linkedin.com/jobs/view/4471641150/) — First American
 - 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-11-28
 
-### [Administrative Coordinator](https://www.linkedin.com/jobs/view/4487365458/) — Gilead Sciences
-- 📍 **Location:** San Francisco Bay Area
+### [Green Infrastructure Program Coordinator](https://www.linkedin.com/jobs/view/4494254580/) — NYC Department of Environmental Protection (NYC DEP)
+- 📍 **Location:** Manhattan, NY
 - 🕒 **Posted:** 2026-11-28
 
-### [Public Relations and Marketing Manager](https://www.linkedin.com/jobs/view/4453065266/) — Four Seasons
-- 📍 **Location:** East Palo Alto, CA
-- 🕒 **Posted:** 2026-11-28
-
-### [Revenue Enablement Readiness Manager - SDR](https://www.linkedin.com/jobs/view/4488486617/) — Atlassian
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-11-28
-
-### [Specialty Sales Representative](https://www.linkedin.com/jobs/view/4480179710/) — Inizio Engage
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-11-28
-
-### [Specialty Sales Representative](https://www.linkedin.com/jobs/view/4480187491/) — Inizio Engage
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-11-28
-
-### [Analyst, US Client Services](https://www.linkedin.com/jobs/view/4477099920/) — Ares Management
+### [IT Project Specialist](https://www.linkedin.com/jobs/view/4494259408/) — NYC Department of Environmental Protection (NYC DEP)
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-11-28
 
-### [Advanced Advertising Account Manager](https://www.linkedin.com/jobs/view/4488135986/) — Spectrum Reach
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $73,200.00/yr - $140,600.00/yr
+### [Administrative Coordinator](https://www.linkedin.com/jobs/view/4494247897/) — NYC Department of Finance
+- 📍 **Location:** Manhattan, NY
 - 🕒 **Posted:** 2026-11-28
 
-### [Specialty Sales Representative](https://www.linkedin.com/jobs/view/4480187490/) — Inizio Engage
-- 📍 **Location:** Newark, NJ
-- 🕒 **Posted:** 2026-11-28
-
-### [Specialty Sales Representative](https://www.linkedin.com/jobs/view/4480178735/) — Inizio Engage
+### [Executive Assistant](https://www.linkedin.com/jobs/view/4249445432/) — Arrow Search Partners
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-11-28
 
-### [Pharma Key Account Management & B2B Strategy Consultant](https://www.linkedin.com/jobs/view/4444169532/) — ZS
+### [Production Coordinator - 411765](https://www.linkedin.com/jobs/view/4488425563/) — Atrium
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-11-28
 
-### [HR Operations Associate](https://www.linkedin.com/jobs/view/4487368415/) — Sompo
-- 📍 **Location:** Alpharetta, GA
+### [Client Account Manager](https://www.linkedin.com/jobs/view/4496051232/) — Done Right Hood & Fire Safety
+- 📍 **Location:** Brooklyn, NY
 - 🕒 **Posted:** 2026-11-28
 
-### [Account Manager](https://www.linkedin.com/jobs/view/4494226040/) — Brilyon Ventures
+### [Executive Assistant, CEO](https://www.linkedin.com/jobs/view/4487368266/) — Pindrop
 - 📍 **Location:** Atlanta, GA
 - 🕒 **Posted:** 2026-11-28
 
-### [Specialty Sales Representative](https://www.linkedin.com/jobs/view/4480192348/) — Inizio Engage
+### [Business Development Representative - Fuel Sales](https://www.linkedin.com/jobs/view/4469780951/) — RTS
 - 📍 **Location:** Atlanta, GA
 - 🕒 **Posted:** 2026-11-28
 
-### [Virtual Sales Representative - Sleep - Remote](https://www.linkedin.com/jobs/view/4470062070/) — EVERSANA
+### [Womens Health Sales Representative](https://www.linkedin.com/jobs/view/4480133597/) — Syneos Health Commercial Solutions
 - 📍 **Location:** Atlanta, GA
-- 💰 **Salary:** $95,000.00/yr - $115,000.00/yr
 - 🕒 **Posted:** 2026-11-28
 
-### [Clinical Sales Representative](https://www.linkedin.com/jobs/view/4488480025/) — Intuitive
+### [Integrated Marketing Associate](https://www.linkedin.com/jobs/view/4487367154/) — Infobip
 - 📍 **Location:** Chicago, IL
 - 🕒 **Posted:** 2026-11-28
 
-### [Legal Operations Specialist (Remote)](https://www.linkedin.com/jobs/view/4486288177/) — Axiom
-- 📍 **Location:** Chicago, IL
+### [Customer Experience Specialist (Full Time)](https://www.linkedin.com/jobs/view/4496045408/) — Shared Imaging, LLC
+- 📍 **Location:** Downers Grove, IL
+- 🕒 **Posted:** 2026-11-28
+
+### [Customer Experience Specialist (Part Time)](https://www.linkedin.com/jobs/view/4496049307/) — Shared Imaging, LLC
+- 📍 **Location:** Downers Grove, IL
+- 🕒 **Posted:** 2026-11-28
+
+### [Registered Client Relationship Analyst](https://www.linkedin.com/jobs/view/4495377849/) — Morgan Stanley
+- 📍 **Location:** Deerfield, IL
 - 🕒 **Posted:** 2026-11-28
