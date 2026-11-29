@@ -1,29 +1,62 @@
 # 🟦 Indeed — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-11-29 03:12 UTC*
+*Last updated: 2026-11-29 21:55 UTC*
 
-**5 new role(s)** since last run · 21 total in last 24h
+**12 new role(s)** since last run · 15 total in last 24h
 
-### [Business Development Representative](https://www.indeed.com/viewjob?jk=a575836e896a5be0) — Aughdem Recruitment
-- 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $20k–$80k/yr
-- 🕒 **Posted:** 2026-11-28
+### [Outside Sales Representative - Drywall work](https://www.indeed.com/viewjob?jk=197f6b3fb4d89263) — Walltech Drywall
+- 📍 **Location:** Sherman Oaks, CA, USA
+- 💰 **Salary:** $70k/yr
+- 🕒 **Posted:** 2026-11-29
 
-### [Entry Level Business Sales Representative](https://www.indeed.com/viewjob?jk=ae1304ae39b5799e) — Connect LA
-- 📍 **Location:** Cerritos, CA, USA
-- 💰 **Salary:** $62k–$78k/yr
-- 🕒 **Posted:** 2026-11-28
+### [Outside Sales Representative](https://www.indeed.com/viewjob?jk=288eb04aa2f31c37) — Lighthouse Collective
+- 📍 **Location:** Long Beach, CA, USA
+- 💰 **Salary:** $60k–$200k/yr
+- 🕒 **Posted:** 2026-11-29
 
-### [Healthcare Operations Coordinator - Full Time (Remote)](https://www.indeed.com/viewjob?jk=d56d4aeffa766cb3) — NEW WILSHIRE MEDICAL GROUP
-- 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $73k–$88k/yr
-- 🕒 **Posted:** 2026-11-28
+### [Assistant Clinical Research Coordinator](https://www.indeed.com/viewjob?jk=d3fb90f81019bedd) — UC Irvine Health
+- 📍 **Location:** Irvine, CA, USA
+- 💰 **Salary:** $31.11–$51.25/hr
+- 🕒 **Posted:** 2026-11-29
 
-### [Operations Associate](https://www.indeed.com/viewjob?jk=988829f5de96750e) — Graspium
+### [Office Manager & Administrative Operations Coordinator](https://www.indeed.com/viewjob?jk=d3f1c56f3ea53dec) — Sphere Semi
+- 📍 **Location:** San Francisco Bay Area, CA, USA
+- 🕒 **Posted:** 2026-11-29
+
+### [Sales Development Representative](https://www.indeed.com/viewjob?jk=e3452aca2fd61345) — CLERA
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $55k–$65k/yr
-- 🕒 **Posted:** 2026-11-28
+- 🕒 **Posted:** 2026-11-29
 
-### [Business Development Representative](https://www.indeed.com/viewjob?jk=28018b4e66f0f39e) — Aughdem Recruitment
+### [Social Media and Marketing Coordinator](https://www.indeed.com/viewjob?jk=6e959a393be3bfd8) — Innovative Pain Medicine
+- 📍 **Location:** Brooklyn, NY, USA
+- 💰 **Salary:** $60k–$70k/yr
+- 🕒 **Posted:** 2026-11-29
+
+### [Patient Services & Administrative Coordinator](https://www.indeed.com/viewjob?jk=6f4fce450001e251) — Won & Co.
+- 📍 **Location:** Hoboken, NJ, USA
+- 💰 **Salary:** $53k–$68k/yr
+- 🕒 **Posted:** 2026-11-29
+
+### [German Speaking Sales Development Representative](https://www.indeed.com/viewjob?jk=37e5b17e99b60c6c) — Ignite Travel
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $20k–$80k/yr
-- 🕒 **Posted:** 2026-11-28
+- 💰 **Salary:** $50k/yr
+- 🕒 **Posted:** 2026-11-29
+
+### [Administrative Coordinator](https://www.indeed.com/viewjob?jk=aade64fe2b375c84) — Southern Painting LLC
+- 📍 **Location:** Atlanta, GA, USA
+- 💰 **Salary:** $25.60–$30.82/hr
+- 🕒 **Posted:** 2026-11-29
+
+### [Sales Representative – Weddings & Events | $60K base + commission](https://www.indeed.com/viewjob?jk=84713522c373efd1) — I Do Linens
+- 📍 **Location:** Atlanta, GA, USA
+- 💰 **Salary:** $60k/yr
+- 🕒 **Posted:** 2026-11-29
+
+### [Business Development Representative](https://www.indeed.com/viewjob?jk=b27d148f83df8e8f) — Tailwinds Psychology
+- 📍 **Location:** Naperville, IL, USA
+- 💰 **Salary:** $58k/yr
+- 🕒 **Posted:** 2026-11-29
+
+### [Customer Service/Sales Representative](https://www.indeed.com/viewjob?jk=257803983070ef53) — Tri-State Energy Group
+- 📍 **Location:** Chicago, IL, USA
+- 💰 **Salary:** $40k/yr
+- 🕒 **Posted:** 2026-11-29
