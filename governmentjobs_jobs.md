@@ -1,8 +1,12 @@
 # 🏛 NEOGOV — State & Local Government Roles
-*Last updated: 2026-12-01 07:03 UTC*
+*Last updated: 2026-12-02 13:59 UTC*
 
-**1 new role(s)** since last run · 3 total in recent GovernmentJobs postings
+**2 new role(s)** since last run · 5 total in recent GovernmentJobs postings
 
-### [Program Coordinator – Arts and Recreation](https://www.governmentjobs.com/jobs/5564093-0/program-coordinator-arts-and-recreation) — City of Walnut Creek
-- 📍 **Location:** Walnut Creek, CA
-- 💰 **Salary:** $89,167.00 - $107,410.00 Annually
+### [PROGRAM COORDINATOR (Part Time) - RENTALS & EVENTS](https://www.governmentjobs.com/jobs/5564964-0/program-coordinator-part-time-rentals-events) — City of Huntington Beach
+- 📍 **Location:** Huntington Beach, CA
+- 💰 **Salary:** $19.62 - $26.30 Hourly
+
+### [PROGRAM COORDINATOR (Part Time) - Beach Parking & Camping](https://www.governmentjobs.com/jobs/5564919-0/program-coordinator-part-time-beach-parking-camping) — City of Huntington Beach
+- 📍 **Location:** Huntington Beach, CA
+- 💰 **Salary:** $19.62 - $26.30 Hourly

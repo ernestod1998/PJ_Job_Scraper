@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-01 07:03 UTC",
-  "total": 3,
-  "new_count": 1,
+  "scraped_at": "2026-12-02 13:59 UTC",
+  "total": 5,
+  "new_count": 2,
   "jobs": [
     {
       "company": "CSU Fullerton Auxiliary Services Corporation (\"ASC\")",
@@ -38,16 +38,52 @@
       "feeds": [
         "general"
       ]
+    },
+    {
+      "company": "City of Huntington Beach",
+      "title": "PROGRAM COORDINATOR (Part Time) - RENTALS & EVENTS",
+      "location": "Huntington Beach, CA",
+      "url": "https://www.governmentjobs.com/jobs/5564964-0/program-coordinator-part-time-rentals-events",
+      "date_posted": "",
+      "salary": "$19.62 - $26.30 Hourly",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "City of Huntington Beach",
+      "title": "PROGRAM COORDINATOR (Part Time) - Beach Parking & Camping",
+      "location": "Huntington Beach, CA",
+      "url": "https://www.governmentjobs.com/jobs/5564919-0/program-coordinator-part-time-beach-parking-camping",
+      "date_posted": "",
+      "salary": "$19.62 - $26.30 Hourly",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
     }
   ],
   "new_jobs": [
     {
-      "company": "City of Walnut Creek",
-      "title": "Program Coordinator \u2013 Arts and Recreation",
-      "location": "Walnut Creek, CA",
-      "url": "https://www.governmentjobs.com/jobs/5564093-0/program-coordinator-arts-and-recreation",
+      "company": "City of Huntington Beach",
+      "title": "PROGRAM COORDINATOR (Part Time) - RENTALS & EVENTS",
+      "location": "Huntington Beach, CA",
+      "url": "https://www.governmentjobs.com/jobs/5564964-0/program-coordinator-part-time-rentals-events",
       "date_posted": "",
-      "salary": "$89,167.00 - $107,410.00 Annually",
+      "salary": "$19.62 - $26.30 Hourly",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "City of Huntington Beach",
+      "title": "PROGRAM COORDINATOR (Part Time) - Beach Parking & Camping",
+      "location": "Huntington Beach, CA",
+      "url": "https://www.governmentjobs.com/jobs/5564919-0/program-coordinator-part-time-beach-parking-camping",
+      "date_posted": "",
+      "salary": "$19.62 - $26.30 Hourly",
       "ats": "NEOGOV",
       "feeds": [
         "general"
