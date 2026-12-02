@@ -1,27 +1,14 @@
 {
-  "scraped_at": "2026-12-01 07:20 UTC",
-  "total": 1,
+  "scraped_at": "2026-12-02 14:10 UTC",
+  "total": 0,
   "new_count": 0,
-  "jobs": [
-    {
-      "company": "Department of State Hospitals",
-      "title": "Project Coordinator - Hybrid Telework",
-      "location": "Los Angeles County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=536168",
-      "date_posted": "2026-11-16",
-      "salary": "$6031.00 - $7547.00",
-      "ats": "CalCareers",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "jobs": [],
   "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 5,
+    "location": 3,
     "stale": 0
   }
 }
