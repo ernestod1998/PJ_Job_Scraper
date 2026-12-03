@@ -1,28 +1,20 @@
 # 🎬 Entertainment — Studios / Agencies / Labels (direct ATS + LinkedIn allowlist)
-*Last updated: 2026-12-01 21:05 UTC*
+*Last updated: 2026-12-03 02:16 UTC*
 
-**6 new role(s)** since last run · 39 total in last 24h
+**4 new role(s)** since last run · 11 total in last 24h
 
-### [Media Planner](https://job-boards.greenhouse.io/rpa/jobs/4755527005) — RPA
-- 📍 **Location:** Santa Monica, CA - Hybrid
-- 🕒 **Posted:** 2026-11-30
+### [Seasonal Sales Coordinator](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Salt-Lake-City-UT-USA/Seasonal-Sales-Coordinator_JR-88798) — Live Nation Entertainment
+- 📍 **Location:** Beverly Hills, CA
+- 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Coordinator, Global Brand Marketing](https://spe.wd1.myworkdayjobs.com/SonyPicturesEntertainment/job/Culver-City-California/Coordinator--Global-Brand-Marketing_JR115279) — Sony Pictures Entertainment
-- 📍 **Location:** Culver City, California
-- 🕒 **Posted:** Posted Yesterday
+### [Associate Project Manager, GRAPHICS](https://www.linkedin.com/jobs/view/4497874866/) — Fox Corporation
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-02
 
-### [Executive Assistant](https://wmg.wd1.myworkdayjobs.com/WMGUS/job/USA---Los-Angeles---777-S-Santa-Fe-Ave/Executive-Assistant_R-028925) — Warner Music Group
-- 📍 **Location:** USA - Los Angeles - 777 S. Santa Fe Ave
-- 🕒 **Posted:** Posted Yesterday
+### [Community Manager Intern - Summer 2027](https://www.linkedin.com/jobs/view/4487894024/) — Riot Games
+- 📍 **Location:** Los Angeles, CA
+- 🕒 **Posted:** 2026-12-02
 
-### [Agency Coordinator](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Agency-Coordinator_Req39809-4) — iHeartMedia
-- 📍 **Location:** New York, NY (55th St)
-- 🕒 **Posted:** Posted Today
-
-### [Coordinator, Experiential Marketing](https://www.linkedin.com/jobs/view/4497062325/) — NBCUniversal
-- 📍 **Location:** Universal City, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [Executive Assistant](https://www.linkedin.com/jobs/view/4496534121/) — NBCUniversal
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-11-30
+### [Social Media Manager Intern - Summer 2027](https://www.linkedin.com/jobs/view/4487894023/) — Riot Games
+- 📍 **Location:** Los Angeles, CA
+- 🕒 **Posted:** 2026-12-02
