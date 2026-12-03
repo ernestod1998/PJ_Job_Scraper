@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-02 13:59 UTC",
+  "scraped_at": "2026-12-03 18:20 UTC",
   "total": 5,
-  "new_count": 2,
+  "new_count": 0,
   "jobs": [
     {
       "company": "CSU Fullerton Auxiliary Services Corporation (\"ASC\")",
@@ -64,32 +64,7 @@
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "City of Huntington Beach",
-      "title": "PROGRAM COORDINATOR (Part Time) - RENTALS & EVENTS",
-      "location": "Huntington Beach, CA",
-      "url": "https://www.governmentjobs.com/jobs/5564964-0/program-coordinator-part-time-rentals-events",
-      "date_posted": "",
-      "salary": "$19.62 - $26.30 Hourly",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "City of Huntington Beach",
-      "title": "PROGRAM COORDINATOR (Part Time) - Beach Parking & Camping",
-      "location": "Huntington Beach, CA",
-      "url": "https://www.governmentjobs.com/jobs/5564919-0/program-coordinator-part-time-beach-parking-camping",
-      "date_posted": "",
-      "salary": "$19.62 - $26.30 Hourly",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
