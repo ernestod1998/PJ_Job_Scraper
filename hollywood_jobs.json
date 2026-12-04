@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-03 02:16 UTC",
-  "total": 11,
-  "new_count": 4,
+  "scraped_at": "2026-12-04 04:18 UTC",
+  "total": 28,
+  "new_count": 22,
   "jobs": [
     {
       "company": "RPA",
@@ -18,7 +18,7 @@
       "company": "RPA",
       "title": "Assistant Media Planner",
       "location": "Santa Monica, CA - Hybrid",
-      "url": "https://job-boards.greenhouse.io/rpa/jobs/4749637005",
+      "url": "https://job-boards.greenhouse.io/rpa/jobs/4750864005",
       "date_posted": "2026-11-17",
       "ats": "Greenhouse",
       "feeds": [
@@ -32,6 +32,28 @@
       "url": "https://job-boards.greenhouse.io/rpa/jobs/4755527005",
       "date_posted": "2026-11-30",
       "ats": "Greenhouse",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Warner Music Group",
+      "title": "Executive Assistant (contract/temp role)",
+      "location": "USA - Los Angeles - 777 S. Santa Fe Ave",
+      "url": "https://wmg.wd1.myworkdayjobs.com/WMGUS/job/USA---Los-Angeles---777-S-Santa-Fe-Ave/Executive-Assistant_R-028925",
+      "date_posted": "Posted Yesterday",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Warner Music Group",
+      "title": "Executive Assistant, A&R",
+      "location": "USA - Los Angeles - 777 S. Santa Fe Ave",
+      "url": "https://wmg.wd1.myworkdayjobs.com/WMGUS/job/USA---Los-Angeles---777-S-Santa-Fe-Ave/Executive-Assistant--A-R_R-028798",
+      "date_posted": "Posted 13 Days Ago",
+      "ats": "Workday",
       "feeds": [
         "hollywood"
       ]
@@ -74,7 +96,7 @@
       "title": "Aragon Ballroom - Production Assistant",
       "location": "Chicago, IL, USA",
       "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Chicago-IL-USA/Aragon-Ballroom---Production-Assistant_JR-94554",
-      "date_posted": "Posted 7 Days Ago",
+      "date_posted": "Posted 8 Days Ago",
       "ats": "Workday",
       "feeds": [
         "hollywood"
@@ -82,9 +104,9 @@
     },
     {
       "company": "Live Nation Entertainment",
-      "title": "Seasonal Sales Coordinator",
-      "location": "Beverly Hills, CA",
-      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Salt-Lake-City-UT-USA/Seasonal-Sales-Coordinator_JR-88798",
+      "title": "LN Venues, National Special Events Sales Coordinator",
+      "location": "Beverly Hills, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/LN-Venues--National-Special-Events-Sales-Coordinator_JR-93634",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -92,33 +114,198 @@
       ]
     },
     {
-      "company": "Fox Corporation",
-      "title": "Associate Project Manager, GRAPHICS",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4497874866/",
-      "date_posted": "2026-12-02",
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - PR Coordinator",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---PR-Coordinator_JR-91024-4",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Production Coordinator- Part Time",
+      "location": "Los Angeles, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Los-Angeles-CA-USA/Production-Coordinator--Part-Time_JR-79424-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - Social Media Coordinator",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Social-Media-Coordinator_JR-90544-4",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - Social Media Coordinator, Tiktok",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Social-Media-Coordinator_JR-84019-2",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Lead Production Coordinator- PT- Gramercy",
+      "location": "New York, NY, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Lead-Production-Coordinator--PT--Gramercy_JR-94674-3",
+      "date_posted": "Posted Yesterday",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - Paid Spring Public Relations Intern",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Paid-Spring-Public-Relations-Intern_JR-93565-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "LN Concerts | Production Assistant",
+      "location": "San Francisco, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/San-Francisco-CA-USA/LN-Concerts---Production-Assistant_JR-73919",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Production Assistant- The Belasco",
+      "location": "Los Angeles, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Los-Angeles-CA-USA/Production-Assistant--The-Belasco_JR-91563",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Manager, Client Success - National Digital",
+      "location": "New York, NY",
+      "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Atlanta-GA-1255-Makers-Way-Suite-A-30318/Manager--Client-Success---National-Digital_Req39318-4",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Agency Coordinator",
+      "location": "New York, NY (55th St)",
+      "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Agency-Coordinator_Req39809-4",
+      "date_posted": "Posted 2 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Sales Coordinator",
+      "location": "Los Angeles, CA: 11608 Chayote St Unit 2",
+      "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Los-Angeles-CA-11608-Chayote-St-Unit-2/Sales-Coordinator_Req39557-4",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Social Media Manager",
+      "location": "Los Angeles, CA (Burbank - Olive)",
+      "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Los-Angeles-CA-Burbank---Olive/Social-Media-Manager_Req39406-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Account Coordinator",
+      "location": "New York, NY (55th St)",
+      "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Account-Coordinator_Req39150-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Digital Account Coordinator",
+      "location": "Los Angeles, CA: 6100 Center Drive West, Suite 800, 90045",
+      "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Los-Angeles-CA-6100-Center-Drive-West-Suite-800-90045/Digital-Account-Coordinator_Req35756-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Executive Assistant, National Programming & Artist Relations",
+      "location": "New York, NY (55th St)",
+      "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Executive-Assistant--National-Programming---Artist-Relations_Req38842-4",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Fox Entertainment",
+      "title": "Assistant, Publicity, Talent Relations & Corporate Communications",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498252599/",
+      "date_posted": "2026-12-03",
       "ats": "LinkedIn",
       "feeds": [
         "hollywood"
       ]
     },
     {
-      "company": "Riot Games",
-      "title": "Community Manager Intern - Summer 2027",
+      "company": "Fox Entertainment",
+      "title": "Executive Assistant, Fox Alternative Entertainment Production",
       "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4487894024/",
-      "date_posted": "2026-12-02",
+      "url": "https://www.linkedin.com/jobs/view/4498261021/",
+      "date_posted": "2026-12-03",
       "ats": "LinkedIn",
       "feeds": [
         "hollywood"
       ]
     },
     {
-      "company": "Riot Games",
-      "title": "Social Media Manager Intern - Summer 2027",
+      "company": "TikTok",
+      "title": "Event Marketing Project Intern (TikTok Shop - US Operation) - 2026 Start",
       "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4487894023/",
-      "date_posted": "2026-12-02",
+      "url": "https://www.linkedin.com/jobs/view/4452195114/",
+      "date_posted": "2026-12-03",
       "ats": "LinkedIn",
       "feeds": [
         "hollywood"
@@ -127,10 +314,43 @@
   ],
   "new_jobs": [
     {
+      "company": "RPA",
+      "title": "Assistant Media Planner",
+      "location": "Santa Monica, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/rpa/jobs/4750864005",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Warner Music Group",
+      "title": "Executive Assistant (contract/temp role)",
+      "location": "USA - Los Angeles - 777 S. Santa Fe Ave",
+      "url": "https://wmg.wd1.myworkdayjobs.com/WMGUS/job/USA---Los-Angeles---777-S-Santa-Fe-Ave/Executive-Assistant_R-028925",
+      "date_posted": "Posted Yesterday",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Warner Music Group",
+      "title": "Executive Assistant, A&R",
+      "location": "USA - Los Angeles - 777 S. Santa Fe Ave",
+      "url": "https://wmg.wd1.myworkdayjobs.com/WMGUS/job/USA---Los-Angeles---777-S-Santa-Fe-Ave/Executive-Assistant--A-R_R-028798",
+      "date_posted": "Posted 13 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
       "company": "Live Nation Entertainment",
-      "title": "Seasonal Sales Coordinator",
-      "location": "Beverly Hills, CA",
-      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Salt-Lake-City-UT-USA/Seasonal-Sales-Coordinator_JR-88798",
+      "title": "LN Venues, National Special Events Sales Coordinator",
+      "location": "Beverly Hills, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/LN-Venues--National-Special-Events-Sales-Coordinator_JR-93634",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -138,33 +358,198 @@
       ]
     },
     {
-      "company": "Fox Corporation",
-      "title": "Associate Project Manager, GRAPHICS",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4497874866/",
-      "date_posted": "2026-12-02",
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - PR Coordinator",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---PR-Coordinator_JR-91024-4",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Production Coordinator- Part Time",
+      "location": "Los Angeles, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Los-Angeles-CA-USA/Production-Coordinator--Part-Time_JR-79424-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - Social Media Coordinator",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Social-Media-Coordinator_JR-90544-4",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - Social Media Coordinator, Tiktok",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Social-Media-Coordinator_JR-84019-2",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Lead Production Coordinator- PT- Gramercy",
+      "location": "New York, NY, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Lead-Production-Coordinator--PT--Gramercy_JR-94674-3",
+      "date_posted": "Posted Yesterday",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - Paid Spring Public Relations Intern",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Paid-Spring-Public-Relations-Intern_JR-93565-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "LN Concerts | Production Assistant",
+      "location": "San Francisco, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/San-Francisco-CA-USA/LN-Concerts---Production-Assistant_JR-73919",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Production Assistant- The Belasco",
+      "location": "Los Angeles, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Los-Angeles-CA-USA/Production-Assistant--The-Belasco_JR-91563",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Manager, Client Success - National Digital",
+      "location": "New York, NY",
+      "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Atlanta-GA-1255-Makers-Way-Suite-A-30318/Manager--Client-Success---National-Digital_Req39318-4",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Agency Coordinator",
+      "location": "New York, NY (55th St)",
+      "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Agency-Coordinator_Req39809-4",
+      "date_posted": "Posted 2 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Sales Coordinator",
+      "location": "Los Angeles, CA: 11608 Chayote St Unit 2",
+      "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Los-Angeles-CA-11608-Chayote-St-Unit-2/Sales-Coordinator_Req39557-4",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Social Media Manager",
+      "location": "Los Angeles, CA (Burbank - Olive)",
+      "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Los-Angeles-CA-Burbank---Olive/Social-Media-Manager_Req39406-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Account Coordinator",
+      "location": "New York, NY (55th St)",
+      "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Account-Coordinator_Req39150-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Digital Account Coordinator",
+      "location": "Los Angeles, CA: 6100 Center Drive West, Suite 800, 90045",
+      "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Los-Angeles-CA-6100-Center-Drive-West-Suite-800-90045/Digital-Account-Coordinator_Req35756-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Executive Assistant, National Programming & Artist Relations",
+      "location": "New York, NY (55th St)",
+      "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Executive-Assistant--National-Programming---Artist-Relations_Req38842-4",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Fox Entertainment",
+      "title": "Assistant, Publicity, Talent Relations & Corporate Communications",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498252599/",
+      "date_posted": "2026-12-03",
       "ats": "LinkedIn",
       "feeds": [
         "hollywood"
       ]
     },
     {
-      "company": "Riot Games",
-      "title": "Community Manager Intern - Summer 2027",
+      "company": "Fox Entertainment",
+      "title": "Executive Assistant, Fox Alternative Entertainment Production",
       "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4487894024/",
-      "date_posted": "2026-12-02",
+      "url": "https://www.linkedin.com/jobs/view/4498261021/",
+      "date_posted": "2026-12-03",
       "ats": "LinkedIn",
       "feeds": [
         "hollywood"
       ]
     },
     {
-      "company": "Riot Games",
-      "title": "Social Media Manager Intern - Summer 2027",
+      "company": "TikTok",
+      "title": "Event Marketing Project Intern (TikTok Shop - US Operation) - 2026 Start",
       "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4487894023/",
-      "date_posted": "2026-12-02",
+      "url": "https://www.linkedin.com/jobs/view/4452195114/",
+      "date_posted": "2026-12-03",
       "ats": "LinkedIn",
       "feeds": [
         "hollywood"
