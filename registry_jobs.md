@@ -1,240 +1,160 @@
 # 🗃 Direct ATS Registry — Marketing / Account Mgmt / Coordinator Roles
-*Last updated: 2026-12-04 21:47 UTC*
+*Last updated: 2026-12-05 21:44 UTC*
 
-**59 new role(s)** since last run · 190 total in current registry shard
+**39 new role(s)** since last run · 39 total in current registry shard
 
-### [Cafe Sales and Marketing Coordinator - HRC Atlanta](https://seminolehardrock.wd503.myworkdayjobs.com/seminolehardrockcareers/job/Hard-Rock-Cafe-Atlanta/Cafe-Sales-and-Marketing-Coordinator---HRC-Atlanta_R14932) — Seminole Hard Rock
-- 📍 **Location:** Hard Rock Cafe Atlanta
-- 🕒 **Posted:** Posted 30+ Days Ago
+### [Manager, Studio Operations](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Manager--Studio-Operations_R50034315) — FOX
+- 📍 **Location:** Los Angeles, California, USA
+- 🕒 **Posted:** Posted 17 Days Ago
 
-### [Retail Marketing Coordinator](https://skechers.wd5.myworkdayjobs.com/One-career-site/job/Manhattan-Beach-CA/Retail-Marketing-Coordinator_JR127933) — Skechers
-- 📍 **Location:** Manhattan Beach, CA
-- 🕒 **Posted:** Posted 15 Days Ago
+### [Executive Assistant](https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Executive-Assistant_R50034636) — FOX
+- 📍 **Location:** New York, New York, USA
+- 🕒 **Posted:** Posted 2 Days Ago
 
-### [Account Manager - Canada Sell-Side](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Account-Manager---Canada-Sell-Side_332281-1) — S&P Global
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** Posted 10 Days Ago
+### [Executive Assistant](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Executive-Assistant_R50034303) — FOX
+- 📍 **Location:** Los Angeles, California, USA
+- 🕒 **Posted:** Posted 19 Days Ago
 
-### [Administrative Coordinator- Admitting](https://sralab.wd1.myworkdayjobs.com/SRAlabCareers/job/Chicago-IL/Administrative-Coordinator--Admitting_JR-1065813-1) — Shirley Ryan AbilityLab
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** Posted 15 Days Ago
+### [Customer Business Manager, Sales & Business Operations](https://globalfoundries.wd1.myworkdayjobs.com/External/job/Austin/Specialist-Customer-Business-Mgmt_JR-2606445) — GlobalFoundries
+- 📍 **Location:** Santa Clara
+- 🕒 **Posted:** Posted 12 Days Ago
 
-### [Administrative Coordinator - Inpatient Insurance Authorization](https://sralab.wd1.myworkdayjobs.com/SRAlabCareers/job/Chicago-IL/Administrative-Coordinator---Inpatient-Insurance-Authorization_JR-1065804-1) — Shirley Ryan AbilityLab
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** Posted 21 Days Ago
-
-### [Legal Talent Events Coordinator](https://stblaw.wd1.myworkdayjobs.com/careers/job/New-York-NY/Legal-Talent-Events-Coordinator_R-2026-1033) — Simpson Thacher & Bartlett
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** Posted Today
-
-### [Marketing & Events Coordinator](https://stblaw.wd1.myworkdayjobs.com/careers/job/New-York-NY/Marketing---Events-Coordinator_R-2026-1223) — Simpson Thacher & Bartlett
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** Posted Today
-
-### [Clinical Operations Coordinator (Reference Lab)](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Clinical-Operations-Coordinator--Reference-Lab-_JR202601200) — Tempus
-- 📍 **Location:** Chicago
-- 🕒 **Posted:** Posted 25 Days Ago
-
-### [Clinical Operations Coordinator (Report Gen)](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Clinical-Operations-Coordinator_JR202600891) — Tempus
-- 📍 **Location:** Chicago
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Operations Associate, Assay Development](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Operations-Associate--Assay-Development_JR202601083-1) — Tempus
-- 📍 **Location:** Chicago
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Operations Associate, Life Sciences Sequencing](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Operations-Associate--Life-Sciences-Sequencing_JR202601150) — Tempus
-- 📍 **Location:** Chicago
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Clinical Research Coordinator III](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Atlanta-Georgia-USA/Clinical-Research-Coordinator-III_R-01369829) — Thermo Fisher Scientific
+### [Account Manager](https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Atlanta-Georgia-USA/Account-Manager_R0022835) — Graco
 - 📍 **Location:** Atlanta, Georgia, USA
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Executive Assistant](https://transperfect.wd5.myworkdayjobs.com/transperfect/job/US-New-York-NY-1250-Broadway/Executive-Assistant_R2025-243705) — TransPerfect
-- 📍 **Location:** US-New York, NY (1250 Broadway)
+### [Merchandising Project Coordinator](https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Project-Manager_R26005498) — HD Supply
+- 📍 **Location:** Atlanta-GA-US
+- 🕒 **Posted:** Posted 22 Days Ago
+
+### [Executive Assistant](https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Executive-Assistant_R0017840) — Horizon media
+- 📍 **Location:** New York, New York
+- 🕒 **Posted:** Posted Yesterday
+
+### [Labs Strategy and Operations Program Specialist (Milpitas, CA)](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Milpitas-California-United-States-of-America/Labs-Strategy-and-Operations-Program-Specialist--Milpitas--CA-_1216904-2) — Hewlett Packard Enterprise
+- 📍 **Location:** Milpitas, California, United States of America
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Partner Account Manager](https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Chicago-Illinois/Partner-Account-Manager_19043098) — TransUnion
-- 📍 **Location:** Chicago, Illinois
-- 🕒 **Posted:** Posted Today
-
-### [Operations Coordinator](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Operations-Coordinator_JR35317) — University of Chicago
-- 📍 **Location:** Chicago, IL
+### [Customer Success Manager Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Alpharetta-Georgia-United-States-of-America/Customer-Success-Manager-Intern_1214116) — Hewlett Packard Enterprise
+- 📍 **Location:** Alpharetta, Georgia, United States of America
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Operations Coordinator](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Operations-Coordinator_JR35222) — University of Chicago
-- 📍 **Location:** Chicago, IL
+### [Manager Business Operations, Physiatry](https://hss.wd1.myworkdayjobs.com/HSS_Careers/job/New-York-NY/Manager-Business-Operations--Physiatry_JR2026-106182) — Hospital for Special Surgery (HSS)
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Education and Outreach Program Coordinator](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Education-and-Outreach-Program-Coordinator_JR36019) — University of Chicago
-- 📍 **Location:** Chicago, IL
+### [Business Operations Manager, DOM](https://hss.wd1.myworkdayjobs.com/HSS_Careers/job/New-York-NY/Business-Operations-Manager--Service-Lines_JR2026-106174) — Hospital for Special Surgery (HSS)
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** Posted 5 Days Ago
+
+### [Manager Business Operations, Neurology](https://hss.wd1.myworkdayjobs.com/HSS_Careers/job/New-York-NY/Manager-Business-Operations--Neurology_JR2026-106733) — Hospital for Special Surgery (HSS)
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** Posted 19 Days Ago
+
+### [Operations Associate](https://hss.wd1.myworkdayjobs.com/HSS_Careers/job/New-York-NY/Operations-Associate_JR2026-106366) — Hospital for Special Surgery (HSS)
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Program Coordinator, Patient Education](https://hss.wd1.myworkdayjobs.com/HSS_Careers/job/New-York-NY/Program-Coordinator--Patient-Education_JR2026-106994-1) — Hospital for Special Surgery (HSS)
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** Posted 2 Days Ago
 
-### [Operations Coordinator, Student Care Coordination](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Operations-Coordinator--Student-Care-Coordination_JR35934) — University of Chicago
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** Posted 16 Days Ago
+### [Program Coordinator, Service Line Education](https://hss.wd1.myworkdayjobs.com/HSS_Careers/job/New-York-NY/Program-Coordinator--Service-Line-Education_JR2026-106993) — Hospital for Special Surgery (HSS)
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** Posted 2 Days Ago
 
-### [Research Coordinator](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Coordinator_JR35079-1) — University of Chicago
+### [HR & Site Operations Specialist](https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---CA---Los-Angeles/HR---Site-Operations-Specialist_J-019772) — Huntsman
+- 📍 **Location:** USA - CA - Los Angeles
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Agency Coordinator](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Agency-Coordinator_Req39809-4) — iHeartMedia
+- 📍 **Location:** New York, NY (55th St)
+- 🕒 **Posted:** Posted 4 Days Ago
+
+### [Sales Coordinator](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Los-Angeles-CA-11608-Chayote-St-Unit-2/Sales-Coordinator_Req39557-4) — iHeartMedia
+- 📍 **Location:** Los Angeles, CA: 11608 Chayote St Unit 2
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Sales Coordinator](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Coordinator_Req38027-1) — iHeartMedia
+- 📍 **Location:** New York, NY (55th St)
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Sales Coordinator](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Coordinator_Req38585-1) — iHeartMedia
+- 📍 **Location:** New York, NY (55th St)
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Account Coordinator](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Account-Coordinator_Req39150-1) — iHeartMedia
+- 📍 **Location:** New York, NY (55th St)
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Account Coordinator](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Atlanta-GA-Piedmont/Account-Coordinator_Req39149-1) — iHeartMedia
+- 📍 **Location:** Atlanta, GA (Piedmont)
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Digital Account Coordinator](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Los-Angeles-CA-6100-Center-Drive-West-Suite-800-90045/Digital-Account-Coordinator_Req35756-1) — iHeartMedia
+- 📍 **Location:** Los Angeles, CA: 6100 Center Drive West, Suite 800, 90045
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Executive Assistant, National Programming & Artist Relations](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Executive-Assistant--National-Programming---Artist-Relations_Req38842-4) — iHeartMedia
+- 📍 **Location:** New York, NY (55th St)
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Executive Assistant](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Chicago-IL/Executive-Assistant_Req39123-2) — iHeartMedia
 - 📍 **Location:** Chicago, IL
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Administrative Coordinator](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Administrative-Coordinator_JR35996) — University of Chicago
+### [Account Manager, Wound Reconstruction Solutions - Chicago, IL](https://integralife.wd1.myworkdayjobs.com/careers/job/Chicago-IL/Account-Manager--Wound-Reconstruction-Solutions---Chicago--IL_JR-6919) — Integra LifeSciences
 - 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** Posted Today
+- 🕒 **Posted:** Posted 4 Days Ago
 
-### [Executive Assistant](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Executive-Assistant_JR35977) — University of Chicago
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** Posted 10 Days Ago
+### [Account Manager, Wound Reconstruction Solutions -- Bronx](https://integralife.wd1.myworkdayjobs.com/careers/job/Bronx-NY/Account-Manager--Wound-Reconstruction-Solutions----Bronx_JR-6798) — Integra LifeSciences
+- 📍 **Location:** Bronx, NY
+- 🕒 **Posted:** Posted 5 Days Ago
 
-### [Public Communications Coordinator](https://usc.wd5.myworkdayjobs.com/ExternalUSCCareers/job/Los-Angeles-CA---University-Park-Campus/Public-Communications-Coordinator_REQ20182677) — University of Southern California
-- 📍 **Location:** Los Angeles, CA - University Park Campus
-- 🕒 **Posted:** Posted 28 Days Ago
+### [Account Coordinator](https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Account-Coordinator_R14757) — Omnicom Group
+- 📍 **Location:** New York, New York, United States of America
+- 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Research Coordinator II](https://usc.wd5.myworkdayjobs.com/ExternalUSCCareers/job/Los-Angeles-CA---Health-Sciences-Campus/Research-Coordinator-II_REQ20182866-1) — University of Southern California
-- 📍 **Location:** Los Angeles, CA - Health Sciences Campus
-- 🕒 **Posted:** Posted 29 Days Ago
+### [Account Coordinator](https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Account-Supervisor_R11777) — Omnicom Group
+- 📍 **Location:** New York, New York, United States of America
+- 🕒 **Posted:** Posted 30+ Days Ago
 
-### [JanSport/Kipling/Eastpak: Marketing Operations Coordinator (Americas)](https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--New-Jersey--Jersey-City---KIP/JanSport-Kipling-Eastpak--Marketing-Operations-Coordinator--Americas-_R-20261201-0032-3) — VF
-- 📍 **Location:** USCA > USA > New Jersey > Jersey City - KIP
-- 🕒 **Posted:** Posted Today
+### [Associate Project Manager](https://jci.wd5.myworkdayjobs.com/JCI/job/Livermore-California-United-States-of-America/Associate-Project-Manager_WD30286852) — Johnson Controls
+- 📍 **Location:** Livermore-California-United States of America
+- 🕒 **Posted:** Posted Yesterday
 
-### [2027 Summer Internship – Enterprise Account Management](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Enterprise-Account-Management_36179R) — Vizient
-- 📍 **Location:** Alpharetta, GA 30022
+### [Project Coordinator - Labs](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Mountain-View-CA/Project-Coordinator---Labs_REQ553371) — Jones Lang LaSalle (JLL)
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** Posted Yesterday
+
+### [Executive Experience Operations Specialist](https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-Francisco-CA/Executive-Experience-Operations-Specialist_REQ549095) — Jones Lang LaSalle (JLL)
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** Posted 17 Days Ago
+
+### [Logistics Coordinator](https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-Jose-CA/Logistics-Coordinator_REQ548357) — Jones Lang LaSalle (JLL)
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** Posted 18 Days Ago
+
+### [Project Coordinator](https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-JoseCRI/Project-Coordinator_REQ547468) — Jones Lang LaSalle (JLL)
+- 📍 **Location:** San Jose,CRI
+- 🕒 **Posted:** Posted 24 Days Ago
+
+### [Business Development Coordinator, Capital Markets](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Irvine-CA/Senior-Administrative-Assistant--Capital-Markets_REQ514718) — Jones Lang LaSalle (JLL)
+- 📍 **Location:** Irvine, CA
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Business Development Coordinator](https://kslaw.wd1.myworkdayjobs.com/careers/job/New-York-City-New-York/Business-Development-Coordinator_R584) — King & Spalding
+- 📍 **Location:** New York City, New York
+- 🕒 **Posted:** Posted 11 Days Ago
+
+### [Social Content Specialist - TikTok](https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Rosemont-IL/Social-Content-Specialist_JR-025120) — Life Fitness
+- 📍 **Location:** Rosemont, IL
 - 🕒 **Posted:** Posted 25 Days Ago
 
-### [(USA) Manager, Advertising Account Management, Sam’s Club Connect](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-121-HOBOKEN-NJ-HOBOKEN-Home-Office/XMLNAME--USA--Manager--Advertising-Account-Management--Sam-s-Club-Connect_R-2727620) — Walmart
-- 📍 **Location:** (USA) 121 HOBOKEN NJ HOBOKEN Home Office
-- 🕒 **Posted:** Posted Today
+### [Strategic Account Manager – Cloud and AI](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Sales-Account-Manager_2026821) — Lumentum
+- 📍 **Location:** USA - CA - San Jose (Ridder)
+- 🕒 **Posted:** Posted 30+ Days Ago
 
-### [(USA) Manager, Revenue Operations Scaled Services, Enablement and Support (Walmart Connect)](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-San-Bruno---850-Cherry-CA-San-Bruno-Home-Office/XMLNAME--USA--Manager--Revenue-Operations-Scaled-Services--Enablement-and-Support--Walmart-Connect-_R-2700989) — Walmart
-- 📍 **Location:** (USA) San Bruno - 850 Cherry CA San Bruno Home Office
-- 🕒 **Posted:** Posted 21 Days Ago
-
-### [Executive Assistant (contract/temp role)](https://wmg.wd1.myworkdayjobs.com/WMGUS/job/USA---Los-Angeles---777-S-Santa-Fe-Ave/Executive-Assistant_R-028925) — Warner Music
-- 📍 **Location:** USA - Los Angeles - 777 S. Santa Fe Ave
-- 🕒 **Posted:** Posted 2 Days Ago
-
-### [Executive Assistant, A&R](https://wmg.wd1.myworkdayjobs.com/WMGUS/job/USA---Los-Angeles---777-S-Santa-Fe-Ave/Executive-Assistant--A-R_R-028798) — Warner Music
-- 📍 **Location:** USA - Los Angeles - 777 S. Santa Fe Ave
-- 🕒 **Posted:** Posted 14 Days Ago
-
-### [Operations Coordinator](https://jobs.ashbyhq.com/8fleet-inc/04f0e3db-2461-47fb-98de-05f77cbdb30e) — 8fleet-inc
-- 📍 **Location:** Chicago
-- 🕒 **Posted:** 2026-10-21
-
-### [Operations Coordinator](https://jobs.ashbyhq.com/8fleet-inc/969a135c-3dc2-4925-ad7f-8f0427b78e94) — 8fleet-inc
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-11-20
-
-### [Strategic Customer Success Manager](https://jobs.ashbyhq.com/assembledhq/77348608-6363-43a2-8bd6-cd083b23d0b0) — Assembled
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-10-21
-
-### [Enterprise Sales Development Representative (SDR)](https://jobs.ashbyhq.com/assembledhq/1f14dd31-2c7f-4393-a6d9-317e00e7ab29) — Assembled
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-10-07
-
-### [Enterprise Sales Development Representative (SDR)](https://jobs.ashbyhq.com/assembledhq/0ddac6fa-d015-41ed-bf87-0fe151686a6c) — Assembled
-- 📍 **Location:** New York City, NY
-- 🕒 **Posted:** 2026-11-10
-
-### [Sales Development Representative](https://jobs.ashbyhq.com/automat/f1b67be7-60cd-4067-9f33-43c095188d82) — Automat
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2025-04-29
-
-### [Inside Sales Representative](https://jobs.ashbyhq.com/benchling/50470418-cab8-4adb-bfaa-092b42871570) — Benchling
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-03
-
-### [Operations & Logistics Coordinator](https://jobs.ashbyhq.com/corvus-robotics/367b0cde-835a-402e-9413-56ed1b224774) — Corvus Robotics
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-11-20
-
-### [Founders' Office, Business Operations ](https://jobs.ashbyhq.com/decagon/c309c767-3553-42e1-81ec-73cc3b88c2ce) — Decagon
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-05-26
-
-### [Executive Assistant](https://jobs.ashbyhq.com/decagon/8a05ee9e-d732-4306-a628-43b79c5e36d3) — Decagon
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-07-22
-
-### [Sales Development Representative (SDR)](https://jobs.ashbyhq.com/decagon/5bf50bc3-f676-4edc-90d2-bc8154d7ee84) — Decagon
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-11-12
-
-### [Sales Development Representative (SDR)](https://jobs.ashbyhq.com/decagon/e86490e3-3045-4224-8db3-f288899cad83) — Decagon
-- 📍 **Location:** New York City
-- 🕒 **Posted:** 2026-11-12
-
-### [Business Operations, Pricing Strategy](https://jobs.ashbyhq.com/decagon/80e62efe-c1e1-4f00-a9cb-2a75d8cbb577) — Decagon
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-02-20
-
-### [Business Operations, Analytics Engineer](https://jobs.ashbyhq.com/decagon/d5af97d3-e615-4387-8636-8a461e8677f2) — Decagon
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-09-14
-
-### [Business Operations, Growth](https://jobs.ashbyhq.com/decagon/aed35522-81dd-466f-aa98-6dbe8fda413a) — Decagon
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-09-18
-
-### [Field Marketing Manager ](https://jobs.ashbyhq.com/decagon/a39c6519-3347-4562-8c5c-533cee4224e4) — Decagon
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-09-22
-
-### [Marketing Associate](https://jobs.ashbyhq.com/dyneti/6054edac-04be-4211-aa0d-16abc502a68e) — Dyneti Technologies
-- 📍 **Location:** San Mateo
-- 🕒 **Posted:** 2025-07-23
-
-### [Business Development Representative](https://jobs.ashbyhq.com/dyneti/5b61a88a-722c-427a-b57f-e2648e9f9d12) — Dyneti Technologies
-- 📍 **Location:** San Mateo
-- 🕒 **Posted:** 2025-07-28
-
-### [Business Operations Manager (NY or SF)](https://jobs.ashbyhq.com/eightsleep/ab0c84db-dcee-4f4a-9096-a6ea88b62a44) — Eight Sleep
-- 📍 **Location:** New York City
-- 🕒 **Posted:** 2024-05-16
-
-### [Growth Marketing Manager ](https://jobs.ashbyhq.com/eightsleep/8f2d0aa2-ddb7-431e-b607-07b0e08b0f4b) — Eight Sleep
-- 📍 **Location:** San Francisco, CA or New York, NY
-- 🕒 **Posted:** 2026-05-18
-
-### [Billing Operations Specialist](https://jobs.ashbyhq.com/fal-ai/42fc448a-eca6-4e62-8e34-0454a134d57f) — fal-ai
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-12-03
-
-### [Growth Marketing Manager](https://jobs.ashbyhq.com/Fuel-Cycle/0eb8c497-4c8c-4bff-8173-26c0f67a9c3b) — Fuel Cycle
-- 📍 **Location:** Los Angeles Office
-- 🕒 **Posted:** 2026-10-30
-
-### [Partnerships Associate ](https://jobs.ashbyhq.com/generalist/db4da869-0fc1-4531-af54-afdb4d1fcdd0) — Generalist
-- 📍 **Location:** San Francisco Bay Area (San Mateo)
-- 🕒 **Posted:** 2026-09-09
-
-### [Executive Assistant to CEO](https://jobs.ashbyhq.com/imprint/3e7e1b8e-55af-4e71-a784-d70a91214db5) — Imprint
-- 📍 **Location:** New York City
-- 🕒 **Posted:** 2026-09-16
-
-### [Program Operations Associate](https://jobs.ashbyhq.com/imprint/b630b601-5e23-4fc5-85e6-cbc4bc2b65d2) — Imprint
-- 📍 **Location:** New York City
-- 🕒 **Posted:** 2026-10-28
-
-### [Sales Development Representative / Manager - USA](https://jobs.ashbyhq.com/inworld-ai/8e2ad821-c55a-49a2-996b-fb064c00a0cd) — Inworld AI
-- 📍 **Location:** Mountain View, California, USA
-- 🕒 **Posted:** 2026-11-17
-
-### [Inbound Insurance Sales Representative (Remote)](https://jobs.ashbyhq.com/Jerry.ai/497d9879-e25b-4e2b-bffe-a28bbe573ba3) — Jerry
-- 📍 **Location:** Atlanta, Georgia
-- 🕒 **Posted:** 2026-12-03
-
-### [Manager, Account Management](https://jobs.ashbyhq.com/lgads/1667dbd8-5f4f-4275-a063-1a0b7c7977f8) — LG Ad Solutions
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-11-09
-
-### [Account Manager ](https://jobs.ashbyhq.com/lgads/072a7887-4935-41f8-bf87-33074f6970f4) — LG Ad Solutions
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-01
-
-### [Account Manager ](https://jobs.ashbyhq.com/lgads/b34180ad-059b-4244-9a7d-14d739931c77) — LG Ad Solutions
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-01
+### [Manager, Sales Operations & Order Administration](https://lyten.wd503.myworkdayjobs.com/Lyten_External_Career_Site/job/San-Jose-CA/Manager--Sales-Operations---Order-Administration_JR100924) — Lyten
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** Posted 30+ Days Ago
