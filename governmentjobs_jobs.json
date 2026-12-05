@@ -1,8 +1,20 @@
 {
-  "scraped_at": "2026-12-04 23:23 UTC",
-  "total": 5,
-  "new_count": 0,
+  "scraped_at": "2026-12-05 22:44 UTC",
+  "total": 6,
+  "new_count": 2,
   "jobs": [
+    {
+      "company": "City of El Monte",
+      "title": "Program Coordinator",
+      "location": "El Monte, CA",
+      "url": "https://www.governmentjobs.com/jobs/5567644-0/program-coordinator",
+      "date_posted": "",
+      "salary": "",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    },
     {
       "company": "CSU Fullerton Auxiliary Services Corporation (\"ASC\")",
       "title": "Program Coordinator",
@@ -40,6 +52,18 @@
       ]
     },
     {
+      "company": "City of Redondo Beach",
+      "title": "Program Coordinator (Part-Time) - Teen Center",
+      "location": "Community Services Department Redondo Beach, CA",
+      "url": "https://www.governmentjobs.com/jobs/5560363-0/program-coordinator-part-time-teen-center",
+      "date_posted": "",
+      "salary": "$22.00 - $25.00 Hourly",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "City of Huntington Beach",
       "title": "PROGRAM COORDINATOR (Part Time) - RENTALS & EVENTS",
       "location": "Huntington Beach, CA",
@@ -50,21 +74,34 @@
       "feeds": [
         "general"
       ]
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "City of El Monte",
+      "title": "Program Coordinator",
+      "location": "El Monte, CA",
+      "url": "https://www.governmentjobs.com/jobs/5567644-0/program-coordinator",
+      "date_posted": "",
+      "salary": "",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
     },
     {
-      "company": "City of Huntington Beach",
-      "title": "PROGRAM COORDINATOR (Part Time) - Beach Parking & Camping",
-      "location": "Huntington Beach, CA",
-      "url": "https://www.governmentjobs.com/jobs/5564919-0/program-coordinator-part-time-beach-parking-camping",
+      "company": "City of Redondo Beach",
+      "title": "Program Coordinator (Part-Time) - Teen Center",
+      "location": "Community Services Department Redondo Beach, CA",
+      "url": "https://www.governmentjobs.com/jobs/5560363-0/program-coordinator-part-time-teen-center",
       "date_posted": "",
-      "salary": "$19.62 - $26.30 Hourly",
+      "salary": "$22.00 - $25.00 Hourly",
       "ats": "NEOGOV",
       "feeds": [
         "general"
       ]
     }
   ],
-  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
