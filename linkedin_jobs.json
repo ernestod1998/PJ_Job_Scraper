@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-05 21:52 UTC",
-  "total": 42,
-  "new_count": 42,
+  "scraped_at": "2026-12-05 22:03 UTC",
+  "total": 40,
+  "new_count": 4,
   "jobs": [
     {
       "company": "Fieldstead Advisory",
@@ -54,7 +54,6 @@
       "url": "https://www.linkedin.com/jobs/view/4496172413/",
       "date_posted": "2026-12-05",
       "ats": "LinkedIn",
-      "salary": "$18.00/hr - $25.00/hr",
       "feeds": [
         "general"
       ]
@@ -64,6 +63,17 @@
       "title": "HR Assistant (Recruiting Coordinator)",
       "location": "Los Angeles, CA",
       "url": "https://www.linkedin.com/jobs/view/4496162991/",
+      "date_posted": "2026-12-05",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PRETTY MAFIA",
+      "title": "Digital Marketing Consultant",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498934287/",
       "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
@@ -82,10 +92,10 @@
       ]
     },
     {
-      "company": "James Adams",
-      "title": "Account Manager",
-      "location": "Los Angeles Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4496179358/",
+      "company": "C.H. Robinson",
+      "title": "Client Relations Specialist",
+      "location": "Orange, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497777018/",
       "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
@@ -93,45 +103,10 @@
       ]
     },
     {
-      "company": "The Home Depot",
-      "title": "Outside Sales Representative - Altadena",
-      "location": "Pasadena, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497555441/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "salary": "$75,000.00/yr - $95,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Amneal Pharmaceuticals",
-      "title": "Endo Sales Representative - Los Angeles, CA",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474537129/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "The Edson Agency",
-      "title": "Remote Sales Representative",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4457602952/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "salary": "$80,000.00/yr - $180,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Business Operations & Strategy Project Manager, New College Grad (Santa Clara, CA)",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496160917/",
+      "company": "C.H. Robinson",
+      "title": "Client Relations Specialist - Fast Track Opportunity to Freight Broker",
+      "location": "Orange, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497767457/",
       "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
@@ -173,28 +148,6 @@
       ]
     },
     {
-      "company": "EY",
-      "title": "Client Technology - Technical Customer Success Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4472553422/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DDN",
-      "title": "Technical Account Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4483144689/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Evlo AI",
       "title": "Business Development Representative",
       "location": "San Francisco, CA",
@@ -228,6 +181,39 @@
       ]
     },
     {
+      "company": "DDN",
+      "title": "Technical Account Manager",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4483144689/",
+      "date_posted": "2026-12-05",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Applied Materials",
+      "title": "Business Operations & Strategy Project Manager, New College Grad (Santa Clara, CA)",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4496160917/",
+      "date_posted": "2026-12-05",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DLA Piper",
+      "title": "Legal Executive Assistant",
+      "location": "New York City Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4483101951/",
+      "date_posted": "2026-12-05",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "SanCrest",
       "title": "Project Coordinator",
       "location": "New York, NY",
@@ -250,10 +236,10 @@
       ]
     },
     {
-      "company": "DLA Piper",
-      "title": "Legal Executive Assistant",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4483101951/",
+      "company": "TD",
+      "title": "Associate Private Client Relationship Manager (ARM) - New York, NY",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4490373443/",
       "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
@@ -283,17 +269,6 @@
       ]
     },
     {
-      "company": "Evlo AI",
-      "title": "Social Media Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4497757547/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Zefr",
       "title": "Account Manager",
       "location": "New York, NY",
@@ -305,32 +280,10 @@
       ]
     },
     {
-      "company": "TD",
-      "title": "Associate Private Client Relationship Manager (ARM) - New York, NY",
+      "company": "Evlo AI",
+      "title": "Social Media Manager",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4490373443/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ovative Group",
-      "title": "Account Manager, Client Services",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4481002131/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lido Advisors",
-      "title": "Associate, Client Relationship Manager",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4498938030/",
+      "url": "https://www.linkedin.com/jobs/view/4497757547/",
       "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
@@ -342,6 +295,17 @@
       "title": "Assistant Project Manager",
       "location": "Atlanta, GA",
       "url": "https://www.linkedin.com/jobs/view/4488998005/",
+      "date_posted": "2026-12-05",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lido Advisors",
+      "title": "Associate, Client Relationship Manager",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4498938030/",
       "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
@@ -376,17 +340,6 @@
       "title": "Chicago Dept. of Aviation- Project Coordinator",
       "location": "Chicago, IL",
       "url": "https://www.linkedin.com/jobs/view/4498921705/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Epsilon",
-      "title": "Lead Project Manager - Client Onboarding",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4489864381/",
       "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
@@ -438,17 +391,6 @@
       ]
     },
     {
-      "company": "Evlo AI",
-      "title": "Customer Success Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4497769081/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "\u7f8e\u56fdTSI\u96c6\u56e2\u4e2d\u56fd\u516c\u53f8",
       "title": "North America OEM Account Manager",
       "location": "Chicago, IL",
@@ -464,6 +406,39 @@
       "title": "Account Manager",
       "location": "Chicago, IL",
       "url": "https://www.linkedin.com/jobs/view/4496169788/",
+      "date_posted": "2026-12-05",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Alexion Pharmaceuticals, Inc.",
+      "title": "Regional Account Manager, IgAN Nephrology, Chicago South, IL",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4498920612/",
+      "date_posted": "2026-12-05",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Evlo AI",
+      "title": "Customer Success Manager",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4497769081/",
+      "date_posted": "2026-12-05",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Epsilon",
+      "title": "Lead Project Manager - Client Onboarding",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4489864381/",
       "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
@@ -473,10 +448,10 @@
   ],
   "new_jobs": [
     {
-      "company": "Fieldstead Advisory",
-      "title": "Project Coordinator",
+      "company": "PRETTY MAFIA",
+      "title": "Digital Marketing Consultant",
       "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497754660/",
+      "url": "https://www.linkedin.com/jobs/view/4498934287/",
       "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
@@ -484,21 +459,10 @@
       ]
     },
     {
-      "company": "Motorola Solutions",
-      "title": "Operations Coordinator",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4466012727/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AreOnePath",
-      "title": "Ocean Import Logistics Coordinator",
+      "company": "C.H. Robinson",
+      "title": "Client Relations Specialist",
       "location": "Orange, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497759499/",
+      "url": "https://www.linkedin.com/jobs/view/4497777018/",
       "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
@@ -506,10 +470,10 @@
       ]
     },
     {
-      "company": "DLA Piper",
-      "title": "Legal Executive Assistant - Litigation",
-      "location": "Los Angeles Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4465699980/",
+      "company": "C.H. Robinson",
+      "title": "Client Relations Specialist - Fast Track Opportunity to Freight Broker",
+      "location": "Orange, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497767457/",
       "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
@@ -517,422 +481,10 @@
       ]
     },
     {
-      "company": "HEALTH ATLAST WEST LA INC",
-      "title": "Sales & Marketing Coordinator Healthcare",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496172413/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "salary": "$18.00/hr - $25.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tax Relief Helpers",
-      "title": "HR Assistant (Recruiting Coordinator)",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496162991/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Account Manager",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474361527/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "James Adams",
-      "title": "Account Manager",
-      "location": "Los Angeles Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4496179358/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "The Home Depot",
-      "title": "Outside Sales Representative - Altadena",
-      "location": "Pasadena, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497555441/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "salary": "$75,000.00/yr - $95,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Amneal Pharmaceuticals",
-      "title": "Endo Sales Representative - Los Angeles, CA",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474537129/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "The Edson Agency",
-      "title": "Remote Sales Representative",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4457602952/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "salary": "$80,000.00/yr - $180,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Business Operations & Strategy Project Manager, New College Grad (Santa Clara, CA)",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496160917/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Abode",
-      "title": "Program Coordinator I",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498926204/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "IXL Learning",
-      "title": "Marketing Associate, Rosetta Stone Consumer",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4481921836/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "The Well",
-      "title": "Wealth Operations Associate",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496178213/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "salary": "$100,000.00/yr - $200,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EY",
-      "title": "Client Technology - Technical Customer Success Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4472553422/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DDN",
-      "title": "Technical Account Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4483144689/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Evlo AI",
-      "title": "Business Development Representative",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497768151/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Evlo AI",
-      "title": "Sales Development Representative",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497770010/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Amneal Pharmaceuticals",
-      "title": "Endo Sales Representative - San Francisco, CA",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474526514/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SanCrest",
-      "title": "Project Coordinator",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4496158944/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NYC Department of Environmental Protection (NYC DEP)",
-      "title": "Executive Assistant to the Commissioner",
-      "location": "Queens, NY",
-      "url": "https://www.linkedin.com/jobs/view/4496179193/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DLA Piper",
-      "title": "Legal Executive Assistant",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4483101951/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Evlo AI",
-      "title": "Digital Marketing Specialist",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4497769084/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Account Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4474357683/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Evlo AI",
-      "title": "Social Media Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4497757547/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Zefr",
-      "title": "Account Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4489837171/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TD",
-      "title": "Associate Private Client Relationship Manager (ARM) - New York, NY",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4490373443/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ovative Group",
-      "title": "Account Manager, Client Services",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4481002131/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lido Advisors",
-      "title": "Associate, Client Relationship Manager",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4498938030/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Skanska",
-      "title": "Assistant Project Manager",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4488998005/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EY",
-      "title": "Client Technology - Technical Customer Success Manager",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4472552417/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "The Edson Agency",
-      "title": "Remote Sales Representative",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4456878839/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "salary": "$80,000.00/yr - $180,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Airport Minority Advisory Council",
-      "title": "Chicago Dept. of Aviation- Project Coordinator",
+      "company": "Alexion Pharmaceuticals, Inc.",
+      "title": "Regional Account Manager, IgAN Nephrology, Chicago South, IL",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4498921705/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Epsilon",
-      "title": "Lead Project Manager - Client Onboarding",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4489864381/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tempus AI",
-      "title": "Associate, Sales Operations",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4497760465/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "val's services",
-      "title": "Regional Sales Representative - Financial Services",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4498913945/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Caplin Steriles USA Inc",
-      "title": "Inside Sales Representative",
-      "location": "Schaumburg, IL",
-      "url": "https://www.linkedin.com/jobs/view/4497542732/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "val's services",
-      "title": "Foodservice Account Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4498921601/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Evlo AI",
-      "title": "Customer Success Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4497769081/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "\u7f8e\u56fdTSI\u96c6\u56e2\u4e2d\u56fd\u516c\u53f8",
-      "title": "North America OEM Account Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4498940073/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "James Adams",
-      "title": "Account Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4496169788/",
+      "url": "https://www.linkedin.com/jobs/view/4498920612/",
       "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
@@ -944,7 +496,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 15,
+    "location": 16,
     "stale": 0
   }
 }
