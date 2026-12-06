@@ -1,49 +1,63 @@
 # 🟦 Indeed — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-12-06 03:27 UTC*
+*Last updated: 2026-12-06 22:02 UTC*
 
-**9 new role(s)** since last run · 50 total in last 24h
+**12 new role(s)** since last run · 20 total in last 24h
 
-### [Entry Level Business Sales Representative](https://www.indeed.com/viewjob?jk=2245d73e54a24e12) — Connect LA
-- 📍 **Location:** Gardena, CA, USA
-- 💰 **Salary:** $62k–$78k/yr
-- 🕒 **Posted:** 2026-12-05
+### [Production Assistant](https://www.indeed.com/viewjob?jk=a002231c7cff22a1) — DMK Engineering Inc.
+- 📍 **Location:** Torrance, CA, USA
+- 💰 **Salary:** $20.60–$23.80/hr
+- 🕒 **Posted:** 2026-12-06
 
-### [Entry Level Customer Service and Sales Representative](https://www.indeed.com/viewjob?jk=5571473fd97859e7) — Connect LA
-- 📍 **Location:** Garden Grove, CA, USA
-- 💰 **Salary:** $62k–$78k/yr
-- 🕒 **Posted:** 2026-12-05
+### [Customer Success Specialist](https://www.indeed.com/viewjob?jk=2cd6980dfc7433f6) — Deloitte
+- 📍 **Location:** Costa Mesa, CA, USA
+- 💰 **Salary:** $42k–$64k/yr
+- 🕒 **Posted:** 2026-12-06
 
-### [In-House Marketing & Social Media Manager](https://www.indeed.com/viewjob?jk=1172c90b6972a35c) — Rafael’s Kitchen/ Mad Coffee
-- 📍 **Location:** Santa Ana, CA, USA
-- 💰 **Salary:** $45k–$65k/yr
-- 🕒 **Posted:** 2026-12-05
-
-### [Business Development Representative](https://www.indeed.com/viewjob?jk=f2ed3c513c53d5c8) — CLERA
+### [Customer Success Specialist](https://www.indeed.com/viewjob?jk=87ce3a343d0c7b4c) — Deloitte
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $70k–$80k/yr
-- 🕒 **Posted:** 2026-12-05
+- 💰 **Salary:** $42k–$64k/yr
+- 🕒 **Posted:** 2026-12-06
 
-### [Revenue Operations Manager](https://www.indeed.com/viewjob?jk=060f3afd837f6887) — Clay Labs
+### [Sales Development Representative](https://www.indeed.com/viewjob?jk=0d2daffaa541933d) — CLERA
+- 📍 **Location:** San Francisco, CA, USA
+- 🕒 **Posted:** 2026-12-06
+
+### [Customer Success Specialist](https://www.indeed.com/viewjob?jk=c61b535fc4903109) — Deloitte
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $146k–$194k/yr
-- 🕒 **Posted:** 2026-12-05
+- 💰 **Salary:** $42k–$64k/yr
+- 🕒 **Posted:** 2026-12-06
 
-### [Sales Operations Consulting Manager](https://www.indeed.com/viewjob?jk=5ff922584c97fd1c) — PwC
+### [Videographer & Social Media Specialist](https://www.indeed.com/viewjob?jk=35016ebe69380733) — 4DS Logistics
+- 📍 **Location:** Brooklyn, NY, USA
+- 💰 **Salary:** $25/hr
+- 🕒 **Posted:** 2026-12-06
+
+### [Business Development Representative (NA)](https://www.indeed.com/viewjob?jk=cc539c9f17b876a2) — FundApps
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $99k–$232k/yr
-- 🕒 **Posted:** 2026-12-05
+- 💰 **Salary:** $76k–$85k/yr
+- 🕒 **Posted:** 2026-12-06
 
-### [Regional Client Experience Associate](https://www.indeed.com/viewjob?jk=86857acc8ba77f65) — PNC Financial Services Group
-- 📍 **Location:** Newark, NJ, USA
-- 💰 **Salary:** $40k–$68k/yr
-- 🕒 **Posted:** 2026-12-05
+### [Business Development Representative (NA)](https://www.indeed.com/viewjob?jk=f301e1149137977c) — FundApps by RegSensus
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $76k–$85k/yr
+- 🕒 **Posted:** 2026-12-06
 
-### [Regional Account Manager, IgAN Nephrology, Chicago South, IL](https://www.indeed.com/viewjob?jk=5950e8d6f819aa3a) — AstraZeneca
+### [Customer Success Specialist](https://www.indeed.com/viewjob?jk=d6feb01ac6cb0318) — Deloitte
+- 📍 **Location:** Atlanta, GA, USA
+- 💰 **Salary:** $42k–$64k/yr
+- 🕒 **Posted:** 2026-12-06
+
+### [Customer Success Specialist](https://www.indeed.com/viewjob?jk=fd8be1e152200afe) — Deloitte
 - 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $153k–$229k/yr
-- 🕒 **Posted:** 2026-12-05
+- 💰 **Salary:** $42k–$64k/yr
+- 🕒 **Posted:** 2026-12-06
 
-### [Account Executive / Territory Sales Representative – Two-Way Radio & Commer](https://www.indeed.com/viewjob?jk=70456f6ea27c800f) — LA Sales Recruiter
+### [Wellness Sales Representative - Naperville, IL](https://www.indeed.com/viewjob?jk=a8f5e7aab1d5b181) — TVG-Medulla, LLC
+- 📍 **Location:** Naperville, IL, USA
+- 💰 **Salary:** $45k–$55k/yr
+- 🕒 **Posted:** 2026-12-06
+
+### [HR & People Operations Coordinator](https://www.indeed.com/viewjob?jk=efaebad51fadd6d6) — ExcelPrep
 - 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $65k–$130k/yr
-- 🕒 **Posted:** 2026-12-05
+- 💰 **Salary:** $55k–$60k/yr
+- 🕒 **Posted:** 2026-12-06
