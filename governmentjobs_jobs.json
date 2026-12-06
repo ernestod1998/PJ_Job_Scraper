@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-05 22:44 UTC",
+  "scraped_at": "2026-12-06 22:50 UTC",
   "total": 6,
-  "new_count": 2,
+  "new_count": 0,
   "jobs": [
     {
       "company": "City of El Monte",
@@ -76,32 +76,7 @@
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "City of El Monte",
-      "title": "Program Coordinator",
-      "location": "El Monte, CA",
-      "url": "https://www.governmentjobs.com/jobs/5567644-0/program-coordinator",
-      "date_posted": "",
-      "salary": "",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "City of Redondo Beach",
-      "title": "Program Coordinator (Part-Time) - Teen Center",
-      "location": "Community Services Department Redondo Beach, CA",
-      "url": "https://www.governmentjobs.com/jobs/5560363-0/program-coordinator-part-time-teen-center",
-      "date_posted": "",
-      "salary": "$22.00 - $25.00 Hourly",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
