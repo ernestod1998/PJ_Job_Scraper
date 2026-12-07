@@ -1,63 +1,49 @@
 # 🟦 Indeed — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-12-06 22:02 UTC*
+*Last updated: 2026-12-07 03:46 UTC*
 
-**12 new role(s)** since last run · 20 total in last 24h
+**9 new role(s)** since last run · 21 total in last 24h
 
-### [Production Assistant](https://www.indeed.com/viewjob?jk=a002231c7cff22a1) — DMK Engineering Inc.
-- 📍 **Location:** Torrance, CA, USA
-- 💰 **Salary:** $20.60–$23.80/hr
+### [Independent Medical Device Sales Representative (1099)](https://www.indeed.com/viewjob?jk=e8eaaa1404e38916) — Miracell
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $3000–$5000/mo
 - 🕒 **Posted:** 2026-12-06
 
-### [Customer Success Specialist](https://www.indeed.com/viewjob?jk=2cd6980dfc7433f6) — Deloitte
-- 📍 **Location:** Costa Mesa, CA, USA
-- 💰 **Salary:** $42k–$64k/yr
+### [Personal Injury Sales Representative](https://www.indeed.com/viewjob?jk=d02a3af404577a2c) — PI Marketing
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $20–$60/hr
 - 🕒 **Posted:** 2026-12-06
 
-### [Customer Success Specialist](https://www.indeed.com/viewjob?jk=87ce3a343d0c7b4c) — Deloitte
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $42k–$64k/yr
+### [Community Outreach Coordinator](https://www.indeed.com/viewjob?jk=ab118429b22afb29) — Swipe Life Community Foundation
+- 📍 **Location:** Oakland, CA, USA
+- 💰 **Salary:** $25–$28/hr
 - 🕒 **Posted:** 2026-12-06
 
-### [Sales Development Representative](https://www.indeed.com/viewjob?jk=0d2daffaa541933d) — CLERA
-- 📍 **Location:** San Francisco, CA, USA
+### [Event Coordinator](https://www.indeed.com/viewjob?jk=81d406a66d23dcee) — Frequency studios NYC LLC
+- 📍 **Location:** Bronx, NY, USA
+- 💰 **Salary:** $20–$30/hr
 - 🕒 **Posted:** 2026-12-06
 
-### [Customer Success Specialist](https://www.indeed.com/viewjob?jk=c61b535fc4903109) — Deloitte
+### [Sales Development Representative](https://www.indeed.com/viewjob?jk=fa28c3a047e19118) — Port53
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $42k–$64k/yr
+- 💰 **Salary:** $70k–$115k/yr
 - 🕒 **Posted:** 2026-12-06
 
-### [Videographer & Social Media Specialist](https://www.indeed.com/viewjob?jk=35016ebe69380733) — 4DS Logistics
-- 📍 **Location:** Brooklyn, NY, USA
-- 💰 **Salary:** $25/hr
-- 🕒 **Posted:** 2026-12-06
-
-### [Business Development Representative (NA)](https://www.indeed.com/viewjob?jk=cc539c9f17b876a2) — FundApps
+### [Field Sales Representative - Medical Devices](https://www.indeed.com/viewjob?jk=36b7418aece40c84) — Endure Industries
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $76k–$85k/yr
+- 💰 **Salary:** $30–$32/hr
 - 🕒 **Posted:** 2026-12-06
 
-### [Business Development Representative (NA)](https://www.indeed.com/viewjob?jk=f301e1149137977c) — FundApps by RegSensus
+### [Medical Sales Representative – Clinical Laboratory (Queens and Long Island)](https://www.indeed.com/viewjob?jk=00590964cbf1e63c) — Coney Island Medical
+- 📍 **Location:** Queens, NY, USA
+- 💰 **Salary:** $68k–$80k/yr
+- 🕒 **Posted:** 2026-12-06
+
+### [Fintech Sales & Business Development Representative](https://www.indeed.com/viewjob?jk=a9961b36aaf5f76a) — Genesis Business Consulting inc
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $76k–$85k/yr
+- 💰 **Salary:** $60k–$72k/yr
 - 🕒 **Posted:** 2026-12-06
 
-### [Customer Success Specialist](https://www.indeed.com/viewjob?jk=d6feb01ac6cb0318) — Deloitte
-- 📍 **Location:** Atlanta, GA, USA
-- 💰 **Salary:** $42k–$64k/yr
-- 🕒 **Posted:** 2026-12-06
-
-### [Customer Success Specialist](https://www.indeed.com/viewjob?jk=fd8be1e152200afe) — Deloitte
-- 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $42k–$64k/yr
-- 🕒 **Posted:** 2026-12-06
-
-### [Wellness Sales Representative - Naperville, IL](https://www.indeed.com/viewjob?jk=a8f5e7aab1d5b181) — TVG-Medulla, LLC
-- 📍 **Location:** Naperville, IL, USA
-- 💰 **Salary:** $45k–$55k/yr
-- 🕒 **Posted:** 2026-12-06
-
-### [HR & People Operations Coordinator](https://www.indeed.com/viewjob?jk=efaebad51fadd6d6) — ExcelPrep
-- 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $55k–$60k/yr
+### [Executive Assistant](https://www.indeed.com/viewjob?jk=a9dbd439a0382ba5) — Grecian Delight | Kronos Foods Corp
+- 📍 **Location:** Elk Grove Village, IL, USA
+- 💰 **Salary:** $80k–$95k/yr
 - 🕒 **Posted:** 2026-12-06
