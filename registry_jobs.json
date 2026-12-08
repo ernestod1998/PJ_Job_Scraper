@@ -1,57 +1,673 @@
 {
-  "scraped_at": "2026-12-06 21:43 UTC",
-  "total": 39,
-  "new_count": 35,
+  "scraped_at": "2026-12-08 03:25 UTC",
+  "total": 89,
+  "new_count": 89,
   "jobs": [
     {
-      "company": "ZT Systems",
-      "title": "Manufacturing Operations Coordinator",
-      "location": "Secaucus, NJ",
-      "url": "https://connect.wd1.myworkdayjobs.com/ztsystemscareers/job/Secaucus-NJ/Manufacturing-Operations-Coordinator_R-105769",
-      "date_posted": "Posted 2 Days Ago",
-      "ats": "Workday",
+      "company": "Bisnow",
+      "title": "Business Development Representative",
+      "location": "New York City",
+      "url": "https://jobs.lever.co/bisnow/cf2c8993-c82f-49c8-9197-e6450e1a1e16",
+      "date_posted": "2026-11-13",
+      "ats": "Lever",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Cushman & Wakefield",
-      "title": "Marketing Specialist, Operations",
-      "location": "Atlanta, Georgia, USA",
-      "url": "https://cw.wd1.myworkdayjobs.com/external/job/CW-Site---USA---SC---Charleston---115-Central-Island-Street/Marketing-Specialist--Operations_R345535-1",
-      "date_posted": "Posted 4 Days Ago",
-      "ats": "Workday",
+      "company": "Bisnow",
+      "title": "Content Marketing Editor",
+      "location": "New York City",
+      "url": "https://jobs.lever.co/bisnow/8dc018aa-5b2d-4c49-9943-645086be4a26",
+      "date_posted": "2026-12-04",
+      "ats": "Lever",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Dataminr",
-      "title": "Customer Success Manager",
+      "company": "Bisnow",
+      "title": "Entry Level Business Development Representative",
+      "location": "Los Angeles",
+      "url": "https://jobs.lever.co/bisnow/2a65009b-2469-4860-9733-8d94e085947d",
+      "date_posted": "2026-11-11",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bisnow",
+      "title": "Entry Level Business Development Representative",
+      "location": "Chicago",
+      "url": "https://jobs.lever.co/bisnow/475fc1f9-8deb-4a72-a44f-37382163e2a1",
+      "date_posted": "2026-11-11",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bisnow",
+      "title": "Entry Level Business Development Representative",
+      "location": "New York City",
+      "url": "https://jobs.lever.co/bisnow/66062ff9-01ac-4f15-b2ac-8b2b98ac9373",
+      "date_posted": "2026-11-11",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bisnow",
+      "title": "Entry Level Business Development Representative",
+      "location": "Chicago",
+      "url": "https://jobs.lever.co/bisnow/94aebc53-14c6-41a1-98b2-96b9053d755b",
+      "date_posted": "2026-10-26",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bisnow",
+      "title": "Entry Level Business Development Representative",
+      "location": "New York City",
+      "url": "https://jobs.lever.co/bisnow/a95dd292-ddb4-4ad6-b249-7d7507c87487",
+      "date_posted": "2026-01-12",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bisnow",
+      "title": "Entry Level Business Development Representative",
+      "location": "Chicago",
+      "url": "https://jobs.lever.co/bisnow/c1ec4b98-cc31-4eed-bae3-7f8a78c025ef",
+      "date_posted": "2026-11-13",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CX2",
+      "title": "SDR Engineer",
+      "location": "El Segundo, CA",
+      "url": "https://jobs.lever.co/cx2/e01c9ad1-df1a-4cf3-b797-7a633a3ff7af",
+      "date_posted": "2026-11-24",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CX2",
+      "title": "Technical Account Manager (TAM)",
+      "location": "El Segundo, CA",
+      "url": "https://jobs.lever.co/cx2/c5371d06-dd0d-4498-a648-e13d92053828",
+      "date_posted": "2026-11-23",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "FinQuery",
+      "title": "Sales Development Representative (SDR)",
+      "location": "Atlanta, GA",
+      "url": "https://jobs.lever.co/finquery/763b1be4-025b-4289-a8d4-ec0727fa7a78",
+      "date_posted": "2025-09-08",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Greenlight",
+      "title": "Business Development Representative",
+      "location": "Atlanta, GA",
+      "url": "https://jobs.lever.co/greenlight/0cad9e47-c7e8-4ce6-8e62-9afb17a04ed0",
+      "date_posted": "2026-06-12",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Business Operations Analyst",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/26937957-8c78-4835-bc10-bdb3c8d78931",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Business Operations Associate",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/f8d74d93-d64c-43fe-83c6-7f5525b8bfe1",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Business Operations Manager",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/93c73b0b-a965-411a-916e-422c2f02287d",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Customer Success Lead",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/bfe54a80-2736-4c44-868a-79971a11d599",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Growth Marketing Lead",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/b39022b8-15bc-4a82-bb49-bc7b7ad6a6b2",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Growth Strategy & Operations Associate",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/b000e904-0c59-4c81-b7ad-a6f2844a94d6",
+      "date_posted": "2026-11-18",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Marketing Associate",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/9fc928a8-9423-4183-a047-b79096f2c792",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Recruiting Coordinator",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/714e298e-c550-450c-9c1d-c573c9f538ae",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Sales Development Representative",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/f6ebe0aa-ba07-4b9b-86f6-8f40ca652a8d",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Sales Operations Analyst",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/9af1a013-7bc9-471f-bf9f-431478e1fbbc",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Sales Operations Manager",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/9930f25f-3a6d-4bd3-81b7-51969089f71c",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Tinder",
+      "title": "Associate Social Media Manager",
+      "location": "Los Angeles, California",
+      "url": "https://jobs.lever.co/matchgroup/c52f084d-82ff-4ae9-9905-d744e4bb8ffa",
+      "date_posted": "2026-10-12",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Tinder",
+      "title": "Business Development Operations Specialist",
+      "location": "Los Angeles, California",
+      "url": "https://jobs.lever.co/matchgroup/230733db-0bff-4381-bb96-ae7320b54411",
+      "date_posted": "2026-10-20",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Tinder",
+      "title": "Lead Researcher, Cultural & Consumer Insights",
+      "location": "New York, New York",
+      "url": "https://jobs.lever.co/matchgroup/9e34dbb2-d9d3-4462-8694-5e7dbcc6b94c",
+      "date_posted": "2026-11-02",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Metergy Solutions",
+      "title": "Client Success Manager",
+      "location": "New York, New York",
+      "url": "https://jobs.lever.co/metergysolutions/bb01534f-611e-4b51-bf88-61a92aef52cb",
+      "date_posted": "2026-07-24",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Metergy Solutions",
+      "title": "Client Success Specialist",
+      "location": "New York, New York",
+      "url": "https://jobs.lever.co/metergysolutions/56c343c0-062a-4681-8882-7ecec5b2c127",
+      "date_posted": "2026-09-18",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "title": "Forward Deployed Enablement Engineer - Customer Success",
       "location": "New York, NY",
-      "url": "https://dataminr.wd12.myworkdayjobs.com/Dataminr/job/New-York-NY/Customer-Success-Manager_JR2141",
-      "date_posted": "Posted 24 Days Ago",
-      "ats": "Workday",
+      "url": "https://jobs.lever.co/palantir/4cba9c95-d16f-440d-83e7-2352480f689f",
+      "date_posted": "2024-11-13",
+      "ats": "Lever",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "The Walt Disney Company",
-      "title": "Executive Assistant, Content & Inclusion",
-      "location": "Burbank, CA, USA",
-      "url": "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Burbank-CA-USA/Executive-Assistant--Content---Inclusion_10160613-1",
-      "date_posted": "Posted 23 Days Ago",
-      "ats": "Workday",
+      "company": "Palantir",
+      "title": "Legal Operations Specialist",
+      "location": "New York, NY",
+      "url": "https://jobs.lever.co/palantir/18383723-04a2-44ae-ae58-1166a76f0859",
+      "date_posted": "2025-02-24",
+      "ats": "Lever",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "The Walt Disney Company",
-      "title": "Production Assistant",
-      "location": "Burbank, CA, USA",
-      "url": "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Burbank-CA-USA/Production-Assistant_10136120-2",
+      "company": "Palantir",
+      "title": "Legal Operations Specialist",
+      "location": "Palo Alto, CA",
+      "url": "https://jobs.lever.co/palantir/3c0c9552-f4ae-4467-b032-5809d2d62724",
+      "date_posted": "2026-09-03",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "title": "Talent Coordinator",
+      "location": "New York, NY",
+      "url": "https://jobs.lever.co/palantir/4186c7e2-1fc4-4049-81fb-fa98efb9d1de",
+      "date_posted": "2024-12-16",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Pigment",
+      "title": "Customer Success Lead - San Francisco",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/pigment/104912fb-cc2b-4199-8d04-504d06ba4f5c",
+      "date_posted": "2026-11-04",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Pigment",
+      "title": "Customer Success Manager, EPM  - San Francisco, Austin, New York or Toronto",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/pigment/f5471302-f110-4940-a509-f18ece1bdd3d",
+      "date_posted": "2026-05-13",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Pigment",
+      "title": "Technical Account Manager, Success Advisory - San Francisco",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/pigment/c52b57cb-aec0-44c9-ad32-eee814affcb0",
+      "date_posted": "2026-07-14",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PlusAI",
+      "title": "Vehicle Operations Specialist",
+      "location": "Fremont, CA",
+      "url": "https://jobs.lever.co/plus-2/4afbf05b-6448-4e2b-b607-10383aca103f",
+      "date_posted": "2026-10-05",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Provectus",
+      "title": "Business Development & Partnerships Associate",
+      "location": "New York, New York",
+      "url": "https://jobs.lever.co/provectus/cc1f45e3-3238-4f1d-90dc-a31fc1b078df",
+      "date_posted": "2026-10-30",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Regal",
+      "title": "Business Development Representative",
+      "location": "New York, New York",
+      "url": "https://jobs.lever.co/regal.ai/8eaa923d-f4a1-4f8c-80b2-fbb9471dfda0",
+      "date_posted": "2026-05-26",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Side",
+      "title": "Sales Development Representative",
+      "location": "San Francisco, California",
+      "url": "https://jobs.lever.co/sideinc/e2ac5cd8-5dff-4f14-83f4-617fbbc862dd",
+      "date_posted": "2026-10-20",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SunSource",
+      "title": "Account Manager - Instrumentation & Valves Products",
+      "location": "Atlanta, GA 30360",
+      "url": "https://jobs.lever.co/sunsrce/ce0e90e7-c7c0-40f6-9f8e-82bba5286222",
+      "date_posted": "2026-07-31",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SunSource",
+      "title": "Field Sales Representative - Fluid Handling Solutions - San Jose, CA",
+      "location": "San Jose, CA 95131",
+      "url": "https://jobs.lever.co/sunsrce/3059795e-2c6a-4db1-8661-e68e30cada48",
+      "date_posted": "2026-10-20",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SunSource",
+      "title": "Industrial Sales Account Manager Trainee \u2013 Development Program",
+      "location": "Chicago, IL 60601",
+      "url": "https://jobs.lever.co/sunsrce/c57bad59-59c3-4e84-ad2c-6efcc1e83957",
+      "date_posted": "2026-05-04",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SunSource",
+      "title": "Inside Sales Representative - Instrumentation Products",
+      "location": "Marietta, GA 30067",
+      "url": "https://jobs.lever.co/sunsrce/a4da977d-36e1-47a3-b4d4-1d5719722eb5",
+      "date_posted": "2026-09-04",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AHEAD",
+      "title": "Executive Assistant",
+      "location": "New York, New York",
+      "url": "https://jobs.lever.co/thinkahead/a2058a5e-8a1b-4ba6-ba34-2926f2a88176",
+      "date_posted": "2026-10-14",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AHEAD",
+      "title": "Executive Assistant",
+      "location": "Chicago, Illinois",
+      "url": "https://jobs.lever.co/thinkahead/a38ebbfd-c54b-4888-886e-d29a4757e0f8",
+      "date_posted": "2026-11-20",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AHEAD",
+      "title": "Field Marketing Manager, West",
+      "location": "Los Angeles, California",
+      "url": "https://jobs.lever.co/thinkahead/96907b42-8e2d-4fc4-b731-01c384ec0bcc",
+      "date_posted": "2026-08-12",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Toyota Research Institute",
+      "title": "Executive Assistant",
+      "location": "Los Altos, CA",
+      "url": "https://jobs.lever.co/tri/70c2f0c5-c1e0-452e-9f57-82fc7e08d7bd",
+      "date_posted": "2026-08-24",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Account Manager - LearnGxP",
+      "location": "California - San Francisco",
+      "url": "https://jobs.lever.co/veeva/cdd19071-2c85-4ce3-a60a-0640bdfde987",
+      "date_posted": "2024-03-04",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Account Manager - LearnGxP",
+      "location": "Illinois - Chicago",
+      "url": "https://jobs.lever.co/veeva/f732ad4f-c8bc-4b17-9eaf-d192efcd659a",
+      "date_posted": "2024-03-01",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Associate Manager - Field Marketing",
+      "location": "New York - New York City",
+      "url": "https://jobs.lever.co/veeva/666b1017-7c2a-46a4-8d42-6ae69970d93f",
+      "date_posted": "2026-10-06",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Content Marketing - Manager",
+      "location": "New York - New York City",
+      "url": "https://jobs.lever.co/veeva/51967157-70f7-40fd-9044-12b39b5a5d1b",
+      "date_posted": "2026-10-01",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Customer Success Manager - Quality",
+      "location": "Illinois - Chicago",
+      "url": "https://jobs.lever.co/veeva/579e0618-1cf5-46d7-a6cd-3360c66103f9",
+      "date_posted": "2026-10-08",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Field Marketing - Associate Manager / Manager",
+      "location": "New York - New York City",
+      "url": "https://jobs.lever.co/veeva/86e1b928-00f4-4991-ad4c-b33e88d59d24",
+      "date_posted": "2021-06-04",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Marketing Analytics - Client Services Associate - July 2027 Start Date - ADP",
+      "location": "New York - New York City",
+      "url": "https://jobs.lever.co/veeva/2d2cce21-bba9-42e7-b1b8-e5cf83ebe4c2",
+      "date_posted": "2023-08-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Product Marketing Associate Manager - Commercial Content",
+      "location": "New York - New York City",
+      "url": "https://jobs.lever.co/veeva/9e66f563-e3ea-4587-a691-80ca3b3836de",
+      "date_posted": "2026-09-04",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Talent Operations Associate",
+      "location": "New York - New York City",
+      "url": "https://jobs.lever.co/veeva/0287a2b0-5972-4bff-89c2-36e2a36dc4a8",
+      "date_posted": "2026-11-10",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Xsolla",
+      "title": "Field Marketing Manager, Americas",
+      "location": "Los Angeles, United States",
+      "url": "https://jobs.lever.co/xsolla/774add71-dde5-42f9-9b25-11618d7b60d8",
+      "date_posted": "2026-11-19",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Zen Educate",
+      "title": "Account Manager",
+      "location": "Los Angeles",
+      "url": "https://jobs.lever.co/zeneducate/8569ef86-2c2c-489d-847a-18c894b3b778",
+      "date_posted": "2026-11-10",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Zen Educate",
+      "title": "Account Manager",
+      "location": "Chicago",
+      "url": "https://jobs.lever.co/zeneducate/f9cbd9be-472c-4897-9782-7390118fd9c4",
+      "date_posted": "2026-11-10",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Zen Educate",
+      "title": "Customer Success Specialist",
+      "location": "Chicago",
+      "url": "https://jobs.lever.co/zeneducate/39b50f77-d62c-47e9-bca7-75a17f5b44cf",
+      "date_posted": "2026-11-11",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Airgas",
+      "title": "Account Manager",
+      "location": "Oakland, NJ (Plant) - Retail shop",
+      "url": "https://airliquidehr.wd3.myworkdayjobs.com/airgasexternalcareer/job/Oakland-NJ-Plant---Retail-shop/Account-Manager_R10092770",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -59,43 +675,54 @@
       ]
     },
     {
-      "company": "Dow Jones",
-      "title": "Sales Development Representative",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Sales-Development-Representative_Job_Req_56764-1",
-      "date_posted": "Posted 2 Days Ago",
+      "company": "Analytical Mechanics Associates",
+      "title": "Business Operations Manager",
+      "location": "Mountain View, CA",
+      "url": "https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Mountain-View-CA/Business-Operations-Manager_R-100756",
+      "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Dow Jones",
-      "title": "Client Success Manager",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Client-Success-Manager_Job_Req_56567-1",
-      "date_posted": "Posted 3 Days Ago",
+      "company": "Andersen Corporation",
+      "title": "Events & Retail Marketing Rep - CHICAGO",
+      "location": "Des Plaines, IL",
+      "url": "https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Des-Plaines-IL/Events---Retail-Marketing-Rep---CHICAGO_R-944",
+      "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Dow Jones",
-      "title": "Manager, Integrated Marketing",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Manager--Integrated-Marketing_Job_Req_56416",
-      "date_posted": "Posted 18 Days Ago",
+      "company": "Andersen Corporation",
+      "title": "Direct Marketing Associate - CHICAGO",
+      "location": "Des Plaines, IL",
+      "url": "https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Des-Plaines-IL/Direct-Marketing-Associate---CHICAGO_R-936",
+      "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Dow Jones",
-      "title": "Client Success Manager",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Client-Success-Manager_Job_Req_54977",
+      "company": "Andersen Corporation",
+      "title": "Sales Representative - Chicago",
+      "location": "Des Plaines, IL",
+      "url": "https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Des-Plaines-IL/Sales-Representative---Chicago_R-970",
+      "date_posted": "Posted Today",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Applied Fluid Power",
+      "title": "Project Coordinator",
+      "location": "Schaumburg, IL",
+      "url": "https://applied.wd501.myworkdayjobs.com/applied/job/Charlotte-NC/Project-Coordinator_JR105883",
       "date_posted": "Posted 20 Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -103,21 +730,10 @@
       ]
     },
     {
-      "company": "Dow Jones",
-      "title": "Account Manager, Corporate Subscriptions",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Account-Manager--Corporate-Subscriptions_Job_Req_56264-1",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Dow Jones",
+      "company": "Applied Fluid Power",
       "title": "Account Manager",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Account-Manager_Job_Req_54468",
+      "location": "Newark, CA",
+      "url": "https://applied.wd501.myworkdayjobs.com/applied/job/Newark-CA/Account-Manager_JR103772",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -125,208 +741,21 @@
       ]
     },
     {
-      "company": "Dow Jones",
-      "title": "Account Manager, GRI",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Account-Manager--GRI_Job_Req_54883",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Dow Jones",
-      "title": "Manager, Account Management",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Manager--Account-Management_Job_Req_52902",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Dow Jones",
-      "title": "Event Operations Coordinator",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Event-Operations-Coordinator_Job_Req_56300",
-      "date_posted": "Posted 30 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Dyson",
-      "title": "National Account Manager, Home",
-      "location": "United States - Chicago Office",
-      "url": "https://dyson.wd3.myworkdayjobs.com/dyson_careers/job/United-States---Chicago-Office/National-Account-Manager--Home_JR39391",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "eBay",
-      "title": "BD and Account Management, Ads Brands",
-      "location": "New York City",
-      "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/New-York-City/BD-and-Account-Management--Ads-Brands_R0077055",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Essex",
-      "title": "Operations Coordinator",
-      "location": "Bay Area - Peninsula",
-      "url": "https://essex.wd5.myworkdayjobs.com/essexcareers/job/Bay-Area---Peninsula/Operations-Coordinator_R9452",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Essex",
-      "title": "Operations Coordinator",
-      "location": "Los Angeles - West",
-      "url": "https://essex.wd5.myworkdayjobs.com/essexcareers/job/Los-Angeles---West/Operations-Coordinator_R9577",
-      "date_posted": "Posted 26 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Essex",
-      "title": "Inside Sales Representative, Leasing",
-      "location": "Bay Area - South",
-      "url": "https://essex.wd5.myworkdayjobs.com/essexcareers/job/Bay-Area---South/Inside-Sales-Representative--Leasing_R9616",
-      "date_posted": "Posted 3 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Faith Technologies",
-      "title": "Electrical Assistant Project Manager - Commissioning",
-      "location": "GA - Atlanta",
-      "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/Nationwide/Electrical-Assistant-Project-Manager---Commissioning_R11505-1",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ferguson",
-      "title": "Inside Sales Representative",
-      "location": "Mountain View, CA",
-      "url": "https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Mountain-View-CA/Inside-Sales-Representative_R-142375",
-      "date_posted": "Posted 12 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FOX",
-      "title": "Executive Assistant, Fox Alternative Entertainment Production",
-      "location": "Los Angeles, California, USA",
-      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Executive-Assistant--Fox-Alternative-Entertainment-Production_R50034626",
-      "date_posted": "Posted 3 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FOX",
-      "title": "Assistant, Publicity, Talent Relations & Corporate Communications",
-      "location": "Los Angeles, California, USA",
-      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Assistant--Publicity--Talent-Relations---Corporate-Communications_R50034624",
-      "date_posted": "Posted 3 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FOX",
-      "title": "Associate Project Manager, Graphics",
-      "location": "New York, New York, USA",
-      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Associate-Project-Manager--Media-Production-Group_R50034192",
-      "date_posted": "Posted 6 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Geico",
-      "title": "Manager, Marketing Communications",
-      "location": "New York City, NY",
-      "url": "https://geico.wd1.myworkdayjobs.com/External/job/New-York-City-NY/Manager--Marketing-Communications_R0066694",
-      "date_posted": "Posted 18 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Generac",
-      "title": "Customer Success Manager",
-      "location": "New York City, NY - USA",
-      "url": "https://generac.wd5.myworkdayjobs.com/external/job/Toronto-Canada/Customer-Success-Manager_JR17627",
-      "date_posted": "Posted 26 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Genuine Parts Company",
-      "title": "Category Marketing Coordinator",
-      "location": "Atlanta, GA, USA",
-      "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA-USA/Category-Marketing-Coordinator_R26_0000040105",
-      "date_posted": "Posted 2 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Bank of America",
-      "title": "Market Client Relationship Manager",
-      "location": "Los Angeles",
-      "url": "https://ghr.wd1.myworkdayjobs.com/us-emplsv/job/Los-Angeles/Market-Client-Relationship-Manager_26017160-2",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Voya Financial",
+      "company": "Ares Management",
       "title": "Executive Assistant",
       "location": "New York, NY",
-      "url": "https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/New-York-NY/Sr-Administrative-Assistant_JR0033131",
-      "date_posted": "Posted 6 Days Ago",
+      "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Executive-Assistant_R8451",
+      "date_posted": "",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Graco",
-      "title": "Account Manager",
-      "location": "Atlanta, Georgia, USA",
-      "url": "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Atlanta-Georgia-USA/Account-Manager_R0022835",
+      "company": "Astreya",
+      "title": "Project Coordinator II",
+      "location": "Fremont, CA",
+      "url": "https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/Fremont-CA/Project-Coordinator-II_R0017670",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -334,10 +763,76 @@
       ]
     },
     {
-      "company": "H.B. Fuller",
-      "title": "Strategic Account Manager - BTRS",
-      "location": "Chicago, Illinois, USA",
-      "url": "https://hbfuller.wd1.myworkdayjobs.com/Careers/job/United-States/Strategic-Account-Manager---BTRS_R26_0000002164",
+      "company": "AT&T",
+      "title": "Executive Assistant",
+      "location": "USA:GA:Atlanta / 1057 Lenox Park Blvd Ne - Adm:1057 Lenox Park Blvd Ne",
+      "url": "https://att.wd1.myworkdayjobs.com/ATTGeneral/job/USAGAAtlanta--1057-Lenox-Park-Blvd-Ne---Adm1057-Lenox-Park-Blvd-Ne/Executive-Assistant_R-129492",
+      "date_posted": "Posted Today",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AT&T",
+      "title": "Business Sales Representative \u2013 Territory Accounts",
+      "location": "Chicago, Illinois",
+      "url": "https://att.wd1.myworkdayjobs.com/ATTGeneral/job/Chicago-Illinois/Business-Sales-Representative---Territory-Accounts_R-126409",
+      "date_posted": "Posted 5 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AT&T",
+      "title": "Business Sales Representative \u2013 Territory Accounts",
+      "location": "Atlanta, Georgia",
+      "url": "https://att.wd1.myworkdayjobs.com/ATTGeneral/job/Atlanta-Georgia/Business-Sales-Representative---Territory-Accounts_R-126628",
+      "date_posted": "Posted 5 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AT&T",
+      "title": "Business Sales Representative \u2013 Territory Accounts\u00a0",
+      "location": "Atlanta, Georgia",
+      "url": "https://att.wd1.myworkdayjobs.com/ATTGeneral/job/Atlanta-Georgia/Business-Sales-Representative---Territory-Accounts-_R-128921",
+      "date_posted": "Posted 20 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AT&T",
+      "title": "Business Sales Representative \u2013 Territory Accounts",
+      "location": "Tustin, California",
+      "url": "https://att.wd1.myworkdayjobs.com/ATTGeneral/job/Tustin-California/Business-Sales-Representative---Territory-Accounts_R-128429",
+      "date_posted": "Posted 27 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Axos Bank",
+      "title": "Customer Success Associate",
+      "location": "Lombard, IL",
+      "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Lombard-IL/Customer-Success-Associate_JR5893",
+      "date_posted": "Posted 19 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Axos Bank",
+      "title": "Client Operations Specialist, Zenith",
+      "location": "Woodland Hills, CA",
+      "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Woodland-Hills-CA/Client-Operations-Specialist--Zenith_JR5821",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -345,76 +840,120 @@
       ]
     },
     {
-      "company": "HD Supply",
-      "title": "Merchandising Project Coordinator",
-      "location": "Atlanta-GA-US",
-      "url": "https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Project-Manager_R26005498",
-      "date_posted": "Posted 23 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hitachi",
-      "title": "Sales Coordinator (Central Territory)",
-      "location": "(HIESA) Chicago",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/HIESA-Chicago/Sales-Coordinator--Central-Territory-_R0133103",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hitachi",
-      "title": "Program Coordinator, Physical AI Program, R&D Division",
-      "location": "Santa Clara, California, United States",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Program-Coordinator--Physical-AI-Program--R-D-Division_R0151823",
-      "date_posted": "Posted 25 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "HNTB",
-      "title": "Project Coordinator",
+      "company": "Bacardi",
+      "title": "Account Manager - Atlanta, GA",
       "location": "Atlanta, GA",
-      "url": "https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Atlanta-GA/Project-Coordinator_R-32489",
-      "date_posted": "Posted 18 Days Ago",
+      "url": "https://bacardi.wd3.myworkdayjobs.com/Jobs_Bacardi/job/Atlanta-GA/Account-Manager---Atlanta--GA_R26_02021",
+      "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Horizon media",
+      "company": "Brown & Brown Insurance",
+      "title": "Assistant Account Manager",
+      "location": "New York, NY, USA",
+      "url": "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/New-York-NY-USA/Assistant-Account-Manager_R26_0000004171",
+      "date_posted": "Posted 3 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "BlackLine",
+      "title": "Executive Assistant and Communications Lead",
+      "location": "Pleasanton",
+      "url": "https://blackline.wd108.myworkdayjobs.com/BlackLineCareers/job/Pleasanton/Executive-Assistant-and-Communications-Lead_001731",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "BlackLine",
+      "title": "Executive Assistant and IT Communications Lead",
+      "location": "Pleasanton",
+      "url": "https://blackline.wd108.myworkdayjobs.com/BlackLineCareers/job/Pleasanton/Executive-Assistant-and-IT-Communications-Lead_002103",
+      "date_posted": "Posted 3 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bloom Energy",
+      "title": "Executive Assistant",
+      "location": "San Jose, California",
+      "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Executive-Assistant_JR-23302",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "The Boeing Company",
+      "title": "Control Account Manager (Associate or Mid-Level)",
+      "location": "USA - Long Beach, CA",
+      "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Long-Beach-CA/Control-Account-Manager--Associate-or-Mid-Level-_JR2026527753-2",
+      "date_posted": "Posted 13 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CHEP",
+      "title": "Inside Sales Representative",
+      "location": "Milan, Lombardy, Italy",
+      "url": "https://brambles.wd5.myworkdayjobs.com/Brambles_Careers/job/Milan-Lombardy-Italy/Inside-Sales-Representative_JR25315",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Broadridge",
+      "title": "Client Success Executive",
+      "location": "Newark, NJ",
+      "url": "https://broadridge.wd5.myworkdayjobs.com/careers/job/Newark-NJ/Client-Success-Executive_JR1083858",
+      "date_posted": "Posted 17 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Brookfield",
+      "title": "Project Manager, Digital Marketing (Contract)",
+      "location": "New York, New York",
+      "url": "https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Project-Manager--Digital-Marketing--Contract-_R2053706-1",
+      "date_posted": "",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Brookfield",
       "title": "Executive Assistant",
       "location": "New York, New York",
-      "url": "https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Executive-Assistant_R0017840",
-      "date_posted": "Posted 2 Days Ago",
+      "url": "https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Executive-Assistant---Administrative-Assistant_R2053106",
+      "date_posted": "",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Hewlett Packard Enterprise",
-      "title": "Associate Brand Marketing Manager",
-      "location": "Sunnyvale, California, United States of America",
-      "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Associate-Brand-Marketing-Manager_1218537-2",
-      "date_posted": "Posted 12 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hewlett Packard Enterprise",
-      "title": "Customer Success Manager Intern",
-      "location": "Alpharetta, Georgia, United States of America",
-      "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Alpharetta-Georgia-United-States-of-America/Customer-Success-Manager-Intern_1214116",
+      "company": "Capital Group",
+      "title": "Institutional Client Relationship Manager",
+      "location": "Chicago",
+      "url": "https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers/job/Chicago/Institutional-Client-Relationship-Manager_JR6795",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -422,10 +961,21 @@
       ]
     },
     {
-      "company": "Hospital for Special Surgery (HSS)",
-      "title": "Associate Project Manager, Facilities Activation & Regulatory",
+      "company": "Capital One",
+      "title": "Executive Assistant",
       "location": "New York, NY",
-      "url": "https://hss.wd1.myworkdayjobs.com/HSS_Careers/job/New-York-NY/Associate-Project-Manager--Facilities-Activation---Regulatory_JR2026-105913",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Executive-Assistant_R1006252-1",
+      "date_posted": "Posted 6 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Cardinal Health",
+      "title": "Territory Sales Representative - Surgery Centers",
+      "location": "GA-Georgia-FIELD Atlanta Metro",
+      "url": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/GA-Georgia-FIELD-Atlanta-Metro/Territory-Sales-Representative---Surgery-Centers_20190340",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -435,54 +985,670 @@
   ],
   "new_jobs": [
     {
-      "company": "ZT Systems",
-      "title": "Manufacturing Operations Coordinator",
-      "location": "Secaucus, NJ",
-      "url": "https://connect.wd1.myworkdayjobs.com/ztsystemscareers/job/Secaucus-NJ/Manufacturing-Operations-Coordinator_R-105769",
-      "date_posted": "Posted 2 Days Ago",
-      "ats": "Workday",
+      "company": "Bisnow",
+      "title": "Business Development Representative",
+      "location": "New York City",
+      "url": "https://jobs.lever.co/bisnow/cf2c8993-c82f-49c8-9197-e6450e1a1e16",
+      "date_posted": "2026-11-13",
+      "ats": "Lever",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Cushman & Wakefield",
-      "title": "Marketing Specialist, Operations",
-      "location": "Atlanta, Georgia, USA",
-      "url": "https://cw.wd1.myworkdayjobs.com/external/job/CW-Site---USA---SC---Charleston---115-Central-Island-Street/Marketing-Specialist--Operations_R345535-1",
-      "date_posted": "Posted 4 Days Ago",
-      "ats": "Workday",
+      "company": "Bisnow",
+      "title": "Content Marketing Editor",
+      "location": "New York City",
+      "url": "https://jobs.lever.co/bisnow/8dc018aa-5b2d-4c49-9943-645086be4a26",
+      "date_posted": "2026-12-04",
+      "ats": "Lever",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Dataminr",
-      "title": "Customer Success Manager",
+      "company": "Bisnow",
+      "title": "Entry Level Business Development Representative",
+      "location": "Los Angeles",
+      "url": "https://jobs.lever.co/bisnow/2a65009b-2469-4860-9733-8d94e085947d",
+      "date_posted": "2026-11-11",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bisnow",
+      "title": "Entry Level Business Development Representative",
+      "location": "Chicago",
+      "url": "https://jobs.lever.co/bisnow/475fc1f9-8deb-4a72-a44f-37382163e2a1",
+      "date_posted": "2026-11-11",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bisnow",
+      "title": "Entry Level Business Development Representative",
+      "location": "New York City",
+      "url": "https://jobs.lever.co/bisnow/66062ff9-01ac-4f15-b2ac-8b2b98ac9373",
+      "date_posted": "2026-11-11",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bisnow",
+      "title": "Entry Level Business Development Representative",
+      "location": "Chicago",
+      "url": "https://jobs.lever.co/bisnow/94aebc53-14c6-41a1-98b2-96b9053d755b",
+      "date_posted": "2026-10-26",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bisnow",
+      "title": "Entry Level Business Development Representative",
+      "location": "New York City",
+      "url": "https://jobs.lever.co/bisnow/a95dd292-ddb4-4ad6-b249-7d7507c87487",
+      "date_posted": "2026-01-12",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bisnow",
+      "title": "Entry Level Business Development Representative",
+      "location": "Chicago",
+      "url": "https://jobs.lever.co/bisnow/c1ec4b98-cc31-4eed-bae3-7f8a78c025ef",
+      "date_posted": "2026-11-13",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CX2",
+      "title": "SDR Engineer",
+      "location": "El Segundo, CA",
+      "url": "https://jobs.lever.co/cx2/e01c9ad1-df1a-4cf3-b797-7a633a3ff7af",
+      "date_posted": "2026-11-24",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CX2",
+      "title": "Technical Account Manager (TAM)",
+      "location": "El Segundo, CA",
+      "url": "https://jobs.lever.co/cx2/c5371d06-dd0d-4498-a648-e13d92053828",
+      "date_posted": "2026-11-23",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "FinQuery",
+      "title": "Sales Development Representative (SDR)",
+      "location": "Atlanta, GA",
+      "url": "https://jobs.lever.co/finquery/763b1be4-025b-4289-a8d4-ec0727fa7a78",
+      "date_posted": "2025-09-08",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Greenlight",
+      "title": "Business Development Representative",
+      "location": "Atlanta, GA",
+      "url": "https://jobs.lever.co/greenlight/0cad9e47-c7e8-4ce6-8e62-9afb17a04ed0",
+      "date_posted": "2026-06-12",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Business Operations Analyst",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/26937957-8c78-4835-bc10-bdb3c8d78931",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Business Operations Associate",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/f8d74d93-d64c-43fe-83c6-7f5525b8bfe1",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Business Operations Manager",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/93c73b0b-a965-411a-916e-422c2f02287d",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Customer Success Lead",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/bfe54a80-2736-4c44-868a-79971a11d599",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Growth Marketing Lead",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/b39022b8-15bc-4a82-bb49-bc7b7ad6a6b2",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Growth Strategy & Operations Associate",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/b000e904-0c59-4c81-b7ad-a6f2844a94d6",
+      "date_posted": "2026-11-18",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Marketing Associate",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/9fc928a8-9423-4183-a047-b79096f2c792",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Recruiting Coordinator",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/714e298e-c550-450c-9c1d-c573c9f538ae",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Sales Development Representative",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/f6ebe0aa-ba07-4b9b-86f6-8f40ca652a8d",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Sales Operations Analyst",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/9af1a013-7bc9-471f-bf9f-431478e1fbbc",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hive",
+      "title": "Sales Operations Manager",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/hive/9930f25f-3a6d-4bd3-81b7-51969089f71c",
+      "date_posted": "2026-10-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Tinder",
+      "title": "Associate Social Media Manager",
+      "location": "Los Angeles, California",
+      "url": "https://jobs.lever.co/matchgroup/c52f084d-82ff-4ae9-9905-d744e4bb8ffa",
+      "date_posted": "2026-10-12",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Tinder",
+      "title": "Business Development Operations Specialist",
+      "location": "Los Angeles, California",
+      "url": "https://jobs.lever.co/matchgroup/230733db-0bff-4381-bb96-ae7320b54411",
+      "date_posted": "2026-10-20",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Tinder",
+      "title": "Lead Researcher, Cultural & Consumer Insights",
+      "location": "New York, New York",
+      "url": "https://jobs.lever.co/matchgroup/9e34dbb2-d9d3-4462-8694-5e7dbcc6b94c",
+      "date_posted": "2026-11-02",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Metergy Solutions",
+      "title": "Client Success Manager",
+      "location": "New York, New York",
+      "url": "https://jobs.lever.co/metergysolutions/bb01534f-611e-4b51-bf88-61a92aef52cb",
+      "date_posted": "2026-07-24",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Metergy Solutions",
+      "title": "Client Success Specialist",
+      "location": "New York, New York",
+      "url": "https://jobs.lever.co/metergysolutions/56c343c0-062a-4681-8882-7ecec5b2c127",
+      "date_posted": "2026-09-18",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "title": "Forward Deployed Enablement Engineer - Customer Success",
       "location": "New York, NY",
-      "url": "https://dataminr.wd12.myworkdayjobs.com/Dataminr/job/New-York-NY/Customer-Success-Manager_JR2141",
-      "date_posted": "Posted 24 Days Ago",
-      "ats": "Workday",
+      "url": "https://jobs.lever.co/palantir/4cba9c95-d16f-440d-83e7-2352480f689f",
+      "date_posted": "2024-11-13",
+      "ats": "Lever",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "The Walt Disney Company",
-      "title": "Executive Assistant, Content & Inclusion",
-      "location": "Burbank, CA, USA",
-      "url": "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Burbank-CA-USA/Executive-Assistant--Content---Inclusion_10160613-1",
-      "date_posted": "Posted 23 Days Ago",
-      "ats": "Workday",
+      "company": "Palantir",
+      "title": "Legal Operations Specialist",
+      "location": "New York, NY",
+      "url": "https://jobs.lever.co/palantir/18383723-04a2-44ae-ae58-1166a76f0859",
+      "date_posted": "2025-02-24",
+      "ats": "Lever",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "The Walt Disney Company",
-      "title": "Production Assistant",
-      "location": "Burbank, CA, USA",
-      "url": "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Burbank-CA-USA/Production-Assistant_10136120-2",
+      "company": "Palantir",
+      "title": "Legal Operations Specialist",
+      "location": "Palo Alto, CA",
+      "url": "https://jobs.lever.co/palantir/3c0c9552-f4ae-4467-b032-5809d2d62724",
+      "date_posted": "2026-09-03",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "title": "Talent Coordinator",
+      "location": "New York, NY",
+      "url": "https://jobs.lever.co/palantir/4186c7e2-1fc4-4049-81fb-fa98efb9d1de",
+      "date_posted": "2024-12-16",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Pigment",
+      "title": "Customer Success Lead - San Francisco",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/pigment/104912fb-cc2b-4199-8d04-504d06ba4f5c",
+      "date_posted": "2026-11-04",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Pigment",
+      "title": "Customer Success Manager, EPM  - San Francisco, Austin, New York or Toronto",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/pigment/f5471302-f110-4940-a509-f18ece1bdd3d",
+      "date_posted": "2026-05-13",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Pigment",
+      "title": "Technical Account Manager, Success Advisory - San Francisco",
+      "location": "San Francisco",
+      "url": "https://jobs.lever.co/pigment/c52b57cb-aec0-44c9-ad32-eee814affcb0",
+      "date_posted": "2026-07-14",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PlusAI",
+      "title": "Vehicle Operations Specialist",
+      "location": "Fremont, CA",
+      "url": "https://jobs.lever.co/plus-2/4afbf05b-6448-4e2b-b607-10383aca103f",
+      "date_posted": "2026-10-05",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Provectus",
+      "title": "Business Development & Partnerships Associate",
+      "location": "New York, New York",
+      "url": "https://jobs.lever.co/provectus/cc1f45e3-3238-4f1d-90dc-a31fc1b078df",
+      "date_posted": "2026-10-30",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Regal",
+      "title": "Business Development Representative",
+      "location": "New York, New York",
+      "url": "https://jobs.lever.co/regal.ai/8eaa923d-f4a1-4f8c-80b2-fbb9471dfda0",
+      "date_posted": "2026-05-26",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Side",
+      "title": "Sales Development Representative",
+      "location": "San Francisco, California",
+      "url": "https://jobs.lever.co/sideinc/e2ac5cd8-5dff-4f14-83f4-617fbbc862dd",
+      "date_posted": "2026-10-20",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SunSource",
+      "title": "Account Manager - Instrumentation & Valves Products",
+      "location": "Atlanta, GA 30360",
+      "url": "https://jobs.lever.co/sunsrce/ce0e90e7-c7c0-40f6-9f8e-82bba5286222",
+      "date_posted": "2026-07-31",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SunSource",
+      "title": "Field Sales Representative - Fluid Handling Solutions - San Jose, CA",
+      "location": "San Jose, CA 95131",
+      "url": "https://jobs.lever.co/sunsrce/3059795e-2c6a-4db1-8661-e68e30cada48",
+      "date_posted": "2026-10-20",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SunSource",
+      "title": "Industrial Sales Account Manager Trainee \u2013 Development Program",
+      "location": "Chicago, IL 60601",
+      "url": "https://jobs.lever.co/sunsrce/c57bad59-59c3-4e84-ad2c-6efcc1e83957",
+      "date_posted": "2026-05-04",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SunSource",
+      "title": "Inside Sales Representative - Instrumentation Products",
+      "location": "Marietta, GA 30067",
+      "url": "https://jobs.lever.co/sunsrce/a4da977d-36e1-47a3-b4d4-1d5719722eb5",
+      "date_posted": "2026-09-04",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AHEAD",
+      "title": "Executive Assistant",
+      "location": "New York, New York",
+      "url": "https://jobs.lever.co/thinkahead/a2058a5e-8a1b-4ba6-ba34-2926f2a88176",
+      "date_posted": "2026-10-14",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AHEAD",
+      "title": "Executive Assistant",
+      "location": "Chicago, Illinois",
+      "url": "https://jobs.lever.co/thinkahead/a38ebbfd-c54b-4888-886e-d29a4757e0f8",
+      "date_posted": "2026-11-20",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AHEAD",
+      "title": "Field Marketing Manager, West",
+      "location": "Los Angeles, California",
+      "url": "https://jobs.lever.co/thinkahead/96907b42-8e2d-4fc4-b731-01c384ec0bcc",
+      "date_posted": "2026-08-12",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Toyota Research Institute",
+      "title": "Executive Assistant",
+      "location": "Los Altos, CA",
+      "url": "https://jobs.lever.co/tri/70c2f0c5-c1e0-452e-9f57-82fc7e08d7bd",
+      "date_posted": "2026-08-24",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Account Manager - LearnGxP",
+      "location": "California - San Francisco",
+      "url": "https://jobs.lever.co/veeva/cdd19071-2c85-4ce3-a60a-0640bdfde987",
+      "date_posted": "2024-03-04",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Account Manager - LearnGxP",
+      "location": "Illinois - Chicago",
+      "url": "https://jobs.lever.co/veeva/f732ad4f-c8bc-4b17-9eaf-d192efcd659a",
+      "date_posted": "2024-03-01",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Associate Manager - Field Marketing",
+      "location": "New York - New York City",
+      "url": "https://jobs.lever.co/veeva/666b1017-7c2a-46a4-8d42-6ae69970d93f",
+      "date_posted": "2026-10-06",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Content Marketing - Manager",
+      "location": "New York - New York City",
+      "url": "https://jobs.lever.co/veeva/51967157-70f7-40fd-9044-12b39b5a5d1b",
+      "date_posted": "2026-10-01",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Customer Success Manager - Quality",
+      "location": "Illinois - Chicago",
+      "url": "https://jobs.lever.co/veeva/579e0618-1cf5-46d7-a6cd-3360c66103f9",
+      "date_posted": "2026-10-08",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Field Marketing - Associate Manager / Manager",
+      "location": "New York - New York City",
+      "url": "https://jobs.lever.co/veeva/86e1b928-00f4-4991-ad4c-b33e88d59d24",
+      "date_posted": "2021-06-04",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Marketing Analytics - Client Services Associate - July 2027 Start Date - ADP",
+      "location": "New York - New York City",
+      "url": "https://jobs.lever.co/veeva/2d2cce21-bba9-42e7-b1b8-e5cf83ebe4c2",
+      "date_posted": "2023-08-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Product Marketing Associate Manager - Commercial Content",
+      "location": "New York - New York City",
+      "url": "https://jobs.lever.co/veeva/9e66f563-e3ea-4587-a691-80ca3b3836de",
+      "date_posted": "2026-09-04",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Talent Operations Associate",
+      "location": "New York - New York City",
+      "url": "https://jobs.lever.co/veeva/0287a2b0-5972-4bff-89c2-36e2a36dc4a8",
+      "date_posted": "2026-11-10",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Xsolla",
+      "title": "Field Marketing Manager, Americas",
+      "location": "Los Angeles, United States",
+      "url": "https://jobs.lever.co/xsolla/774add71-dde5-42f9-9b25-11618d7b60d8",
+      "date_posted": "2026-11-19",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Zen Educate",
+      "title": "Account Manager",
+      "location": "Los Angeles",
+      "url": "https://jobs.lever.co/zeneducate/8569ef86-2c2c-489d-847a-18c894b3b778",
+      "date_posted": "2026-11-10",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Zen Educate",
+      "title": "Account Manager",
+      "location": "Chicago",
+      "url": "https://jobs.lever.co/zeneducate/f9cbd9be-472c-4897-9782-7390118fd9c4",
+      "date_posted": "2026-11-10",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Zen Educate",
+      "title": "Customer Success Specialist",
+      "location": "Chicago",
+      "url": "https://jobs.lever.co/zeneducate/39b50f77-d62c-47e9-bca7-75a17f5b44cf",
+      "date_posted": "2026-11-11",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Airgas",
+      "title": "Account Manager",
+      "location": "Oakland, NJ (Plant) - Retail shop",
+      "url": "https://airliquidehr.wd3.myworkdayjobs.com/airgasexternalcareer/job/Oakland-NJ-Plant---Retail-shop/Account-Manager_R10092770",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -490,43 +1656,54 @@
       ]
     },
     {
-      "company": "Dow Jones",
-      "title": "Sales Development Representative",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Sales-Development-Representative_Job_Req_56764-1",
-      "date_posted": "Posted 2 Days Ago",
+      "company": "Analytical Mechanics Associates",
+      "title": "Business Operations Manager",
+      "location": "Mountain View, CA",
+      "url": "https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Mountain-View-CA/Business-Operations-Manager_R-100756",
+      "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Dow Jones",
-      "title": "Client Success Manager",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Client-Success-Manager_Job_Req_56567-1",
-      "date_posted": "Posted 3 Days Ago",
+      "company": "Andersen Corporation",
+      "title": "Events & Retail Marketing Rep - CHICAGO",
+      "location": "Des Plaines, IL",
+      "url": "https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Des-Plaines-IL/Events---Retail-Marketing-Rep---CHICAGO_R-944",
+      "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Dow Jones",
-      "title": "Manager, Integrated Marketing",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Manager--Integrated-Marketing_Job_Req_56416",
-      "date_posted": "Posted 18 Days Ago",
+      "company": "Andersen Corporation",
+      "title": "Direct Marketing Associate - CHICAGO",
+      "location": "Des Plaines, IL",
+      "url": "https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Des-Plaines-IL/Direct-Marketing-Associate---CHICAGO_R-936",
+      "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Dow Jones",
-      "title": "Client Success Manager",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Client-Success-Manager_Job_Req_54977",
+      "company": "Andersen Corporation",
+      "title": "Sales Representative - Chicago",
+      "location": "Des Plaines, IL",
+      "url": "https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Des-Plaines-IL/Sales-Representative---Chicago_R-970",
+      "date_posted": "Posted Today",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Applied Fluid Power",
+      "title": "Project Coordinator",
+      "location": "Schaumburg, IL",
+      "url": "https://applied.wd501.myworkdayjobs.com/applied/job/Charlotte-NC/Project-Coordinator_JR105883",
       "date_posted": "Posted 20 Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -534,21 +1711,10 @@
       ]
     },
     {
-      "company": "Dow Jones",
-      "title": "Account Manager, Corporate Subscriptions",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Account-Manager--Corporate-Subscriptions_Job_Req_56264-1",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Dow Jones",
+      "company": "Applied Fluid Power",
       "title": "Account Manager",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Account-Manager_Job_Req_54468",
+      "location": "Newark, CA",
+      "url": "https://applied.wd501.myworkdayjobs.com/applied/job/Newark-CA/Account-Manager_JR103772",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -556,197 +1722,230 @@
       ]
     },
     {
-      "company": "Dow Jones",
-      "title": "Account Manager, GRI",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Account-Manager--GRI_Job_Req_54883",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Dow Jones",
-      "title": "Manager, Account Management",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Manager--Account-Management_Job_Req_52902",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Dow Jones",
-      "title": "Event Operations Coordinator",
-      "location": "NYC - 1211 Ave of the Americas",
-      "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Event-Operations-Coordinator_Job_Req_56300",
-      "date_posted": "Posted 30 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Dyson",
-      "title": "National Account Manager, Home",
-      "location": "United States - Chicago Office",
-      "url": "https://dyson.wd3.myworkdayjobs.com/dyson_careers/job/United-States---Chicago-Office/National-Account-Manager--Home_JR39391",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "eBay",
-      "title": "BD and Account Management, Ads Brands",
-      "location": "New York City",
-      "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/New-York-City/BD-and-Account-Management--Ads-Brands_R0077055",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Essex",
-      "title": "Operations Coordinator",
-      "location": "Bay Area - Peninsula",
-      "url": "https://essex.wd5.myworkdayjobs.com/essexcareers/job/Bay-Area---Peninsula/Operations-Coordinator_R9452",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Essex",
-      "title": "Operations Coordinator",
-      "location": "Los Angeles - West",
-      "url": "https://essex.wd5.myworkdayjobs.com/essexcareers/job/Los-Angeles---West/Operations-Coordinator_R9577",
-      "date_posted": "Posted 26 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Essex",
-      "title": "Inside Sales Representative, Leasing",
-      "location": "Bay Area - South",
-      "url": "https://essex.wd5.myworkdayjobs.com/essexcareers/job/Bay-Area---South/Inside-Sales-Representative--Leasing_R9616",
-      "date_posted": "Posted 3 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Faith Technologies",
-      "title": "Electrical Assistant Project Manager - Commissioning",
-      "location": "GA - Atlanta",
-      "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/Nationwide/Electrical-Assistant-Project-Manager---Commissioning_R11505-1",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ferguson",
-      "title": "Inside Sales Representative",
-      "location": "Mountain View, CA",
-      "url": "https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Mountain-View-CA/Inside-Sales-Representative_R-142375",
-      "date_posted": "Posted 12 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FOX",
-      "title": "Executive Assistant, Fox Alternative Entertainment Production",
-      "location": "Los Angeles, California, USA",
-      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Executive-Assistant--Fox-Alternative-Entertainment-Production_R50034626",
-      "date_posted": "Posted 3 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FOX",
-      "title": "Assistant, Publicity, Talent Relations & Corporate Communications",
-      "location": "Los Angeles, California, USA",
-      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Assistant--Publicity--Talent-Relations---Corporate-Communications_R50034624",
-      "date_posted": "Posted 3 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FOX",
-      "title": "Associate Project Manager, Graphics",
-      "location": "New York, New York, USA",
-      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Associate-Project-Manager--Media-Production-Group_R50034192",
-      "date_posted": "Posted 6 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Geico",
-      "title": "Manager, Marketing Communications",
-      "location": "New York City, NY",
-      "url": "https://geico.wd1.myworkdayjobs.com/External/job/New-York-City-NY/Manager--Marketing-Communications_R0066694",
-      "date_posted": "Posted 18 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Generac",
-      "title": "Customer Success Manager",
-      "location": "New York City, NY - USA",
-      "url": "https://generac.wd5.myworkdayjobs.com/external/job/Toronto-Canada/Customer-Success-Manager_JR17627",
-      "date_posted": "Posted 26 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Genuine Parts Company",
-      "title": "Category Marketing Coordinator",
-      "location": "Atlanta, GA, USA",
-      "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA-USA/Category-Marketing-Coordinator_R26_0000040105",
-      "date_posted": "Posted 2 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Bank of America",
-      "title": "Market Client Relationship Manager",
-      "location": "Los Angeles",
-      "url": "https://ghr.wd1.myworkdayjobs.com/us-emplsv/job/Los-Angeles/Market-Client-Relationship-Manager_26017160-2",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Voya Financial",
+      "company": "Ares Management",
       "title": "Executive Assistant",
       "location": "New York, NY",
-      "url": "https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/New-York-NY/Sr-Administrative-Assistant_JR0033131",
+      "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Executive-Assistant_R8451",
+      "date_posted": "",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Astreya",
+      "title": "Project Coordinator II",
+      "location": "Fremont, CA",
+      "url": "https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/Fremont-CA/Project-Coordinator-II_R0017670",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AT&T",
+      "title": "Executive Assistant",
+      "location": "USA:GA:Atlanta / 1057 Lenox Park Blvd Ne - Adm:1057 Lenox Park Blvd Ne",
+      "url": "https://att.wd1.myworkdayjobs.com/ATTGeneral/job/USAGAAtlanta--1057-Lenox-Park-Blvd-Ne---Adm1057-Lenox-Park-Blvd-Ne/Executive-Assistant_R-129492",
+      "date_posted": "Posted Today",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AT&T",
+      "title": "Business Sales Representative \u2013 Territory Accounts",
+      "location": "Chicago, Illinois",
+      "url": "https://att.wd1.myworkdayjobs.com/ATTGeneral/job/Chicago-Illinois/Business-Sales-Representative---Territory-Accounts_R-126409",
+      "date_posted": "Posted 5 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AT&T",
+      "title": "Business Sales Representative \u2013 Territory Accounts",
+      "location": "Atlanta, Georgia",
+      "url": "https://att.wd1.myworkdayjobs.com/ATTGeneral/job/Atlanta-Georgia/Business-Sales-Representative---Territory-Accounts_R-126628",
+      "date_posted": "Posted 5 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AT&T",
+      "title": "Business Sales Representative \u2013 Territory Accounts\u00a0",
+      "location": "Atlanta, Georgia",
+      "url": "https://att.wd1.myworkdayjobs.com/ATTGeneral/job/Atlanta-Georgia/Business-Sales-Representative---Territory-Accounts-_R-128921",
+      "date_posted": "Posted 20 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AT&T",
+      "title": "Business Sales Representative \u2013 Territory Accounts",
+      "location": "Tustin, California",
+      "url": "https://att.wd1.myworkdayjobs.com/ATTGeneral/job/Tustin-California/Business-Sales-Representative---Territory-Accounts_R-128429",
+      "date_posted": "Posted 27 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Axos Bank",
+      "title": "Customer Success Associate",
+      "location": "Lombard, IL",
+      "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Lombard-IL/Customer-Success-Associate_JR5893",
+      "date_posted": "Posted 19 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Axos Bank",
+      "title": "Client Operations Specialist, Zenith",
+      "location": "Woodland Hills, CA",
+      "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Woodland-Hills-CA/Client-Operations-Specialist--Zenith_JR5821",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bacardi",
+      "title": "Account Manager - Atlanta, GA",
+      "location": "Atlanta, GA",
+      "url": "https://bacardi.wd3.myworkdayjobs.com/Jobs_Bacardi/job/Atlanta-GA/Account-Manager---Atlanta--GA_R26_02021",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Brown & Brown Insurance",
+      "title": "Assistant Account Manager",
+      "location": "New York, NY, USA",
+      "url": "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/New-York-NY-USA/Assistant-Account-Manager_R26_0000004171",
+      "date_posted": "Posted 3 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "BlackLine",
+      "title": "Executive Assistant and Communications Lead",
+      "location": "Pleasanton",
+      "url": "https://blackline.wd108.myworkdayjobs.com/BlackLineCareers/job/Pleasanton/Executive-Assistant-and-Communications-Lead_001731",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "BlackLine",
+      "title": "Executive Assistant and IT Communications Lead",
+      "location": "Pleasanton",
+      "url": "https://blackline.wd108.myworkdayjobs.com/BlackLineCareers/job/Pleasanton/Executive-Assistant-and-IT-Communications-Lead_002103",
+      "date_posted": "Posted 3 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bloom Energy",
+      "title": "Executive Assistant",
+      "location": "San Jose, California",
+      "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Executive-Assistant_JR-23302",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "The Boeing Company",
+      "title": "Control Account Manager (Associate or Mid-Level)",
+      "location": "USA - Long Beach, CA",
+      "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Long-Beach-CA/Control-Account-Manager--Associate-or-Mid-Level-_JR2026527753-2",
+      "date_posted": "Posted 13 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CHEP",
+      "title": "Inside Sales Representative",
+      "location": "Milan, Lombardy, Italy",
+      "url": "https://brambles.wd5.myworkdayjobs.com/Brambles_Careers/job/Milan-Lombardy-Italy/Inside-Sales-Representative_JR25315",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Broadridge",
+      "title": "Client Success Executive",
+      "location": "Newark, NJ",
+      "url": "https://broadridge.wd5.myworkdayjobs.com/careers/job/Newark-NJ/Client-Success-Executive_JR1083858",
+      "date_posted": "Posted 17 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Brookfield",
+      "title": "Project Manager, Digital Marketing (Contract)",
+      "location": "New York, New York",
+      "url": "https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Project-Manager--Digital-Marketing--Contract-_R2053706-1",
+      "date_posted": "",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Brookfield",
+      "title": "Executive Assistant",
+      "location": "New York, New York",
+      "url": "https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Executive-Assistant---Administrative-Assistant_R2053106",
+      "date_posted": "",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital Group",
+      "title": "Institutional Client Relationship Manager",
+      "location": "Chicago",
+      "url": "https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers/job/Chicago/Institutional-Client-Relationship-Manager_JR6795",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Executive Assistant",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Executive-Assistant_R1006252-1",
       "date_posted": "Posted 6 Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -754,65 +1953,10 @@
       ]
     },
     {
-      "company": "H.B. Fuller",
-      "title": "Strategic Account Manager - BTRS",
-      "location": "Chicago, Illinois, USA",
-      "url": "https://hbfuller.wd1.myworkdayjobs.com/Careers/job/United-States/Strategic-Account-Manager---BTRS_R26_0000002164",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hitachi",
-      "title": "Sales Coordinator (Central Territory)",
-      "location": "(HIESA) Chicago",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/HIESA-Chicago/Sales-Coordinator--Central-Territory-_R0133103",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hitachi",
-      "title": "Program Coordinator, Physical AI Program, R&D Division",
-      "location": "Santa Clara, California, United States",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Program-Coordinator--Physical-AI-Program--R-D-Division_R0151823",
-      "date_posted": "Posted 25 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "HNTB",
-      "title": "Project Coordinator",
-      "location": "Atlanta, GA",
-      "url": "https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Atlanta-GA/Project-Coordinator_R-32489",
-      "date_posted": "Posted 18 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hewlett Packard Enterprise",
-      "title": "Associate Brand Marketing Manager",
-      "location": "Sunnyvale, California, United States of America",
-      "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Associate-Brand-Marketing-Manager_1218537-2",
-      "date_posted": "Posted 12 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hospital for Special Surgery (HSS)",
-      "title": "Associate Project Manager, Facilities Activation & Regulatory",
-      "location": "New York, NY",
-      "url": "https://hss.wd1.myworkdayjobs.com/HSS_Careers/job/New-York-NY/Associate-Project-Manager--Facilities-Activation---Regulatory_JR2026-105913",
+      "company": "Cardinal Health",
+      "title": "Territory Sales Representative - Surgery Centers",
+      "location": "GA-Georgia-FIELD Atlanta Metro",
+      "url": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/GA-Georgia-FIELD-Atlanta-Metro/Territory-Sales-Representative---Surgery-Centers_20190340",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
