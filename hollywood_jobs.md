@@ -1,48 +1,36 @@
 # 🎬 Entertainment — Studios / Agencies / Labels (direct ATS + LinkedIn allowlist)
-*Last updated: 2026-12-07 13:23 UTC*
+*Last updated: 2026-12-08 14:25 UTC*
 
-**11 new role(s)** since last run · 14 total in last 24h
+**8 new role(s)** since last run · 14 total in last 24h
 
-### [Executive Assistant](https://umusic.wd5.myworkdayjobs.com/UMGUS/job/Santa-Monica-California/Executive-Assistant_UMG-27953) — Universal Music Group
-- 📍 **Location:** Santa Monica, California
-- 🕒 **Posted:** Posted 30+ Days Ago
+### [Executive Assistant (contract/temp role)](https://wmg.wd1.myworkdayjobs.com/WMGUS/job/USA---Los-Angeles---777-S-Santa-Fe-Ave/Executive-Assistant_R-028925) — Warner Music Group
+- 📍 **Location:** USA - Los Angeles - 777 S. Santa Fe Ave
+- 🕒 **Posted:** Posted 6 Days Ago
 
-### [Insomniac - Marketing Coordinator](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Marketing-Coordinator_JR-92541-1) — Live Nation Entertainment
+### [Executive Assistant, A&R](https://wmg.wd1.myworkdayjobs.com/WMGUS/job/USA---Los-Angeles---777-S-Santa-Fe-Ave/Executive-Assistant--A-R_R-028798) — Warner Music Group
+- 📍 **Location:** USA - Los Angeles - 777 S. Santa Fe Ave
+- 🕒 **Posted:** Posted 18 Days Ago
+
+### [Lead Production Coordinator- PT- Gramercy](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Lead-Production-Coordinator--PT--Gramercy_JR-94674-3) — Live Nation Entertainment
+- 📍 **Location:** New York, NY, USA
+- 🕒 **Posted:** Posted 6 Days Ago
+
+### [Insomniac - Paid Spring Public Relations Intern](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Paid-Spring-Public-Relations-Intern_JR-93565-1) — Live Nation Entertainment
 - 📍 **Location:** Calabasas, CA, USA
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Insomniac - Marketing Coordinator, Concerts](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Marketing-Coordinator--Concerts_JR-91421-1) — Live Nation Entertainment
-- 📍 **Location:** Calabasas, CA, USA
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Partnership Marketing Coordinator, Warped Tour](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Partnership-Marketing-Coordinator--Warped-Tour_JR-89797-1) — Live Nation Entertainment
-- 📍 **Location:** Calabasas, CA, USA
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Aragon Ballroom - Production Assistant](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Chicago-IL-USA/Aragon-Ballroom---Production-Assistant_JR-94554) — Live Nation Entertainment
-- 📍 **Location:** Chicago, IL, USA
-- 🕒 **Posted:** Posted 12 Days Ago
-
-### [LN Venues, National Special Events Sales Coordinator](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/LN-Venues--National-Special-Events-Sales-Coordinator_JR-93634) — Live Nation Entertainment
+### [LN Concerts, Executive Assistant](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/LN-Concerts--Executive-Assistant_JR-94212-2) — Live Nation Entertainment
 - 📍 **Location:** Beverly Hills, CA, USA
-- 🕒 **Posted:** Posted 30+ Days Ago
+- 🕒 **Posted:** Posted 29 Days Ago
 
-### [Insomniac - PR Coordinator](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---PR-Coordinator_JR-91024-4) — Live Nation Entertainment
+### [Insomniac - Executive Assistant](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Executive-Assistant_JR-88780-1) — Live Nation Entertainment
 - 📍 **Location:** Calabasas, CA, USA
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Production Coordinator- Part Time](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Los-Angeles-CA-USA/Production-Coordinator--Part-Time_JR-79424-1) — Live Nation Entertainment
-- 📍 **Location:** Los Angeles, CA, USA
-- 🕒 **Posted:** Posted 30+ Days Ago
+### [Executive Assistant](https://www.linkedin.com/jobs/view/4483567997/) — Universal Music Group
+- 📍 **Location:** Santa Monica, CA
+- 🕒 **Posted:** 2026-12-08
 
-### [Insomniac - Social Media Coordinator](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Social-Media-Coordinator_JR-90544-4) — Live Nation Entertainment
-- 📍 **Location:** Calabasas, CA, USA
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Insomniac - Social Media Coordinator, Tiktok](https://www.linkedin.com/jobs/view/4311183491/) — Live Nation Entertainment
-- 📍 **Location:** Calabasas, CA
+### [Digital Account Coordinator](https://www.linkedin.com/jobs/view/4183501918/) — iHeartMedia
+- 📍 **Location:** Los Angeles, CA
 - 🕒 **Posted:** 2026-12-07
-
-### [Sales Coordinator](https://www.linkedin.com/jobs/view/4419521724/) — iHeartMedia
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-06
