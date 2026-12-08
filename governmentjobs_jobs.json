@@ -1,8 +1,20 @@
 {
-  "scraped_at": "2026-12-06 22:50 UTC",
+  "scraped_at": "2026-12-08 05:11 UTC",
   "total": 6,
-  "new_count": 0,
+  "new_count": 1,
   "jobs": [
+    {
+      "company": "City of Berkeley",
+      "title": "Community Development Project Coordinator (Temporary)",
+      "location": "Berkeley, CA",
+      "url": "https://www.governmentjobs.com/jobs/5566661-0/community-development-project-coordinator-temporary",
+      "date_posted": "",
+      "salary": "$119,676.34 - $144,697.90 Annually",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    },
     {
       "company": "City of El Monte",
       "title": "Program Coordinator",
@@ -10,18 +22,6 @@
       "url": "https://www.governmentjobs.com/jobs/5567644-0/program-coordinator",
       "date_posted": "",
       "salary": "",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CSU Fullerton Auxiliary Services Corporation (\"ASC\")",
-      "title": "Program Coordinator",
-      "location": "Fullerton, CA",
-      "url": "https://www.governmentjobs.com/jobs/5552261-0/program-coordinator",
-      "date_posted": "",
-      "salary": "$29.00 - $33.00 Hourly",
       "ats": "NEOGOV",
       "feeds": [
         "general"
@@ -76,7 +76,20 @@
       ]
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "City of Berkeley",
+      "title": "Community Development Project Coordinator (Temporary)",
+      "location": "Berkeley, CA",
+      "url": "https://www.governmentjobs.com/jobs/5566661-0/community-development-project-coordinator-temporary",
+      "date_posted": "",
+      "salary": "$119,676.34 - $144,697.90 Annually",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,

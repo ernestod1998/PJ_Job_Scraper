@@ -1,6 +1,8 @@
 # 🏛 NEOGOV — State & Local Government Roles
-*Last updated: 2026-12-06 22:50 UTC*
+*Last updated: 2026-12-08 05:11 UTC*
 
-**0 new role(s)** since last run · 6 total in recent GovernmentJobs postings
+**1 new role(s)** since last run · 6 total in recent GovernmentJobs postings
 
-No new state/local-gov roles since the last run.
+### [Community Development Project Coordinator (Temporary)](https://www.governmentjobs.com/jobs/5566661-0/community-development-project-coordinator-temporary) — City of Berkeley
+- 📍 **Location:** Berkeley, CA
+- 💰 **Salary:** $119,676.34 - $144,697.90 Annually
