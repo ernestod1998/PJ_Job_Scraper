@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-08 05:11 UTC",
+  "scraped_at": "2026-12-09 01:57 UTC",
   "total": 6,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "City of Berkeley",
@@ -76,20 +76,7 @@
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "City of Berkeley",
-      "title": "Community Development Project Coordinator (Temporary)",
-      "location": "Berkeley, CA",
-      "url": "https://www.governmentjobs.com/jobs/5566661-0/community-development-project-coordinator-temporary",
-      "date_posted": "",
-      "salary": "$119,676.34 - $144,697.90 Annually",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
