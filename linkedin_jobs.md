@@ -1,650 +1,299 @@
 # 🔥 LinkedIn — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-12-09 00:40 UTC*
+*Last updated: 2026-12-09 12:37 UTC*
 
-**157 new role(s)** since last run · 160 total in last 4h
+**73 new role(s)** since last run · 74 total in last 4h
 
-### [Technical Project Specialist, Prototype Programs](https://www.linkedin.com/jobs/view/4500087859/) — ALTEN Technology USA
-- 📍 **Location:** Long Beach, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Account Manager, Events](https://www.linkedin.com/jobs/view/4490350952/) — Shannon Connex Recruiting
-- 📍 **Location:** Orange County, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Winter- Public Relations Internship](https://www.linkedin.com/jobs/view/4499083203/) — Anderson Group Public Relations
-- 📍 **Location:** Los Angeles Metropolitan Area
-- 🕒 **Posted:** 2026-12-08
-
-### [Sales Account Manager](https://www.linkedin.com/jobs/view/4499083101/) — Uline
-- 📍 **Location:** Santa Ana, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Sales Account Manager](https://www.linkedin.com/jobs/view/4499079174/) — Uline
-- 📍 **Location:** Anaheim, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Customer Success Manager (CSM)](https://www.linkedin.com/jobs/view/4471752819/) — DNV
-- 📍 **Location:** Irvine, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Global Operations Specialist](https://www.linkedin.com/jobs/view/4491425628/) — Flexport
+### [Business Analyst, Project Coordinator](https://www.linkedin.com/jobs/view/4491774908/) — CIM Group
 - 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Global Operations Associate](https://www.linkedin.com/jobs/view/4496206789/) — Flexport
+### [Constituent Relations Program/Project Coordinator](https://www.linkedin.com/jobs/view/4490818441/) — Cedars-Sinai
 - 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Lead Environmental Planner/Assistant Project Manager](https://www.linkedin.com/jobs/view/4484533863/) — Insignia Environmental
-- 📍 **Location:** Menlo Park, CA
-- 💰 **Salary:** $75,000.00/yr - $110,000.00/yr
-- 🕒 **Posted:** 2026-12-08
+### [Program Coordinator, Dateline (contract)](https://www.linkedin.com/jobs/view/4491708258/) — NBCUniversal
+- 📍 **Location:** Universal City, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Marketing Communications Specialist (Contractor)](https://www.linkedin.com/jobs/view/4500098155/) — Culture Biosciences
-- 📍 **Location:** South San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
+### [Contract Social Commerce & Community Manager, Games](https://www.linkedin.com/jobs/view/4490845147/) — Moose Toys
+- 📍 **Location:** Los Angeles, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Community Program Specialist II - San Mateo County Libraries (Extra-Help) (Limited Term)](https://www.linkedin.com/jobs/view/4500098598/) — County of San Mateo
-- 📍 **Location:** San Mateo County, CA
-- 💰 **Salary:** $93,808.00/yr - $117,270.40/yr
-- 🕒 **Posted:** 2026-12-08
+### [Marketing Communications Intern](https://www.linkedin.com/jobs/view/4499324873/) — Orlin Circle
+- 📍 **Location:** El Segundo, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Associate Project Manager- Marketing [AQ-30246]](https://www.linkedin.com/jobs/view/4497909100/) — Aquent
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
+### [Provider Partnerships Associate (Territory Sales)](https://www.linkedin.com/jobs/view/4482257073/) — Nourish
+- 📍 **Location:** Los Angeles, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Account Manager IV - Remote located in San Francisco Area](https://www.linkedin.com/jobs/view/4500084707/) — TE Connectivity
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Major Enterprise Account Manager](https://www.linkedin.com/jobs/view/4500082910/) — Fortinet
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Customer Success Manager (CSM)](https://www.linkedin.com/jobs/view/4471758605/) — DNV
+### [Program and Leadership Operations Coordinator](https://www.linkedin.com/jobs/view/4497967038/) — UniMind Software Solutions, Inc
 - 📍 **Location:** Oakland, CA
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Global Operations Specialist](https://www.linkedin.com/jobs/view/4494724083/) — Flexport
+### [Product Development Assistant](https://www.linkedin.com/jobs/view/4491491388/) — Levi Strauss & Co.
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Event Coordinator – The Americas (Full-Time)](https://www.linkedin.com/jobs/view/4500200023/) — Soho House & Co
-- 📍 **Location:** Brooklyn, NY
-- 🕒 **Posted:** 2026-12-08
+### [Implementation Specialist I](https://www.linkedin.com/jobs/view/4483204571/) — Affirm
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Event Coordinator – The Americas (12-month fixed term)](https://www.linkedin.com/jobs/view/4500091471/) — Soho House & Co
-- 📍 **Location:** Brooklyn, NY
-- 🕒 **Posted:** 2026-12-08
+### [Health Communications Coordinator -(Marketing Communications Professional II, Range I) - Health Education & Promotion](https://www.linkedin.com/jobs/view/4491455080/) — San Francisco State University
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Client Services Coordinator](https://www.linkedin.com/jobs/view/4499061905/) — Westhafen Consulting
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+### [Community Program Coordinator (Ascent)](https://www.linkedin.com/jobs/view/4500271531/) — Project Access
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Client Services- Vacation Planning | Fully Remote](https://www.linkedin.com/jobs/view/4500092666/) — The Flexibility Collective
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $25,000.00/yr - $70,000.00/yr
-- 🕒 **Posted:** 2026-12-08
+### [Business Development Representative](https://www.linkedin.com/jobs/view/4475151160/) — Acadia Healthcare
+- 📍 **Location:** San Rafael, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Account Manager (NYC)](https://www.linkedin.com/jobs/view/4499071616/) — Hertz
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+### [Sales Coordinator (Temporary)](https://www.linkedin.com/jobs/view/4491776298/) — Four Seasons
+- 📍 **Location:** East Palo Alto, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Strategic Account Manager, Retail](https://www.linkedin.com/jobs/view/4497908058/) — Block
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+### [Executive Assistant to the CEO](https://www.linkedin.com/jobs/view/4490806562/) — San Francisco Health Plan
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Customer Success Manager (CSM)](https://www.linkedin.com/jobs/view/4471763330/) — DNV
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+### [Field Marketing & Community Manager](https://www.linkedin.com/jobs/view/4474644792/) — Together AI
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Global Operations Specialist](https://www.linkedin.com/jobs/view/4494704470/) — Flexport
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+### [Recruiting Coordinator](https://www.linkedin.com/jobs/view/4491759279/) — Zoox
+- 📍 **Location:** Foster City, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Development and Administrative Coordinator](https://www.linkedin.com/jobs/view/4499061852/) — Urban Recipe
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [Online - Client Services Coordinator](https://www.linkedin.com/jobs/view/4500081931/) — Work From Home Careers
-- 📍 **Location:** Atlanta, GA
-- 💰 **Salary:** $40,000.00/yr - $60,000.00/yr
-- 🕒 **Posted:** 2026-12-08
-
-### [Marketing Campaign Specialist](https://www.linkedin.com/jobs/view/4500203215/) — Yardi
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [Scheduling & Operations Assistant | Remote](https://www.linkedin.com/jobs/view/4500094696/) — The Flexibility Collective
-- 📍 **Location:** Atlanta, GA
-- 💰 **Salary:** $45,000.00/yr - $65,000.00/yr
-- 🕒 **Posted:** 2026-12-08
-
-### [Travel & Event Coordinator | Remote](https://www.linkedin.com/jobs/view/4500084867/) — The Flexibility Collective
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [Client Services Coordinator – Reservations](https://www.linkedin.com/jobs/view/4500080974/) — The Flexibility Collective
-- 📍 **Location:** Atlanta, GA
-- 💰 **Salary:** $45,000.00/yr - $75,000.00/yr
-- 🕒 **Posted:** 2026-12-08
-
-### [3PL Customer Success Manager](https://www.linkedin.com/jobs/view/4488101642/) — Flexport
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [Remote Engagement Pharmaceutical Sales Representative-Hybrid](https://www.linkedin.com/jobs/view/4499065644/) — Amplity
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [Global Operations Specialist](https://www.linkedin.com/jobs/view/4494713076/) — Flexport
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [Operations Coordinator](https://www.linkedin.com/jobs/view/4500202343/) — Daniels Health
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Client Services Coordinator – Reservations Support](https://www.linkedin.com/jobs/view/4500080926/) — The Flexibility Collective
-- 📍 **Location:** Chicago, IL
-- 💰 **Salary:** $45,000.00/yr - $75,000.00/yr
-- 🕒 **Posted:** 2026-12-08
-
-### [Online Travel Operations Coordinator](https://www.linkedin.com/jobs/view/4500083973/) — Work From Home Careers
-- 📍 **Location:** Chicago, IL
-- 💰 **Salary:** $45,000.00/yr - $70,000.00/yr
-- 🕒 **Posted:** 2026-12-08
-
-### [Client Relationship Analyst](https://www.linkedin.com/jobs/view/4499055920/) — Morgan Stanley
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Client Success Manager - Insights (P4441)](https://www.linkedin.com/jobs/view/4500096210/) — 84.51˚
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Account Manager [AQ-30250]](https://www.linkedin.com/jobs/view/4497489989/) — Aquent
-- 📍 **Location:** Chicago, IL
-- 💰 **Salary:** $50.00/hr - $55.00/hr
-- 🕒 **Posted:** 2026-12-08
-
-### [Account Manager II](https://www.linkedin.com/jobs/view/4500094678/) — Federal Express Corporation
-- 📍 **Location:** Aurora, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [3PL Customer Success Manager](https://www.linkedin.com/jobs/view/4488105429/) — Flexport
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Sales Development Representative](https://www.linkedin.com/jobs/view/4444617716/) — Flexport
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Inbound Sales Development Representative](https://www.linkedin.com/jobs/view/4444621670/) — Flexport
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Sales Representative Inside New Business](https://www.linkedin.com/jobs/view/4499067659/) — LRS
-- 📍 **Location:** Rosemont, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Global Operations Associate](https://www.linkedin.com/jobs/view/4496222151/) — Flexport
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Project Coordinator](https://www.linkedin.com/jobs/view/4500074481/) — Tevora
-- 📍 **Location:** Irvine, CA
-- 💰 **Salary:** $25.00/hr - $31.00/hr
-- 🕒 **Posted:** 2026-12-08
-
-### [Project Coordinator II](https://www.linkedin.com/jobs/view/4495760981/) — HGA
-- 📍 **Location:** Santa Monica, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Production Coordinator](https://www.linkedin.com/jobs/view/4494610826/) — Dôen
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Associate Project Manager, Enterprise Project Management - Remote](https://www.linkedin.com/jobs/view/4499061497/) — Harbor Freight Tools
-- 📍 **Location:** Calabasas, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Assistant Project Manager](https://www.linkedin.com/jobs/view/4497479833/) — Suffolk Construction
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Administrative and Operations Coordinator](https://www.linkedin.com/jobs/view/4497477740/) — Jewish Family Service of Los Angeles
-- 📍 **Location:** Los Angeles, CA
-- 💰 **Salary:** $28.00/hr - $35.00/hr
-- 🕒 **Posted:** 2026-12-08
-
-### [Marketing Coordinator](https://www.linkedin.com/jobs/view/4499053426/) — GungHo Online Entertainment America, Inc.
-- 📍 **Location:** Redondo Beach, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Marketing Coordinator](https://www.linkedin.com/jobs/view/4497477928/) — HGA
-- 📍 **Location:** Santa Monica, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Public Relations Assistant](https://www.linkedin.com/jobs/view/4497904281/) — Boomlions
-- 📍 **Location:** Los Angeles, CA
-- 💰 **Salary:** $3,875.00/mo - $4,400.00/mo
-- 🕒 **Posted:** 2026-12-08
-
-### [Digital Marketing & Ecommerce Coordinator](https://www.linkedin.com/jobs/view/4499058153/) — Shani Darden Skin Care
-- 📍 **Location:** Los Angeles County, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Executive Assistant to the President of Howmet Fastening Systems](https://www.linkedin.com/jobs/view/4497476969/) — Howmet Aerospace
-- 📍 **Location:** Torrance, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Sales Development Representative](https://www.linkedin.com/jobs/view/4499065161/) — Alphaeon Patient Financing
-- 📍 **Location:** Newport Beach, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Sales Account Coordinator](https://www.linkedin.com/jobs/view/4499053845/) — Bulletin Displays, LLC
-- 📍 **Location:** Long Beach, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Sales Development Representative](https://www.linkedin.com/jobs/view/4499045496/) — Omni AI Agency
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Virtual Pharmaceutical Sales Representative](https://www.linkedin.com/jobs/view/4500073734/) — Syneos Health Commercial Solutions
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Account Manager](https://www.linkedin.com/jobs/view/4497473883/) — The Remedy Group
-- 📍 **Location:** Los Angeles Metropolitan Area
-- 🕒 **Posted:** 2026-12-08
-
-### [Social Media & Community Manager](https://www.linkedin.com/jobs/view/4499048267/) — Ambitious Entertainment
-- 📍 **Location:** Los Angeles Metropolitan Area
-- 🕒 **Posted:** 2026-12-08
-
-### [Researcher, Consumer & Market Research](https://www.linkedin.com/jobs/view/4500075146/) — The Wonderful Company
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Junior Sales Representative](https://www.linkedin.com/jobs/view/4484398187/) — Onyx (Los Angeles)
-- 📍 **Location:** Los Angeles Metropolitan Area
-- 💰 **Salary:** $45,000.00/yr - $88,000.00/yr
-- 🕒 **Posted:** 2026-12-08
-
-### [Digital Marketing Specialist](https://www.linkedin.com/jobs/view/4499063368/) — The Cleaner Soul
-- 📍 **Location:** Huntington Beach, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Assistant Brand Manager, Product Innovation](https://www.linkedin.com/jobs/view/4476201029/) — Chipotle Mexican Grill
-- 📍 **Location:** Newport Beach, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Digital Marketing Intern](https://www.linkedin.com/jobs/view/4499082012/) — B-Sides
-- 📍 **Location:** Los Angeles Metropolitan Area
-- 🕒 **Posted:** 2026-12-08
-
-### [Key Account Manager - Rental](https://www.linkedin.com/jobs/view/4500075386/) — Cintas Canada
-- 📍 **Location:** Compton, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Key Account Manager - Rental](https://www.linkedin.com/jobs/view/4500076369/) — Cintas
-- 📍 **Location:** Tustin, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Strategic Account Manager](https://www.linkedin.com/jobs/view/4500058916/) — FDH Aero
-- 📍 **Location:** Santa Clarita, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Key Account Manager-Oncology-Los Angeles/Phoenix](https://www.linkedin.com/jobs/view/4499064648/) — IQVIA
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Customer Success Manager – B2B Manufacturing](https://www.linkedin.com/jobs/view/4499066147/) — Results Driven Leadership
-- 📍 **Location:** Santa Ana, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Operations Coordinator, Alpha - $90,000/year USD](https://www.linkedin.com/jobs/view/4499063225/) — Alpha School
-- 📍 **Location:** Torrance, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Operations Coordinator, Alpha - $90,000/year USD](https://www.linkedin.com/jobs/view/4499055470/) — Alpha School
-- 📍 **Location:** Santa Monica, CA
-- 💰 **Salary:** $90,000.00/yr - $90,000.00/yr
-- 🕒 **Posted:** 2026-12-08
-
-### [Product Development Assistant](https://www.linkedin.com/jobs/view/4499848625/) — Dôen
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Production Coordinator](https://www.linkedin.com/jobs/view/4499038991/) — AllSTEM Connections
-- 📍 **Location:** Garden Grove, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Program Coordinator](https://www.linkedin.com/jobs/view/4500059761/) — Stanford Health Care
+### [Business Operations, Infrastructure Technology](https://www.linkedin.com/jobs/view/4497942980/) — Meta
 - 📍 **Location:** Menlo Park, CA
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Project Coordinator](https://www.linkedin.com/jobs/view/4497463111/) — HGA
+### [Executive Assistant](https://www.linkedin.com/jobs/view/4490879499/) — depthfirst
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Assistant Project Manager, Data Center](https://www.linkedin.com/jobs/view/4500077239/) — Prime Electric
+### [Executive Assistant](https://www.linkedin.com/jobs/view/4491756826/) — Fireworks AI
+- 📍 **Location:** San Mateo, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Executive Assistant](https://www.linkedin.com/jobs/view/4491772724/) — Hyve Solutions
+- 📍 **Location:** Fremont, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Integrated Marketing Manager, Frontier AI](https://www.linkedin.com/jobs/view/4491170528/) — Google
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Sales Development Representative (SDR) Brand/Retailer](https://www.linkedin.com/jobs/view/4491438679/) — Faire
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Sales Development Representative](https://www.linkedin.com/jobs/view/4342867885/) — Snowflake
+- 📍 **Location:** Menlo Park, CA
+- 💰 **Salary:** $47,600.00/yr - $66,000.00/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [Sales Development Representative, Mid Market](https://www.linkedin.com/jobs/view/4490821160/) — Airwallex
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Sales Development Representative - San Francisco](https://www.linkedin.com/jobs/view/4471692336/) — Maven AGI
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Sales Development Representative](https://www.linkedin.com/jobs/view/4500273222/) — Huzzle.com
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Outbound Sales Development Representative](https://www.linkedin.com/jobs/view/4497431308/) — Closr
+- 📍 **Location:** Redwood City, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Business Development Representative (San Francisco, CA)](https://www.linkedin.com/jobs/view/4465664307/) — SV Academy
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $65,000.00/yr - $100,000.00/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [Account Manager](https://www.linkedin.com/jobs/view/4491801296/) — Airgas
 - 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $115,000.00/yr - $145,000.00/yr
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Assistant Project Manager](https://www.linkedin.com/jobs/view/4499060534/) — Cahill Contractors
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-08
-
-### [Assistant Clinical Research Coordinator](https://www.linkedin.com/jobs/view/4497241432/) — University of California, San Francisco
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Program Associate](https://www.linkedin.com/jobs/view/4500081101/) — The Schmidt Family Foundation
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [OUTREACH COORDINATOR](https://www.linkedin.com/jobs/view/4499042754/) — North East Medical Services
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Marketing Coordinator](https://www.linkedin.com/jobs/view/4497483547/) — HGA
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Executive Operations Associate, Office of the CEO](https://www.linkedin.com/jobs/view/4497483535/) — Superhuman
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Business Development Representative](https://www.linkedin.com/jobs/view/4369411628/) — Reducto
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Sales development representative](https://www.linkedin.com/jobs/view/4480290011/) — Watershed
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Marketing Associate](https://www.linkedin.com/jobs/view/4499075061/) — Mochi Health
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $100,000.00/yr - $150,000.00/yr
-- 🕒 **Posted:** 2026-12-08
-
-### [Content Specialist (contract)](https://www.linkedin.com/jobs/view/4500063930/) — Airbnb
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Account Manager - Technology](https://www.linkedin.com/jobs/view/4497497328/) — Lockton
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Account Manager, Large Enterprise Commercial](https://www.linkedin.com/jobs/view/4499052933/) — PayPal
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Account Manager](https://www.linkedin.com/jobs/view/4478720409/) — Nuvoton Technology Corporation America
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Key Account Manager-Oncology-San Francisco/Portland/Puget Sound](https://www.linkedin.com/jobs/view/4499075251/) — IQVIA
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Customer Success Lead](https://www.linkedin.com/jobs/view/4491103691/) — Bobyard
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Inside Sales & Estimating Representative](https://www.linkedin.com/jobs/view/4499058241/) — FASTSIGNS of West Metro, MN
-- 📍 **Location:** Oakland, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Merchandise Coordinator, Bedroom - Pottery Barn](https://www.linkedin.com/jobs/view/4500075490/) — Pottery Barn
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Inside Sales Representative, Leasing](https://www.linkedin.com/jobs/view/4498137639/) — Essex Property Trust
-- 📍 **Location:** Hayward, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Junior Sales Representative](https://www.linkedin.com/jobs/view/4494888752/) — RYSE (Bay Area)
+### [Customer Operations Specialist](https://www.linkedin.com/jobs/view/4475878950/) — Kinder's Premium Quality Seasonings & Sauces
 - 📍 **Location:** Walnut Creek, CA
-- 💰 **Salary:** $46,000.00/yr - $88,000.00/yr
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Data Operations Specialist II](https://www.linkedin.com/jobs/view/4497494555/) — Moody's Corporation
+### [City Operations Associate](https://www.linkedin.com/jobs/view/4491460452/) — Picnic
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Clinical Study Operations Associate II - Aesthetics Research Center](https://www.linkedin.com/jobs/view/4497490679/) — AbbVie
-- 📍 **Location:** Pleasanton, CA
-- 💰 **Salary:** $84,500.00/yr - $162,000.00/yr
-- 🕒 **Posted:** 2026-12-08
-
-### [Recruiting Coordinator](https://www.linkedin.com/jobs/view/4497486567/) — PRC
+### [Sales Operations Engineer](https://www.linkedin.com/jobs/view/4455864317/) — Orchard
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Marketing Associate - Marketing](https://www.linkedin.com/jobs/view/4497481679/) — Ashley Stewart, Inc.
-- 📍 **Location:** Secaucus, NJ
-- 🕒 **Posted:** 2026-12-08
-
-### [Coordinator, Client Relations Retail Marketing & Events – North America](https://www.linkedin.com/jobs/view/4497478812/) — Tiffany & Co.
+### [Marketplaces Account Manager](https://www.linkedin.com/jobs/view/4483215051/) — Index Exchange
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Marketing Associate - Investment Management](https://www.linkedin.com/jobs/view/4499056369/) — Social Capital Resources
+### [Global Account Manager, Global Financial Services](https://www.linkedin.com/jobs/view/4455905175/) — Amazon Web Services (AWS)
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Practice Development Assistant, Investment Funds](https://www.linkedin.com/jobs/view/4500082302/) — Kirkland & Ellis
+### [Account Manager, CPG](https://www.linkedin.com/jobs/view/4481895862/) — DoorDash
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Account Manager](https://www.linkedin.com/jobs/view/4499041532/) — PLT care
-- 📍 **Location:** Brooklyn, NY
-- 🕒 **Posted:** 2026-12-08
-
-### [Account Manager, Large Enterprise Commercial](https://www.linkedin.com/jobs/view/4499069157/) — PayPal
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
-
-### [Account Manager](https://www.linkedin.com/jobs/view/4489837171/) — Zefr
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
-
-### [Account Manager, Small Business Unit - Commercial Lines](https://www.linkedin.com/jobs/view/4500079515/) — Relation Insurance Services
-- 📍 **Location:** Brooklyn, NY
-- 🕒 **Posted:** 2026-12-08
-
-### [Customer Success Account Manager](https://www.linkedin.com/jobs/view/4500080312/) — Zip Security
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
-
-### [Customer Success Manager, Corporate](https://www.linkedin.com/jobs/view/4500086226/) — AlphaSense
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
-
-### [Customer Success Manager](https://www.linkedin.com/jobs/view/4497495038/) — Workday
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
-
-### [Customer Success Specialist](https://www.linkedin.com/jobs/view/4500079191/) — MS Shift, Inc.
+### [Account Manager](https://www.linkedin.com/jobs/view/4487170287/) — IDHL
 - 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-08
+- 💰 **Salary:** $75,000.00/yr - $80,000.00/yr
+- 🕒 **Posted:** 2026-12-09
 
-### [Customer Success Manager](https://www.linkedin.com/jobs/view/4500057654/) — Harrington Starr
+### [Sales Account Manager, US LCS, CPG](https://www.linkedin.com/jobs/view/4500291079/) — Amazon
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-09
+
+### [Customer Success Manager - Digital Paid Media - AI and Automation First](https://www.linkedin.com/jobs/view/4491587878/) — Eulerity
 - 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Customer Success Manager (CSM) SAP Next Gen SAP Academy for Customer Success - New York (Hybrid)](https://www.linkedin.com/jobs/view/4497483890/) — SAP
+### [Sales Development Representative](https://www.linkedin.com/jobs/view/4500276041/) — Huzzle.com
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Podcast Operations and Social Media Manager, On with Kara Swisher](https://www.linkedin.com/jobs/view/4497900473/) — Vox Media
+### [Sales Development Representative](https://www.linkedin.com/jobs/view/4491755412/) — Financial Times
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Digital Marketing Specialist](https://www.linkedin.com/jobs/view/4500090021/) — Integration International Inc.
-- 📍 **Location:** Newark, NJ
-- 🕒 **Posted:** 2026-12-08
-
-### [Sales Development Representative](https://www.linkedin.com/jobs/view/4497495572/) — Advance Local
+### [Sales Operations Specialist](https://www.linkedin.com/jobs/view/4490194655/) — SBH Fashion
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Business Development Representative](https://www.linkedin.com/jobs/view/4497491273/) — Datavations
+### [Administrative Coordinator-FPA Operations](https://www.linkedin.com/jobs/view/4496223649/) — Mount Sinai Health System
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Business Development Representative](https://www.linkedin.com/jobs/view/4500074597/) — Asseta
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-08
-
-### [Business Development Representative, Enterprise](https://www.linkedin.com/jobs/view/4499061076/) — Clio
+### [Production Assistant](https://www.linkedin.com/jobs/view/4430044701/) — Newsmax Media, Inc.
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Operations Associate](https://www.linkedin.com/jobs/view/4497491909/) — Crosby
+### [Coordinator, Integrated Marketing](https://www.linkedin.com/jobs/view/4491783638/) — AMC Global Media
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Merchandising Operations Coordinator - Authentication](https://www.linkedin.com/jobs/view/4497491270/) — The RealReal
-- 📍 **Location:** Secaucus, NJ
-- 🕒 **Posted:** 2026-12-08
-
-### [Event Coordinator - NYC](https://www.linkedin.com/jobs/view/4500064575/) — Restaurant Associates
+### [Social Media Manager](https://www.linkedin.com/jobs/view/4483766108/) — Edelman
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Temporary Culinary & Events Coordinator](https://www.linkedin.com/jobs/view/4487491671/) — Jewish National Fund - USA
+### [Marketing Specialist- Enterprise Solution](https://www.linkedin.com/jobs/view/4482672402/) — S&P Global
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Junior Project Manager](https://www.linkedin.com/jobs/view/4497491134/) — Vivant Consultants
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-08
-
-### [Travel, Meetings & Events Coordinator](https://www.linkedin.com/jobs/view/4500090089/) — Kirkland & Ellis
+### [Communications Assistant](https://www.linkedin.com/jobs/view/4497976056/) — Drive
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Traffic Coordinator](https://www.linkedin.com/jobs/view/4483928861/) — Authority Brands
-- 📍 **Location:** Atlanta Metropolitan Area
-- 🕒 **Posted:** 2026-12-08
-
-### [Merchandising and Onboarding Project Coordinator](https://www.linkedin.com/jobs/view/4500062885/) — HD Supply
-- 📍 **Location:** Atlanta Metropolitan Area
-- 🕒 **Posted:** 2026-12-08
-
-### [Youth Program Coordinator, Alpha - $100,000/year USD](https://www.linkedin.com/jobs/view/4499062305/) — Alpha School
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [Community Manager](https://www.linkedin.com/jobs/view/4499059873/) — Pour Over Love
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [Marketing Campaign Specialist](https://www.linkedin.com/jobs/view/4483928862/) — Authority Brands
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [Marketing Campaign Specialist](https://www.linkedin.com/jobs/view/4485503351/) — Authority Brands
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [People Operations Specialist [Remote]](https://www.linkedin.com/jobs/view/4499075272/) — OVME Aesthetics
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [Account Manager - Workers Comp - Georgia](https://www.linkedin.com/jobs/view/4500079011/) — Upstream Rehabilitation
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [Customer Service Representative / Account Manager](https://www.linkedin.com/jobs/view/4500065351/) — Company Confidential
-- 📍 **Location:** Suwanee, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [Commercial Insurance Account Manager](https://www.linkedin.com/jobs/view/4500067311/) — EPIC Insurance Brokers & Consultants
+### [Communications Specialist](https://www.linkedin.com/jobs/view/4500274313/) — McKesson
 - 📍 **Location:** Alpharetta, GA
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Lead Client Account Manager](https://www.linkedin.com/jobs/view/4497473921/) — Kitchen365
-- 📍 **Location:** Duluth, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [Account Manager](https://www.linkedin.com/jobs/view/4500059561/) — StraussGroup - Executive Search Consultants
-- 📍 **Location:** Atlanta Metropolitan Area
-- 🕒 **Posted:** 2026-12-08
-
-### [Inside Sales Specialist - Bilingual English/Spanish](https://www.linkedin.com/jobs/view/4497497536/) — Cameron Ashley Building Products
-- 📍 **Location:** Kennesaw, GA
-- 🕒 **Posted:** 2026-12-08
-
-### [Partner Inside Sales Representative (Remote)](https://www.linkedin.com/jobs/view/4500074632/) — Lakeshore Learning Materials
+### [Coordinator, Client Experience](https://www.linkedin.com/jobs/view/4489640963/) — Emory Healthcare
 - 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Entry Level Sales Representative](https://www.linkedin.com/jobs/view/4499064012/) — MissionHires
-- 📍 **Location:** Atlanta Metropolitan Area
-- 🕒 **Posted:** 2026-12-08
+### [Brand Marketing Assistant](https://www.linkedin.com/jobs/view/4499341306/) — Talent Catch
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-09
 
-### [Convener Project Coordinator](https://www.linkedin.com/jobs/view/4489853579/) — UCAN (Chicago)
+### [Events Marketing Coordinator](https://www.linkedin.com/jobs/view/4499347113/) — CareerBridge
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-09
+
+### [Listing/Sales Coordinator](https://www.linkedin.com/jobs/view/4466125261/) — HomeServices of America
+- 📍 **Location:** Alpharetta, GA
+- 🕒 **Posted:** 2026-12-09
+
+### [Air Freight Operations Coordinator - Import & Export](https://www.linkedin.com/jobs/view/4456536726/) — Toll Group
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-09
+
+### [Key Account Manager](https://www.linkedin.com/jobs/view/4490664880/) — ET GLOBAL - USA
+- 📍 **Location:** Suwanee, GA
+- 🕒 **Posted:** 2026-12-09
+
+### [Inside Sales Business Consultant - Duluth, GA](https://www.linkedin.com/jobs/view/4491428959/) — Solvo Global
+- 📍 **Location:** Duluth, GA
+- 🕒 **Posted:** 2026-12-09
+
+### [Account Manager/BDR](https://www.linkedin.com/jobs/view/4497942412/) — Jobot
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-09
+
+### [Brand Marketing Manager (Co-Brands)](https://www.linkedin.com/jobs/view/4483775375/) — GoTo Foods
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-09
+
+### [Technical Account Manager](https://www.linkedin.com/jobs/view/4491784506/) — Samsara
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-09
+
+### [Cloud Technical Account Manager, ES - NAMER - US-SUP](https://www.linkedin.com/jobs/view/4500265987/) — Amazon Web Services (AWS)
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-09
+
+### [Strategic Program  Account Manager](https://www.linkedin.com/jobs/view/4465510147/) — Ryerson
+- 📍 **Location:** Norcross, GA
+- 🕒 **Posted:** 2026-12-09
+
+### [Landscaping Account Manager JN -092026-181304](https://www.linkedin.com/jobs/view/4467871581/) — Goodwin Recruiting
+- 📍 **Location:** Doraville, GA
+- 🕒 **Posted:** 2026-12-09
+
+### [Account Manager, CPG](https://www.linkedin.com/jobs/view/4482213102/) — DoorDash
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-09
+
+### [Account Manager - Atlanta, GA](https://www.linkedin.com/jobs/view/4484400228/) — Advanced Sterilization Products
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-09
+
+### [Marketing Coordinator (Christie's International Real Estate)](https://www.linkedin.com/jobs/view/4491715095/) — Compass
 - 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Sales & Marketing Coordinator,](https://www.linkedin.com/jobs/view/4500083069/) — Baxter International Inc.
-- 📍 **Location:** Deerfield, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Sales & Marketing Coordinator](https://www.linkedin.com/jobs/view/4497486326/) — Aston Carter
-- 📍 **Location:** Itasca, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Administrative Coordinator - Physician Practice](https://www.linkedin.com/jobs/view/4499075195/) — Shirley Ryan AbilityLab
+### [Event Coordinator](https://www.linkedin.com/jobs/view/4499343417/) — Harbourmead
 - 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Meeting and Events Coordinator - Chicago, IL](https://www.linkedin.com/jobs/view/4497495300/) — CBRE
+### [Logistics Coordinator](https://www.linkedin.com/jobs/view/4500276210/) — Sero Search
 - 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Driver Operations Associate](https://www.linkedin.com/jobs/view/4494896875/) — Lalamove
+### [Assistant Project Manager (Tenant Improvement Projects)](https://www.linkedin.com/jobs/view/4497935749/) — Jobot
+- 📍 **Location:** Oakbrook Terrace, IL
+- 🕒 **Posted:** 2026-12-09
+
+### [Executive Assistant](https://www.linkedin.com/jobs/view/4500275478/) — Trustmark
+- 📍 **Location:** Greater Chicago Area
+- 🕒 **Posted:** 2026-12-09
+
+### [Business Development Representative](https://www.linkedin.com/jobs/view/4483712863/) — Rillet
 - 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Sales Development Representative](https://www.linkedin.com/jobs/view/4499055839/) — iManage
+### [Social Media Manager](https://www.linkedin.com/jobs/view/4483771045/) — Edelman
 - 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Entry Level Marketing Campaign Specialist](https://www.linkedin.com/jobs/view/4497479623/) — Atlas Marketing Group Inc.
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
+### [Corporate Communications Specialist](https://www.linkedin.com/jobs/view/4493226928/) — Trustmark
+- 📍 **Location:** Greater Chicago Area
+- 🕒 **Posted:** 2026-12-09
 
-### [Account Manager, Large Enterprise Commercial](https://www.linkedin.com/jobs/view/4499057715/) — PayPal
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
+### [Communications and Marketing Coordinator, Part-time](https://www.linkedin.com/jobs/view/4491757319/) — Northwestern University
+- 📍 **Location:** Evanston, IL
+- 🕒 **Posted:** 2026-12-09
 
-### [North America OEM Account Manager](https://www.linkedin.com/jobs/view/4500068274/) — 美国TSI集团中国公司
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Key Account Manager - CASE](https://www.linkedin.com/jobs/view/4497494436/) — Univar Solutions
-- 📍 **Location:** Downers Grove, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Customer Success Manager](https://www.linkedin.com/jobs/view/4499054774/) — Kastle Systems
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Entry Level Client Relations Associate](https://www.linkedin.com/jobs/view/4497471897/) — Atlas Marketing Group Inc.
-- 📍 **Location:** Oak Park, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Sales Development Representative, Nonprofit (Early Career)](https://www.linkedin.com/jobs/view/4500056963/) — Salesforce
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
-
-### [Partner Inside Sales Representative (Remote)](https://www.linkedin.com/jobs/view/4500065822/) — Lakeshore Learning Materials
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-08
+### [Casino Operations Assistant Shift Manager- Table Games](https://www.linkedin.com/jobs/view/4487089451/) — Hollywood Casino Aurora
+- 📍 **Location:** Aurora, IL
+- 🕒 **Posted:** 2026-12-09
