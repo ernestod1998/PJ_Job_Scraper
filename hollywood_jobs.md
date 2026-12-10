@@ -1,44 +1,64 @@
 # 🎬 Entertainment — Studios / Agencies / Labels (direct ATS + LinkedIn allowlist)
-*Last updated: 2026-12-09 16:42 UTC*
+*Last updated: 2026-12-10 18:10 UTC*
 
-**10 new role(s)** since last run · 16 total in last 24h
+**15 new role(s)** since last run · 25 total in last 24h
 
-### [Insomniac - Marketing Coordinator, Concerts](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Marketing-Coordinator--Concerts_JR-91421-1) — Live Nation Entertainment
+### [Assistant Media Planner](https://job-boards.greenhouse.io/rpa/jobs/4749637005) — RPA
+- 📍 **Location:** Santa Monica, CA - Hybrid
+- 🕒 **Posted:** 2026-11-17
+
+### [Insomniac - Social Media Coordinator, Tiktok](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Social-Media-Coordinator_JR-84019-2) — Live Nation Entertainment
 - 📍 **Location:** Calabasas, CA, USA
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Partnership Marketing Coordinator, Warped Tour](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Partnership-Marketing-Coordinator--Warped-Tour_JR-89797-1) — Live Nation Entertainment
+### [Lead Production Coordinator- PT- Gramercy](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Lead-Production-Coordinator--PT--Gramercy_JR-94674-3) — Live Nation Entertainment
+- 📍 **Location:** New York, NY, USA
+- 🕒 **Posted:** Posted 8 Days Ago
+
+### [Insomniac - Paid Spring Public Relations Intern](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Paid-Spring-Public-Relations-Intern_JR-93565-1) — Live Nation Entertainment
 - 📍 **Location:** Calabasas, CA, USA
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Aragon Ballroom - Production Assistant](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Chicago-IL-USA/Aragon-Ballroom---Production-Assistant_JR-94554) — Live Nation Entertainment
-- 📍 **Location:** Chicago, IL, USA
-- 🕒 **Posted:** Posted 14 Days Ago
-
-### [LN Venues, National Special Events Sales Coordinator](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/LN-Venues--National-Special-Events-Sales-Coordinator_JR-93634) — Live Nation Entertainment
+### [LN Concerts, Executive Assistant](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/LN-Concerts--Executive-Assistant_JR-94212-2) — Live Nation Entertainment
 - 📍 **Location:** Beverly Hills, CA, USA
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Insomniac - Social Media Coordinator](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Social-Media-Coordinator_JR-90544-4) — Live Nation Entertainment
+### [Insomniac - Executive Assistant](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Executive-Assistant_JR-88780-1) — Live Nation Entertainment
 - 📍 **Location:** Calabasas, CA, USA
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Associate, Account Management](https://www.linkedin.com/jobs/view/4480393800/) — NBCUniversal
-- 📍 **Location:** Universal City, CA
-- 🕒 **Posted:** 2026-12-09
+### [Insomniac - Seasonal Production Coordinator (Procurement) 2026](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/San-Bernardino-CA-USA/Insomniac---Seasonal-Procurement-Coordinator-2025_JR-76514-1) — Live Nation Entertainment
+- 📍 **Location:** Calabasas, CA, USA
+- 🕒 **Posted:** Posted Yesterday
 
-### [Program Coordinator, Dateline (contract)](https://www.linkedin.com/jobs/view/4491708258/) — NBCUniversal
-- 📍 **Location:** Universal City, CA
-- 🕒 **Posted:** 2026-12-09
+### [LN Concerts | Production Assistant](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/San-Francisco-CA-USA/LN-Concerts---Production-Assistant_JR-73919) — Live Nation Entertainment
+- 📍 **Location:** San Francisco, CA, USA
+- 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Executive Assistant, A&R](https://www.linkedin.com/jobs/view/4490840110/) — Warner Music Group
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-09
+### [Sales Coordinator](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Coordinator_Req38027-1) — iHeartMedia
+- 📍 **Location:** New York, NY (55th St)
+- 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Sales Coordinator](https://www.linkedin.com/jobs/view/4483756605/) — iHeartMedia
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-08
+### [Account Coordinator](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Account-Coordinator_Req39150-1) — iHeartMedia
+- 📍 **Location:** New York, NY (55th St)
+- 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Content Operations Coordinator](https://www.linkedin.com/jobs/view/4500045843/) — NBCUniversal
+### [Agency Coordinator](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Agency-Coordinator_Req39809-4) — iHeartMedia
+- 📍 **Location:** New York, NY (55th St)
+- 🕒 **Posted:** Posted 9 Days Ago
+
+### [Digital Account Coordinator](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Los-Angeles-CA-6100-Center-Drive-West-Suite-800-90045/Digital-Account-Coordinator_Req35756-1) — iHeartMedia
+- 📍 **Location:** Los Angeles, CA: 6100 Center Drive West, Suite 800, 90045
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Manager, Client Success - National Digital](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Atlanta-GA-1255-Makers-Way-Suite-A-30318/Manager--Client-Success---National-Digital_Req39318-4) — iHeartMedia
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Executive Assistant, National Programming & Artist Relations](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Executive-Assistant--National-Programming---Artist-Relations_Req38842-4) — iHeartMedia
+- 📍 **Location:** New York, NY (55th St)
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Coordinator, Digital Marketing](https://www.linkedin.com/jobs/view/4500473196/) — Universal Music Group
+- 📍 **Location:** West Hollywood, CA
+- 🕒 **Posted:** 2026-12-09
