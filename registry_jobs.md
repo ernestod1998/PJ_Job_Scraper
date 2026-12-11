@@ -1,156 +1,376 @@
 # 🗃 Direct ATS Registry — Marketing / Account Mgmt / Coordinator Roles
-*Last updated: 2026-12-10 04:37 UTC*
+*Last updated: 2026-12-11 06:49 UTC*
 
-**38 new role(s)** since last run · 85 total in current registry shard
+**93 new role(s)** since last run · 177 total in current registry shard
 
-### [Growth Marketing, Lifecycle](https://jobs.ashbyhq.com/Profound/eeb8b299-f3d5-4b65-91c0-26428d2f55a2) — Profound
-- 📍 **Location:** New York, New York
-- 🕒 **Posted:** 2026-12-09
+### [Production Coordinator](https://jobs.ashbyhq.com/Karman%20Industries/b3195ff3-e06f-48ce-b7f2-1b0b870d4615) — Karman Industries
+- 📍 **Location:** Los Angeles
+- 🕒 **Posted:** 2026-12-08
 
-### [Growth Marketing, ABM](https://jobs.ashbyhq.com/Profound/148488e0-0776-44a8-9ae7-c987db1560b6) — Profound
-- 📍 **Location:** New York, New York
-- 🕒 **Posted:** 2026-12-09
-
-### [Manager, Field Marketing Lead NAM](https://jobs.ashbyhq.com/Profound/b85040a4-48e9-467c-b2ba-714f1685a270) — Profound
-- 📍 **Location:** New York, New York
-- 🕒 **Posted:** 2026-12-09
-
-### [Strategy & Operations Associate, Growth Insights](https://jobs.ashbyhq.com/shiftsmart/0fd9c4d5-40e5-4bb6-99af-caf719ee4d5a) — Shiftsmart
-- 📍 **Location:** New York City (HQ)
-- 🕒 **Posted:** 2026-08-03
-
-### [Strategy & Operations Associate, Marketplace](https://jobs.ashbyhq.com/shiftsmart/b3b5a129-776c-4b57-a326-5306e509e9b6) — Shiftsmart
-- 📍 **Location:** New York City (HQ)
-- 🕒 **Posted:** 2026-08-27
-
-### [HR & Recruiting Coordinator](https://jobs.ashbyhq.com/ShortStory/8a27a98c-83db-4914-9174-4521b612246f) — Short Story
-- 📍 **Location:** South San Francisco
-- 🕒 **Posted:** 2026-08-14
-
-### [Field Marketing Manager](https://jobs.ashbyhq.com/siftstack/10ea9af0-6098-47e9-a948-973b3f09cec6) — SIFT
-- 📍 **Location:** Marina Del Rey, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Field Marketing Manager](https://jobs.ashbyhq.com/siftstack/a3dfdb72-d5ae-4e45-a367-10934b9c56d0) — SIFT
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-11-23
-
-### [SDR Manager](https://jobs.ashbyhq.com/simple-ai/2db1c04e-a957-4483-8f5b-c10709d24dad) — Simple AI
+### [Enterprise Account Manager](https://jobs.ashbyhq.com/Kastle/56187729-0f4e-42ac-8c97-26b44bd08209) — Kastle
 - 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-11-12
+- 🕒 **Posted:** 2026-10-20
 
-### [Sales Development Representative](https://jobs.ashbyhq.com/simple-ai/5fc78e7e-319f-4abb-9559-a51cc659aaf9) — Simple AI
+### [Sales Development Representative](https://jobs.ashbyhq.com/krew/d9a14371-94d0-47ae-848a-2b4024ec73c8) — Krew
 - 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-11-12
+- 🕒 **Posted:** 2026-01-20
 
-### [Data Product Manager, Business Operations](https://jobs.ashbyhq.com/skydio/dd943daa-5758-4e17-9bce-b657ddf242e5) — Skydio
-- 📍 **Location:** San Mateo, California, United States
-- 🕒 **Posted:** 2026-10-29
+### [Recruiting Coordinator - Engineering](https://jobs.ashbyhq.com/Lambda/13c945b8-eaeb-46f5-9a9e-723bf49967bc) — Lambda
+- 📍 **Location:** San Francisco Office (Second St)
+- 🕒 **Posted:** 2026-11-04
 
-### [Business Operations Generalist](https://jobs.ashbyhq.com/specter/e6ba0f80-e2a5-4532-9fae-01f0b19ea28f) — Specter
+### [Insurance Account Manager - Personal Lines](https://jobs.ashbyhq.com/leavitt/405563a4-f6e7-4ff0-b629-1527ae76fb58) — Leavitt Group
+- 📍 **Location:** Lawrenceville, GA
+- 🕒 **Posted:** 2026-09-21
+
+### [Manager, Account Management](https://jobs.ashbyhq.com/lgads/1667dbd8-5f4f-4275-a063-1a0b7c7977f8) — LG Ad Solutions
+- 📍 **Location:** Los Angeles, CA
+- 🕒 **Posted:** 2026-11-09
+
+### [Account Manager ](https://jobs.ashbyhq.com/lgads/072a7887-4935-41f8-bf87-33074f6970f4) — LG Ad Solutions
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-01
+
+### [Account Manager ](https://jobs.ashbyhq.com/lgads/b34180ad-059b-4244-9a7d-14d739931c77) — LG Ad Solutions
+- 📍 **Location:** Los Angeles, CA
+- 🕒 **Posted:** 2026-12-01
+
+### [Growth Marketing Specialist](https://jobs.ashbyhq.com/lightspark/ca26e47d-3979-4415-9069-2a4a95213dbe) — Lightspark
+- 📍 **Location:** Los Angeles HQ
+- 🕒 **Posted:** 2026-12-07
+
+### [Recruiting Coordinator](https://jobs.ashbyhq.com/marianaminerals/de08a0dd-0ed2-442c-81b4-529b28b4c856) — Mariana Minerals
+- 📍 **Location:** San Francisco HQ
+- 🕒 **Posted:** 2026-12-08
+
+### [Recruiting Coordinator](https://jobs.ashbyhq.com/mercor/60552b99-bf5a-4ccd-ad64-99fd51a83732) — Mercor
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-03-03
+
+### [Business Operations](https://jobs.ashbyhq.com/mercor/3980cf73-8af5-4bf7-a192-19d9aeb7e8bb) — Mercor
+- 📍 **Location:** Mercor HQ, 181 Fremont Street
+- 🕒 **Posted:** 2026-11-24
+
+### [Client Services Lead, Finance ](https://jobs.ashbyhq.com/mercor/b1cb822f-9a71-436b-aba4-d5ef75378291) — Mercor
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-09-22
+
+### [Client Services Lead, Legal](https://jobs.ashbyhq.com/mercor/d3a1db4b-4e92-419b-88d8-30ad029e979f) — Mercor
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-11-10
+
+### [Sales Development Representative](https://jobs.ashbyhq.com/metaview/c3908995-4a23-4130-9c17-1f96c385dbad) — Metaview
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-04-01
+
+### [Sales Development Representative ](https://jobs.ashbyhq.com/metaview/aa2ed069-e17c-4caa-bc99-1a3d366596b7) — Metaview
+- 📍 **Location:** New York City
+- 🕒 **Posted:** 2026-11-11
+
+### [Customer Success Manager](https://jobs.ashbyhq.com/Mintlify/108d6b90-b2ce-4583-bf32-9c164cf89ed0) — Mintlify
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-10-26
+
+### [Account Manager](https://jobs.ashbyhq.com/Mintlify/d728c142-6a0d-49cb-b707-6a85483d55ab) — Mintlify
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-10-22
+
+### [Sales Development Representative](https://jobs.ashbyhq.com/Mintlify/e532ef79-c441-4e7c-8a32-f95300f6d3cc) — Mintlify
 - 📍 **Location:** San Francisco
 - 🕒 **Posted:** 2026-10-21
 
-### [Inside Sales Representative](https://jobs.ashbyhq.com/squint.ai/75ec0131-27b7-44a6-bd31-7ab9ff6a3251) — Squint
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-11-04
+### [Business Operations Manager](https://jobs.ashbyhq.com/moab/7a692887-056b-47ba-8827-67fbb6deeda6) — Moab
+- 📍 **Location:** New York City 
+- 🕒 **Posted:** 2026-01-27
 
-### [Associate, Digital Marketing](https://jobs.ashbyhq.com/Talos-Trading/ac1aaa86-9f3c-4c99-af70-7ea4b470cf8e) — Talos
-- 📍 **Location:** London, NYC
+### [Implementation Specialist](https://jobs.ashbyhq.com/moab/e6b3b69f-76e0-4f7a-b694-5576301e320b) — Moab
+- 📍 **Location:** New York City 
+- 🕒 **Posted:** 2026-03-27
+
+### [Executive & Recruiting Coordinator](https://jobs.ashbyhq.com/mudflap/2bf47595-50ba-40d7-8516-d4922ffe2b65) — Mudflap
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-11-09
+
+### [Operations Associate](https://jobs.ashbyhq.com/n1/233c7861-9f08-47fe-afce-6b38ce13f583) — N1
+- 📍 **Location:** New York City
+- 🕒 **Posted:** 2026-10-21
+
+### [Executive Assistant](https://jobs.ashbyhq.com/neon-health/3b5da54b-77e5-4836-acae-25e768154419) — Neon Health
+- 📍 **Location:** SF Office
+- 🕒 **Posted:** 2025-09-01
+
+### [Sales Operations](https://jobs.ashbyhq.com/netic/f8ba402c-200c-4b87-b31b-655dd67a91de) — Cybernetic Labs
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-10-27
+
+### [Strategic Account Manager I or II (SSP/ Publishers)](https://jobs.ashbyhq.com/nexxen/34d3c0c6-5915-471b-8034-fa8ce6c2d555) — Nexxen
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-10-21
+
+### [Executive Assistant & Operations Associate](https://jobs.ashbyhq.com/nidus-technologies/106ae0f0-f34d-4c85-be8e-2badd0306b29) — Nidus Technologies
+- 📍 **Location:** New York City
 - 🕒 **Posted:** 2026-12-01
 
-### [Sales Development Representative - Summer 2027 Graduates ](https://jobs.ashbyhq.com/traba/0bf8de84-5db0-41d7-9e6e-6f319b5ebf62) — Traba
-- 📍 **Location:** New York City, NY
-- 🕒 **Posted:** 2026-12-07
-
-### [Operations Associate (Day Shift)](https://jobs.ashbyhq.com/triumph-arcade/89f66367-caee-4394-8183-db77ba114e72) — Triumph
-- 📍 **Location:** Fremont
-- 🕒 **Posted:** 2026-10-20
-
-### [Operations Associate (Night Shift)](https://jobs.ashbyhq.com/triumph-arcade/0dc00586-9039-4424-a0c5-d2ee00379db2) — Triumph
-- 📍 **Location:** Fremont
-- 🕒 **Posted:** 2026-10-20
-
-### [Sales Development Representative, Enterprise](https://jobs.ashbyhq.com/vanta/c4652ceb-a50d-4dad-ab08-a386617a53f5) — Vanta
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-10-15
-
-### [Operations Associate](https://jobs.ashbyhq.com/versemedical/705b2d29-4c82-4672-9631-66d483768841) — Verse Medical
-- 📍 **Location:** New York City
-- 🕒 **Posted:** 2026-11-12
-
-### [Sales Development Representative](https://jobs.ashbyhq.com/versemedical/40bc1785-250d-4a04-a0f4-782e8118837e) — Verse Medical
-- 📍 **Location:** New York City
-- 🕒 **Posted:** 2025-10-01
-
-### [Sales Development Representative](https://jobs.ashbyhq.com/versemedical/8b9c9cd0-c9ff-40a2-835c-e9f933c7419e) — Verse Medical
+### [Customer Success Manager, Mid Market (Hybrid)](https://jobs.ashbyhq.com/nooks/f974b5f5-696d-43f5-9f9e-469c195e3329) — Nooks
 - 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-04-29
+- 🕒 **Posted:** 2026-06-04
 
-### [SDR Manager ](https://jobs.ashbyhq.com/versemedical/0f0e6b1d-5ab9-414c-8575-a4a0ae9eb8dd) — Verse Medical
-- 📍 **Location:** New York City
-- 🕒 **Posted:** 2026-12-09
-
-### [Revenue Operations Analyst](https://jobs.ashbyhq.com/versemedical/a2550b65-4c07-41c6-9f38-db598bd831f0) — Verse Medical
-- 📍 **Location:** New York City
-- 🕒 **Posted:** 2026-09-23
-
-### [Sales Development Representative, New Initiatives (OCEO)](https://jobs.ashbyhq.com/versemedical/0ffb7d73-5b98-4379-949c-f00e952105ba) — Verse Medical
-- 📍 **Location:** New York City
-- 🕒 **Posted:** 2026-12-03
-
-### [Operations Associate (University Hire) ](https://jobs.ashbyhq.com/voleon/6953e829-c69d-43dc-9b39-49ab1b487b2d) — The Voleon Group
-- 📍 **Location:** Berkeley, CA
-- 🕒 **Posted:** 2026-08-21
-
-### [Growth Marketing Lead](https://jobs.ashbyhq.com/Vori/82c6d5a2-69a2-49a5-b8b2-f81c16a233fb) — Vori
+### [Sales Development Representative, Mid-Market (Hybrid)](https://jobs.ashbyhq.com/nooks/30598518-dcc0-4c9d-8867-01d66ca4c7e8) — Nooks
 - 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-04-30
+- 🕒 **Posted:** 2026-05-21
 
-### [Executive Assistant](https://jobs.ashbyhq.com/watney/0c3fbf3a-dd5e-47c7-93e4-ad9a9c4e3059) — Watney
+### [Customer Success Manager, SMB (Hybrid SF)](https://jobs.ashbyhq.com/nooks/9a7f9255-ec28-40e8-94a6-2ab29f1b2e20) — Nooks
 - 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2025-10-13
+- 🕒 **Posted:** 2026-09-03
 
-### [Business Operations Lead - Supply Chain](https://jobs.ashbyhq.com/watney/fdf091f8-7e11-4eb1-b433-fb8b14b5a9ae) — Watney
+### [Manager, Customer Success (Mid Market)](https://jobs.ashbyhq.com/nooks/ab836614-8b5a-48e1-a56c-2b201ca7ff64) — Nooks
 - 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-12-03
+- 🕒 **Posted:** 2026-12-08
 
-### [Account Manager, Institutional ](https://jobs.ashbyhq.com/wealth-com/834d7679-9f74-454e-96ec-b9d53eb02f2d) — Wealth.com
+### [Recruiting Coordinator](https://jobs.ashbyhq.com/NormalComputing/db59c5a4-0630-4b69-9590-a8b44c39c8aa) — Normal Computing
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-10-18
+
+### [Talent Operations Specialist](https://jobs.ashbyhq.com/NormalComputing/dfe9ab4e-b624-4a33-9c6b-04a3de3fabe0) — Normal Computing
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-08-24
+
+### [Executive Assistant to the CEO](https://jobs.ashbyhq.com/northwoodspace/27ce80a7-68a5-403a-a5d6-e6958cb4a6b5) — Northwood Space
+- 📍 **Location:** Torrance, CA
+- 🕒 **Posted:** 2026-11-03
+
+### [Business Development Representative, New York](https://jobs.ashbyhq.com/notion/05e14247-17c4-4e98-9a13-53828a4e2f13) — Notion
 - 📍 **Location:** New York, New York
-- 🕒 **Posted:** 2026-10-20
+- 🕒 **Posted:** 2026-04-02
 
-### [Executive Assistant](https://jobs.ashbyhq.com/XDOF/d565027e-297d-46c4-9bec-61e9c00dbdb6) — xdof
-- 📍 **Location:** San Mateo On-site
-- 🕒 **Posted:** 2026-09-08
+### [Business Development Representative, San Francisco](https://jobs.ashbyhq.com/notion/b21fef72-4864-4a3e-a627-91557a0f8a36) — Notion
+- 📍 **Location:** San Francisco, California
+- 🕒 **Posted:** 2026-04-01
 
-### [Inside Sales Manager](https://jobs.ashbyhq.com/xds/8f953c77-8601-4251-9288-4a4e4520f3eb) — xds
-- 📍 **Location:** Los Angeles, California
-- 🕒 **Posted:** 2026-12-07
+### [Program Manager, Digital and Scaled Outcomes (Customer Success)](https://jobs.ashbyhq.com/notion/1c58623e-73f8-43c7-a342-1475c2eab7af) — Notion
+- 📍 **Location:** San Francisco, California
+- 🕒 **Posted:** 2026-12-04
 
-### [Customer Success Manager](https://jobs.ashbyhq.com/zefr/0897271b-b3eb-4355-ae51-41e6a88f671d) — Zefr
-- 📍 **Location:** New York City, NY
-- 🕒 **Posted:** 2026-10-20
+### [Enterprise Outcomes Architect (Customer Success)](https://jobs.ashbyhq.com/notion/4967b1cf-a1f7-417b-b650-feebbff767a3) — Notion
+- 📍 **Location:** New York, New York
+- 🕒 **Posted:** 2026-07-28
 
-### [Account Manager](https://jobs.ashbyhq.com/zefr/c19d1f91-0990-421c-9951-09dd471fd851) — Zefr
-- 📍 **Location:** New York City, NY
-- 🕒 **Posted:** 2026-11-13
+### [Commercial Outcomes Architect (Customer Success)](https://jobs.ashbyhq.com/notion/ff294bf0-7dc1-48d6-876d-25acc8de264e) — Notion
+- 📍 **Location:** San Francisco, California
+- 🕒 **Posted:** 2026-07-29
 
-### [Enterprise Account Manager](https://jobs.ashbyhq.com/zip/756f7f6d-b390-4f59-b227-9ae0af19d82a) — Zip
-- 📍 **Location:** San Francisco
+### [Brand Marketing Lead](https://jobs.ashbyhq.com/notion/14879c7f-ded7-4e7f-932c-fb4a294afd68) — Notion
+- 📍 **Location:** San Francisco, California
+- 🕒 **Posted:** 2026-11-18
+
+### [Mid-Market Outcomes Architect (Customer Success)](https://jobs.ashbyhq.com/notion/369fd192-61d8-48d2-9430-49905d733349) — Notion
+- 📍 **Location:** San Francisco, California
+- 🕒 **Posted:** 2026-08-19
+
+### [Executive Operations Partner - EPD (Executive Assistant)](https://jobs.ashbyhq.com/notion/8ee34d10-ba59-44bb-b12c-0130e908810d) — Notion
+- 📍 **Location:** San Francisco, California
+- 🕒 **Posted:** 2026-10-30
+
+### [Business Operations & Strategy](https://jobs.ashbyhq.com/notion/0d000633-4a69-4dae-ab5f-da19b5ab8cc0) — Notion
+- 📍 **Location:** San Francisco, California
+- 🕒 **Posted:** 2026-12-01
+
+### [Recruiting Coordinator,  AMER](https://jobs.ashbyhq.com/notion/4f678608-f9f7-455d-b81c-9433ec974d0e) — Notion
+- 📍 **Location:** San Francisco, California
+- 🕒 **Posted:** 2026-10-07
+
+### [Manager, Commercial Outcome Architects (Customer Success)](https://jobs.ashbyhq.com/notion/82819e88-adf1-4ab6-a9d1-e091cc3330d2) — Notion
+- 📍 **Location:** New York, New York
+- 🕒 **Posted:** 2026-11-02
+
+### [Market Researcher](https://jobs.ashbyhq.com/notion/b741addb-c38b-4b62-9786-ea86a30953d2) — Notion
+- 📍 **Location:** San Francisco, California
+- 🕒 **Posted:** 2026-11-17
+
+### [Data Scientist, Growth Marketing ](https://jobs.ashbyhq.com/notion/a44f0b68-2840-4fe6-ab39-72fa3797ece4) — Notion
+- 📍 **Location:** San Francisco, California
 - 🕒 **Posted:** 2026-12-09
 
-### [Account Manager](https://jobs.ashbyhq.com/zip/1bbcaf79-2f1b-460e-a1e2-001734012f1a) — Zip
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-10-14
+### [Content Marketing Manager](https://jobs.ashbyhq.com/obvio/9a2db2c0-5c26-48fd-9b4e-f307e65d2c91) — Obvio
+- 📍 **Location:** San Carlos
+- 🕒 **Posted:** 2026-10-07
 
-### [Business Operations Manager](https://jobs.ashbyhq.com/zip/e7f5d4ff-22d7-4617-8fbd-ba8865e51490) — Zip
+### [Talent & Operations Coordinator](https://jobs.ashbyhq.com/odysseyml/03a63696-335b-4bcc-906f-ca024766aad1) — Odyssey
+- 📍 **Location:** Palo Alto
+- 🕒 **Posted:** 2026-11-04
+
+### [Customer Success Manager, Ads Solutions (New York City)](https://jobs.ashbyhq.com/openai/99f4a8ea-6bd0-49a3-b90a-5004c8923523) — OpenAI
+- 📍 **Location:** New York City
+- 🕒 **Posted:** 2026-05-11
+
+### [Growth Marketing Manager - Web & Organic, SMB Ads](https://jobs.ashbyhq.com/openai/9fac9e21-ee83-487a-a537-297a0666a85d) — OpenAI
 - 📍 **Location:** San Francisco
 - 🕒 **Posted:** 2026-09-14
 
-### [Commercial Account Manager](https://jobs.ashbyhq.com/zip/a680403b-9f1d-4cad-8861-4e4ff81681e2) — Zip
-- 📍 **Location:** New York City
-- 🕒 **Posted:** 2026-08-18
+### [Growth - Digital Marketing (Business)](https://jobs.ashbyhq.com/openai/079ba35a-b4fa-42a3-92bb-dc31de99d9e3) — OpenAI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-07-22
 
-### [Payment Operations Specialist](https://jobs.ashbyhq.com/zip/d02c606a-89a0-4bda-b12f-e94f7777fc17) — Zip
+### [Recruiting Coordinator - Contract](https://jobs.ashbyhq.com/openai/dbd5ae8a-7c01-4f17-be39-b8caa8fd95d5) — OpenAI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-08-28
+
+### [Integrated Marketing Lead, Brand & Policy](https://jobs.ashbyhq.com/openai/9e39d2ba-2076-4f44-9e07-c8520e9d5cdb) — OpenAI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-08-31
+
+### [Customer Success Manager, Ads Solutions (San Francisco)](https://jobs.ashbyhq.com/openai/95d078d9-fd33-494c-8ba0-22fbb8b193ad) — OpenAI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-09-14
+
+### [Growth Marketing Manager, B2B SEO & AEO](https://jobs.ashbyhq.com/openai/274f9be7-5601-469b-83c6-ea16240bdbd0) — OpenAI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-11-17
+
+### [Industry & Experiential Marketing Lead, Ads](https://jobs.ashbyhq.com/openai/5f3a3325-bc3c-4f92-8456-f22add6fe52b) — OpenAI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-11-03
+
+### [Threat Operations Specialist](https://jobs.ashbyhq.com/openai/bb1f0e3f-71fa-4697-ae52-93dfc4713de6) — OpenAI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-11-30
+
+### [Recruiting Coordinator](https://jobs.ashbyhq.com/openai/53479b67-0159-4012-88b9-b91d2fdad505) — OpenAI
 - 📍 **Location:** San Francisco
 - 🕒 **Posted:** 2026-12-03
+
+### [Recruiting Coordinator Lead](https://jobs.ashbyhq.com/openai/1f68b933-1b7f-46dd-9c55-6fe09f47fab7) — OpenAI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-12-03
+
+### [Executive Recruiting Coordinator](https://jobs.ashbyhq.com/openai/ee68d519-f91d-452e-b0fd-65b325299a72) — OpenAI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-12-03
+
+### [Marketing Coordinator, TBPN](https://jobs.ashbyhq.com/openai/87e74756-24cf-44c7-b850-cebc6c6022ea) — OpenAI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-12-10
+
+### [Growth Marketing Manager](https://jobs.ashbyhq.com/opengov/89de892d-e7e8-433d-aa80-6275ca602439) — OpenGov
+- 📍 **Location:** US | Illinois | Chicago
+- 🕒 **Posted:** 2026-12-09
+
+### [Sales Development Representative](https://jobs.ashbyhq.com/opengov/ac3a197a-3210-4ffa-8da5-0ccb37e11a7e) — OpenGov
+- 📍 **Location:** US | Georgia | Atlanta
+- 🕒 **Posted:** 2026-11-12
+
+### [Sales Development Representative](https://jobs.ashbyhq.com/opengov/2f3d0076-f12a-4406-8f41-4371a35c1190) — OpenGov
+- 📍 **Location:** US | Illinois | Chicago
+- 🕒 **Posted:** 2026-11-12
+
+### [Sales Development Representative](https://jobs.ashbyhq.com/opengov/2c86a040-aed3-4abd-aec9-9b350a3a1d73) — OpenGov
+- 📍 **Location:** US | California | San Francisco
+- 🕒 **Posted:** 2026-11-12
+
+### [Sales Operations Engineer](https://jobs.ashbyhq.com/orchard/88859272-7f44-4e82-9d03-a812ae46ef57) — Orchard
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-08-24
+
+### [Executive Assistant to the CEO](https://jobs.ashbyhq.com/patreon/a64685fc-d2f4-4d7a-a457-1deb7ada3626) — Patreon
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-09-23
+
+### [Commercial Account Manager](https://jobs.ashbyhq.com/Perplexity/69a251e2-25be-48d1-b38a-f7282ca034aa) — Perplexity AI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-12-10
+
+### [Customer Success Manager](https://jobs.ashbyhq.com/PointOne/3ca58023-7e54-4b32-954f-911e28b4ad51) — PointOne
+- 📍 **Location:** New York City
+- 🕒 **Posted:** 2026-02-03
+
+### [Customer Success Lead](https://jobs.ashbyhq.com/PointOne/a96e8731-44ee-4b93-9512-39b16ddaf770) — PointOne
+- 📍 **Location:** New York City
+- 🕒 **Posted:** 2025-10-23
+
+### [Sales Development Representative](https://jobs.ashbyhq.com/PointOne/5668ecfb-7986-4b1a-9d6f-67b10b4d9c1d) — PointOne
+- 📍 **Location:** New York City
+- 🕒 **Posted:** 2026-12-07
+
+### [Growth Marketing Manager, Paid ](https://jobs.ashbyhq.com/PointOne/ef3e71b8-8b82-441a-8ace-b7f387f97510) — PointOne
+- 📍 **Location:** New York City
+- 🕒 **Posted:** 2026-12-08
+
+### [Outbound BDR](https://jobs.ashbyhq.com/quanta/0bbf0cb1-5f47-413d-8970-7adff9a123a8) — Quanta
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-11-13
+
+### [Implementation Specialist](https://jobs.ashbyhq.com/rain/2a014d5a-c59e-4cac-9fa9-b365991ae27a) — Rain
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-07-08
+
+### [Associate Account Manager](https://jobs.ashbyhq.com/rain/34a3f837-7fb5-492d-bf28-003e9dd26277) — Rain
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-11-06
+
+### [Events Coordinator](https://jobs.ashbyhq.com/rain/43904e24-639b-4e46-8988-85a90ec1357a) — Rain
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-11-05
+
+### [Recruiting Operations Specialist](https://jobs.ashbyhq.com/Sierra/f673561e-aece-4df9-ae46-55779dc6a9d8) — Sierra
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-11-10
+
+### [Digital Marketing & Campaigns Lead](https://jobs.ashbyhq.com/Sierra/be3dd739-0584-4d15-90ff-dea66bfdbc72) — Sierra
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-10-14
+
+### [Executive Assistant, Legal & Partnerships](https://jobs.ashbyhq.com/Sierra/2329f770-dd47-494f-80c8-0c8a11877bea) — Sierra
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-10-23
+
+### [Executive Assistant, Sales & Agent Development](https://jobs.ashbyhq.com/Sierra/2c61a0f5-b4aa-4c06-86f0-991d6039de17) — Sierra
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-10-27
+
+### [Revenue Operations Lead](https://jobs.ashbyhq.com/Sierra/a5acd2ec-af8b-49e3-b01f-1b6bd5e93337) — Sierra
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-11-23
+
+### [Enterprise Customer Success Manager](https://jobs.ashbyhq.com/silnahealth.com/c75b5105-f099-4a59-bf15-52c3ca311a4b) — Silna Health
+- 📍 **Location:** NYC
+- 🕒 **Posted:** 2026-09-11
+
+### [SDR](https://jobs.ashbyhq.com/silnahealth.com/22ec4b1c-9807-4d0c-8669-e60767824b05) — Silna Health
+- 📍 **Location:** NYC
+- 🕒 **Posted:** 2026-06-01
+
+### [SDR Manager](https://jobs.ashbyhq.com/silnahealth.com/3eb17d89-7d87-4ee5-b220-36ef2313a7a6) — Silna Health
+- 📍 **Location:** NYC
+- 🕒 **Posted:** 2026-11-18
+
+### [Social Media Manager](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5f603d39-2395-4817-99e7-4ebc3fa47ce4) — Superhuman
+- 📍 **Location:** Hub - San Francisco
+- 🕒 **Posted:** 2026-10-21
+
+### [Business Operations Lead, Docs](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/d9460892-37ea-492b-b210-98ae8eea24af) — Superhuman
+- 📍 **Location:** Hub - San Francisco
+- 🕒 **Posted:** 2026-09-03
+
+### [Executive Assistant, Legal](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/52ff556e-c2dd-4f49-b617-ea62de2ac82e) — Superhuman
+- 📍 **Location:** Hub - San Francisco
+- 🕒 **Posted:** 2026-11-13
+
+### [Executive Operations Associate, Office of the CEO](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/3e74189a-f1b6-4be0-bfc1-e1948d87af83) — Superhuman
+- 📍 **Location:** Hub - San Francisco
+- 🕒 **Posted:** 2026-12-08
+
+### [Enterprise Technical Account Manager](https://jobs.ashbyhq.com/teleskope/8a9c07ca-94ee-47c2-ae3d-b5f9f8cd1788) — Teleskope
+- 📍 **Location:** New York, New York
+- 🕒 **Posted:** 2026-11-11
+
+### [Sales development representative](https://jobs.ashbyhq.com/Watershed/caeacf5b-6e52-4483-916a-a471c1defefd) — watershed
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-10-19
+
+### [Manager, customer success](https://jobs.ashbyhq.com/Watershed/9361e773-9d48-485a-bce7-051f6e33011d) — watershed
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-09-14
+
+### [Customer success manager, scaled enterprise](https://jobs.ashbyhq.com/Watershed/b02c5207-d023-4bf3-92d9-90a92e559225) — watershed
+- 📍 **Location:** New York City
+- 🕒 **Posted:** 2026-10-27
