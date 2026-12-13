@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-12 08:17 UTC",
+  "scraped_at": "2026-12-13 06:30 UTC",
   "total": 6,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "City of Berkeley",
@@ -76,20 +76,7 @@
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "City of Huntington Beach",
-      "title": "PROGRAM COORDINATOR (Part Time) - Beach Parking & Camping",
-      "location": "Huntington Beach, CA",
-      "url": "https://www.governmentjobs.com/jobs/5564919-0/program-coordinator-part-time-beach-parking-camping",
-      "date_posted": "",
-      "salary": "$19.62 - $26.30 Hourly",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
