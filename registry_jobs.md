@@ -1,52 +1,52 @@
 # 🗃 Direct ATS Registry — Marketing / Account Mgmt / Coordinator Roles
-*Last updated: 2026-12-12 06:57 UTC*
+*Last updated: 2026-12-13 05:34 UTC*
 
-**12 new role(s)** since last run · 12 total in current registry shard
+**12 new role(s)** since last run · 16 total in current registry shard
 
-### [Sales Coordinator, Brokerage](https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-Francisco-CA/Sales-Coordinator--Brokerage_REQ554158) — Jones Lang LaSalle (JLL)
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** Posted Today
+### [Associate Project Manager, Graphics](https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Associate-Project-Manager--Media-Production-Group_R50034192) — FOX
+- 📍 **Location:** New York, New York, USA
+- 🕒 **Posted:** Posted 12 Days Ago
 
-### [Sales Coordinator, Brokerage](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Sales-Coordinator--Brokerage_REQ542342) — Jones Lang LaSalle (JLL)
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** Posted Yesterday
-
-### [Sales Coordinator, Brokerage](https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Sales-Coordinator_REQ530779) — Jones Lang LaSalle (JLL)
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** Posted 11 Days Ago
-
-### [Strategic Account Manager – Cloud and AI](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Sales-Account-Manager_2026821) — Lumentum
-- 📍 **Location:** USA - CA - San Jose (Ridder)
+### [Public Relations Coordinator](https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Public-Relations-Coordinator_R50034247) — FOX
+- 📍 **Location:** New York, New York, USA
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Legal Administrative Coordinator - Labor & Employment](https://morganlewis.wd5.myworkdayjobs.com/morganlewis/job/Orange-County-California/Legal-Administrative-Coordinator---Labor---Employment_R4227) — Morgan Lewis
-- 📍 **Location:** Orange County, California
+### [Executive Assistant](https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Executive-Assistant_R50034636) — FOX
+- 📍 **Location:** New York, New York, USA
+- 🕒 **Posted:** Posted 9 Days Ago
+
+### [Manager, Studio Operations](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Manager--Studio-Operations_R50034315) — FOX
+- 📍 **Location:** Los Angeles, California, USA
 - 🕒 **Posted:** Posted 24 Days Ago
 
-### [Legal Administrative Coordinator - Corporate Business Transactions/Finance/Litigation](https://morganlewis.wd5.myworkdayjobs.com/morganlewis/job/Los-Angeles-California/Legal-Administrative-Coordinator_R4125) — Morgan Lewis
-- 📍 **Location:** Los Angeles, California
+### [Executive Assistant, Fox Alternative Entertainment Production](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Executive-Assistant--Fox-Alternative-Entertainment-Production_R50034626) — FOX
+- 📍 **Location:** Los Angeles, California, USA
+- 🕒 **Posted:** Posted 9 Days Ago
+
+### [Account Manager](https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Atlanta-Georgia-USA/Account-Manager_R0022835) — Graco
+- 📍 **Location:** Atlanta, Georgia, USA
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Business Development Coordinator - Labor and Employment](https://morganlewis.wd5.myworkdayjobs.com/morganlewis/job/Los-Angeles-California/Business-Development-Coordinator---Labor-and-Employment_R4237) — Morgan Lewis
-- 📍 **Location:** Los Angeles, California
+### [Project Coordinator](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/Chicago-Illinois-HQ-300-E-Randolph-Street/Project-Coordinator_R0056488-2) — HCSC
+- 📍 **Location:** Chicago Illinois HQ (300 E. Randolph Street)
+- 🕒 **Posted:** Posted Yesterday
+
+### [Executive Assistant](https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Executive-Assistant_R0017840) — Horizon media
+- 📍 **Location:** New York, New York
+- 🕒 **Posted:** Posted 8 Days Ago
+
+### [Labs Strategy and Operations Program Specialist (Milpitas, CA)](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Milpitas-California-United-States-of-America/Labs-Strategy-and-Operations-Program-Specialist--Milpitas--CA-_1216904-2) — Hewlett Packard Enterprise
+- 📍 **Location:** Milpitas, California, United States of America
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Operations Coordinator](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Operations-Coordinator_R68772) — Motorola
-- 📍 **Location:** Los Angeles, CA
+### [Sales Coordinator (Ancillary Benefits)](https://hubinternational.wd1.myworkdayjobs.com/HUBInternational/job/Atlanta-GA/Sales-Coordinator_R0039244) — HUB International
+- 📍 **Location:** Atlanta, GA
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Junior Operations Coordinator](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Culver-City-CA/Junior-Operations-Coordinator_R70690) — Motorola
-- 📍 **Location:** Culver City, CA
-- 🕒 **Posted:** Posted 29 Days Ago
+### [Business Operations Coordinator (Lead)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Business-Systems-Analyst-Lead_R0077747) — Huntington Bancshares
+- 📍 **Location:** Chicago, IL
+- 🕒 **Posted:** Posted 5 Days Ago
 
-### [Junior Operations Coordinator](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Junior-Operations-Coordinator_R70688) — Motorola
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** Posted 29 Days Ago
-
-### [Community Outreach Assistant I](https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Community-Outreach-Assistant-I_102217-1) — Memorial Sloan Kettering Cancer Center
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** Posted 21 Days Ago
-
-### [Account Manager, Client Services](https://ovative.wd12.myworkdayjobs.com/ovative/job/Minneapolis/Account-Manager--Client-Services_JR100136) — Ovative
-- 📍 **Location:** Chicago
-- 🕒 **Posted:** Posted 30+ Days Ago
+### [Program Coordinator, Maternal and Child Health Initiatives](https://luriechildrens.wd1.myworkdayjobs.com/externalportal/job/Streeterville-Chicago-IL/Program-Coordinator--Maternal-and-Child-Health-Initiatives_JR2026-3226) — Ann & Robert H. Lurie Children’s Hospital of Chicago
+- 📍 **Location:** Streeterville, Chicago, IL
+- 🕒 **Posted:** Posted 3 Days Ago

@@ -1,24 +1,79 @@
 {
-  "scraped_at": "2026-12-12 06:57 UTC",
-  "total": 12,
+  "scraped_at": "2026-12-13 05:34 UTC",
+  "total": 16,
   "new_count": 12,
   "jobs": [
     {
-      "company": "Jones Lang LaSalle (JLL)",
-      "title": "Sales Coordinator, Brokerage",
-      "location": "San Francisco, CA",
-      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-Francisco-CA/Sales-Coordinator--Brokerage_REQ554158",
-      "date_posted": "Posted Today",
+      "company": "FOX",
+      "title": "Associate Project Manager, Graphics",
+      "location": "New York, New York, USA",
+      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Associate-Project-Manager--Media-Production-Group_R50034192",
+      "date_posted": "Posted 12 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Jones Lang LaSalle (JLL)",
-      "title": "Sales Coordinator, Brokerage",
-      "location": "Atlanta, GA",
-      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Sales-Coordinator--Brokerage_REQ542342",
+      "company": "FOX",
+      "title": "Public Relations Coordinator",
+      "location": "New York, New York, USA",
+      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Public-Relations-Coordinator_R50034247",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "FOX",
+      "title": "Executive Assistant",
+      "location": "New York, New York, USA",
+      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Executive-Assistant_R50034636",
+      "date_posted": "Posted 9 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "FOX",
+      "title": "Manager, Studio Operations",
+      "location": "Los Angeles, California, USA",
+      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Manager--Studio-Operations_R50034315",
+      "date_posted": "Posted 24 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "FOX",
+      "title": "Executive Assistant, Fox Alternative Entertainment Production",
+      "location": "Los Angeles, California, USA",
+      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Executive-Assistant--Fox-Alternative-Entertainment-Production_R50034626",
+      "date_posted": "Posted 9 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Graco",
+      "title": "Account Manager",
+      "location": "Atlanta, Georgia, USA",
+      "url": "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Atlanta-Georgia-USA/Account-Manager_R0022835",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "HCSC",
+      "title": "Project Coordinator",
+      "location": "Chicago Illinois HQ (300 E. Randolph Street)",
+      "url": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/Chicago-Illinois-HQ-300-E-Randolph-Street/Project-Coordinator_R0056488-2",
       "date_posted": "Posted Yesterday",
       "ats": "Workday",
       "feeds": [
@@ -26,11 +81,44 @@
       ]
     },
     {
-      "company": "Jones Lang LaSalle (JLL)",
-      "title": "Sales Coordinator, Brokerage",
-      "location": "New York, NY",
-      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Sales-Coordinator_REQ530779",
-      "date_posted": "Posted 11 Days Ago",
+      "company": "Horizon media",
+      "title": "Executive Assistant",
+      "location": "New York, New York",
+      "url": "https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Executive-Assistant_R0017840",
+      "date_posted": "Posted 8 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hewlett Packard Enterprise",
+      "title": "Labs Strategy and Operations Program Specialist (Milpitas, CA)",
+      "location": "Milpitas, California, United States of America",
+      "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Milpitas-California-United-States-of-America/Labs-Strategy-and-Operations-Program-Specialist--Milpitas--CA-_1216904-2",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "HUB International",
+      "title": "Sales Coordinator (Ancillary Benefits)",
+      "location": "Atlanta, GA",
+      "url": "https://hubinternational.wd1.myworkdayjobs.com/HUBInternational/job/Atlanta-GA/Sales-Coordinator_R0039244",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Huntington Bancshares",
+      "title": "Business Operations Coordinator (Lead)",
+      "location": "Chicago, IL",
+      "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Business-Systems-Analyst-Lead_R0077747",
+      "date_posted": "Posted 5 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -48,33 +136,11 @@
       ]
     },
     {
-      "company": "Morgan Lewis",
-      "title": "Legal Administrative Coordinator - Labor & Employment",
-      "location": "Orange County, California",
-      "url": "https://morganlewis.wd5.myworkdayjobs.com/morganlewis/job/Orange-County-California/Legal-Administrative-Coordinator---Labor---Employment_R4227",
-      "date_posted": "Posted 24 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Morgan Lewis",
-      "title": "Legal Administrative Coordinator - Corporate Business Transactions/Finance/Litigation",
-      "location": "Los Angeles, California",
-      "url": "https://morganlewis.wd5.myworkdayjobs.com/morganlewis/job/Los-Angeles-California/Legal-Administrative-Coordinator_R4125",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Morgan Lewis",
-      "title": "Business Development Coordinator - Labor and Employment",
-      "location": "Los Angeles, California",
-      "url": "https://morganlewis.wd5.myworkdayjobs.com/morganlewis/job/Los-Angeles-California/Business-Development-Coordinator---Labor-and-Employment_R4237",
-      "date_posted": "Posted 30+ Days Ago",
+      "company": "Ann & Robert H. Lurie Children\u2019s Hospital of Chicago",
+      "title": "Program Coordinator, Maternal and Child Health Initiatives",
+      "location": "Streeterville, Chicago, IL",
+      "url": "https://luriechildrens.wd1.myworkdayjobs.com/externalportal/job/Streeterville-Chicago-IL/Program-Coordinator--Maternal-and-Child-Health-Initiatives_JR2026-3226",
+      "date_posted": "Posted 3 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -96,7 +162,7 @@
       "title": "Junior Operations Coordinator",
       "location": "Culver City, CA",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Culver-City-CA/Junior-Operations-Coordinator_R70690",
-      "date_posted": "Posted 29 Days Ago",
+      "date_posted": "Posted 30 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -107,29 +173,7 @@
       "title": "Junior Operations Coordinator",
       "location": "Los Angeles, CA",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Junior-Operations-Coordinator_R70688",
-      "date_posted": "Posted 29 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Memorial Sloan Kettering Cancer Center",
-      "title": "Community Outreach Assistant I",
-      "location": "New York, NY",
-      "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Community-Outreach-Assistant-I_102217-1",
-      "date_posted": "Posted 21 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ovative",
-      "title": "Account Manager, Client Services",
-      "location": "Chicago",
-      "url": "https://ovative.wd12.myworkdayjobs.com/ovative/job/Minneapolis/Account-Manager--Client-Services_JR100136",
-      "date_posted": "Posted 30+ Days Ago",
+      "date_posted": "Posted 30 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -138,43 +182,21 @@
   ],
   "new_jobs": [
     {
-      "company": "Jones Lang LaSalle (JLL)",
-      "title": "Sales Coordinator, Brokerage",
-      "location": "San Francisco, CA",
-      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-Francisco-CA/Sales-Coordinator--Brokerage_REQ554158",
-      "date_posted": "Posted Today",
+      "company": "FOX",
+      "title": "Associate Project Manager, Graphics",
+      "location": "New York, New York, USA",
+      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Associate-Project-Manager--Media-Production-Group_R50034192",
+      "date_posted": "Posted 12 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Jones Lang LaSalle (JLL)",
-      "title": "Sales Coordinator, Brokerage",
-      "location": "Atlanta, GA",
-      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Sales-Coordinator--Brokerage_REQ542342",
-      "date_posted": "Posted Yesterday",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jones Lang LaSalle (JLL)",
-      "title": "Sales Coordinator, Brokerage",
-      "location": "New York, NY",
-      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Sales-Coordinator_REQ530779",
-      "date_posted": "Posted 11 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lumentum",
-      "title": "Strategic Account Manager \u2013 Cloud and AI",
-      "location": "USA - CA - San Jose (Ridder)",
-      "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Sales-Account-Manager_2026821",
+      "company": "FOX",
+      "title": "Public Relations Coordinator",
+      "location": "New York, New York, USA",
+      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Public-Relations-Coordinator_R50034247",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -182,10 +204,21 @@
       ]
     },
     {
-      "company": "Morgan Lewis",
-      "title": "Legal Administrative Coordinator - Labor & Employment",
-      "location": "Orange County, California",
-      "url": "https://morganlewis.wd5.myworkdayjobs.com/morganlewis/job/Orange-County-California/Legal-Administrative-Coordinator---Labor---Employment_R4227",
+      "company": "FOX",
+      "title": "Executive Assistant",
+      "location": "New York, New York, USA",
+      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Executive-Assistant_R50034636",
+      "date_posted": "Posted 9 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "FOX",
+      "title": "Manager, Studio Operations",
+      "location": "Los Angeles, California, USA",
+      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Manager--Studio-Operations_R50034315",
       "date_posted": "Posted 24 Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -193,10 +226,21 @@
       ]
     },
     {
-      "company": "Morgan Lewis",
-      "title": "Legal Administrative Coordinator - Corporate Business Transactions/Finance/Litigation",
-      "location": "Los Angeles, California",
-      "url": "https://morganlewis.wd5.myworkdayjobs.com/morganlewis/job/Los-Angeles-California/Legal-Administrative-Coordinator_R4125",
+      "company": "FOX",
+      "title": "Executive Assistant, Fox Alternative Entertainment Production",
+      "location": "Los Angeles, California, USA",
+      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Executive-Assistant--Fox-Alternative-Entertainment-Production_R50034626",
+      "date_posted": "Posted 9 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Graco",
+      "title": "Account Manager",
+      "location": "Atlanta, Georgia, USA",
+      "url": "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Atlanta-Georgia-USA/Account-Manager_R0022835",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -204,10 +248,32 @@
       ]
     },
     {
-      "company": "Morgan Lewis",
-      "title": "Business Development Coordinator - Labor and Employment",
-      "location": "Los Angeles, California",
-      "url": "https://morganlewis.wd5.myworkdayjobs.com/morganlewis/job/Los-Angeles-California/Business-Development-Coordinator---Labor-and-Employment_R4237",
+      "company": "HCSC",
+      "title": "Project Coordinator",
+      "location": "Chicago Illinois HQ (300 E. Randolph Street)",
+      "url": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/Chicago-Illinois-HQ-300-E-Randolph-Street/Project-Coordinator_R0056488-2",
+      "date_posted": "Posted Yesterday",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Horizon media",
+      "title": "Executive Assistant",
+      "location": "New York, New York",
+      "url": "https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Executive-Assistant_R0017840",
+      "date_posted": "Posted 8 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hewlett Packard Enterprise",
+      "title": "Labs Strategy and Operations Program Specialist (Milpitas, CA)",
+      "location": "Milpitas, California, United States of America",
+      "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Milpitas-California-United-States-of-America/Labs-Strategy-and-Operations-Program-Specialist--Milpitas--CA-_1216904-2",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -215,10 +281,10 @@
       ]
     },
     {
-      "company": "Motorola",
-      "title": "Operations Coordinator",
-      "location": "Los Angeles, CA",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Operations-Coordinator_R68772",
+      "company": "HUB International",
+      "title": "Sales Coordinator (Ancillary Benefits)",
+      "location": "Atlanta, GA",
+      "url": "https://hubinternational.wd1.myworkdayjobs.com/HUBInternational/job/Atlanta-GA/Sales-Coordinator_R0039244",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -226,44 +292,22 @@
       ]
     },
     {
-      "company": "Motorola",
-      "title": "Junior Operations Coordinator",
-      "location": "Culver City, CA",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Culver-City-CA/Junior-Operations-Coordinator_R70690",
-      "date_posted": "Posted 29 Days Ago",
+      "company": "Huntington Bancshares",
+      "title": "Business Operations Coordinator (Lead)",
+      "location": "Chicago, IL",
+      "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Business-Systems-Analyst-Lead_R0077747",
+      "date_posted": "Posted 5 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Motorola",
-      "title": "Junior Operations Coordinator",
-      "location": "Los Angeles, CA",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Junior-Operations-Coordinator_R70688",
-      "date_posted": "Posted 29 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Memorial Sloan Kettering Cancer Center",
-      "title": "Community Outreach Assistant I",
-      "location": "New York, NY",
-      "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Community-Outreach-Assistant-I_102217-1",
-      "date_posted": "Posted 21 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ovative",
-      "title": "Account Manager, Client Services",
-      "location": "Chicago",
-      "url": "https://ovative.wd12.myworkdayjobs.com/ovative/job/Minneapolis/Account-Manager--Client-Services_JR100136",
-      "date_posted": "Posted 30+ Days Ago",
+      "company": "Ann & Robert H. Lurie Children\u2019s Hospital of Chicago",
+      "title": "Program Coordinator, Maternal and Child Health Initiatives",
+      "location": "Streeterville, Chicago, IL",
+      "url": "https://luriechildrens.wd1.myworkdayjobs.com/externalportal/job/Streeterville-Chicago-IL/Program-Coordinator--Maternal-and-Child-Health-Initiatives_JR2026-3226",
+      "date_posted": "Posted 3 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
