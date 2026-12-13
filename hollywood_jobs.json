@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-12 18:11 UTC",
-  "total": 12,
-  "new_count": 3,
+  "scraped_at": "2026-12-13 17:40 UTC",
+  "total": 19,
+  "new_count": 15,
   "jobs": [
     {
       "company": "RPA",
@@ -26,21 +26,21 @@
       ]
     },
     {
-      "company": "Live Nation Entertainment",
-      "title": "Executive Assistant",
-      "location": "New York, NY, USA",
-      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Executive-Assistant_JR-94436-2",
-      "date_posted": "Posted 22 Days Ago",
+      "company": "Sony Pictures Entertainment",
+      "title": "Production Coordinator - Kids TV, Animation - NY",
+      "location": "New York, New York",
+      "url": "https://spe.wd1.myworkdayjobs.com/SonyPicturesEntertainment/job/New-York-New-York/Production-Coordinator_JR114875",
+      "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
         "hollywood"
       ]
     },
     {
-      "company": "Live Nation Entertainment",
-      "title": "Production Assistant",
-      "location": "Atlanta, GA, USA",
-      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Atlanta-GA-USA/Production-Assistant_JR-90189",
+      "company": "Universal Music Group",
+      "title": "Executive Assistant",
+      "location": "Santa Monica, CA",
+      "url": "https://umusic.wd5.myworkdayjobs.com/UMGUS/job/Santa-Monica-California/Executive-Assistant_UMG-27953",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -49,9 +49,119 @@
     },
     {
       "company": "Live Nation Entertainment",
-      "title": "Insomniac - Executive Assistant",
+      "title": "Insomniac - Marketing Coordinator",
       "location": "Calabasas, CA, USA",
-      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Executive-Assistant_JR-88780-1",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Marketing-Coordinator_JR-92541-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - Marketing Coordinator, Concerts",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Marketing-Coordinator--Concerts_JR-91421-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Partnership Marketing Coordinator, Warped Tour",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Partnership-Marketing-Coordinator--Warped-Tour_JR-89797-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Aragon Ballroom - Production Assistant",
+      "location": "Chicago, IL, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Chicago-IL-USA/Aragon-Ballroom---Production-Assistant_JR-94554",
+      "date_posted": "Posted 18 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "LN Venues, National Special Events Sales Coordinator",
+      "location": "Beverly Hills, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/LN-Venues--National-Special-Events-Sales-Coordinator_JR-93634",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - PR Coordinator",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---PR-Coordinator_JR-91024-4",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Production Coordinator- Part Time",
+      "location": "Los Angeles, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Los-Angeles-CA-USA/Production-Coordinator--Part-Time_JR-79424-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - Social Media Coordinator",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Social-Media-Coordinator_JR-90544-4",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - Social Media Coordinator, Tiktok",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Social-Media-Coordinator_JR-84019-2",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Lead Production Coordinator- PT- Gramercy",
+      "location": "New York, NY, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Lead-Production-Coordinator--PT--Gramercy_JR-94674-3",
+      "date_posted": "Posted 11 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - Paid Spring Public Relations Intern",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Paid-Spring-Public-Relations-Intern_JR-93565-1",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -70,55 +180,11 @@
       ]
     },
     {
-      "company": "Live Nation Entertainment",
-      "title": "LN Concerts | Production Assistant",
-      "location": "San Francisco, CA, USA",
-      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/San-Francisco-CA-USA/LN-Concerts---Production-Assistant_JR-73919",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "hollywood"
-      ]
-    },
-    {
-      "company": "Live Nation Entertainment",
-      "title": "Production Assistant- The Belasco",
-      "location": "Los Angeles, CA, USA",
-      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Los-Angeles-CA-USA/Production-Assistant--The-Belasco_JR-91563",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "hollywood"
-      ]
-    },
-    {
-      "company": "Live Nation Entertainment",
-      "title": "Aragon Ballroom - Production Assistant",
-      "location": "Chicago, IL, USA",
-      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Chicago-IL-USA/Aragon-Ballroom---Production-Assistant_JR-94554",
-      "date_posted": "Posted 17 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "hollywood"
-      ]
-    },
-    {
-      "company": "Skydance",
-      "title": "Executive Assistant",
-      "location": "Burbank, CA",
-      "url": "https://www.linkedin.com/jobs/view/4477603626/",
-      "date_posted": "2026-12-12",
-      "ats": "LinkedIn",
-      "feeds": [
-        "hollywood"
-      ]
-    },
-    {
-      "company": "Live Nation Entertainment",
-      "title": "Insomniac - Marketing Campaign Specialist, Concerts",
-      "location": "Calabasas, CA",
-      "url": "https://www.linkedin.com/jobs/view/4485236605/",
-      "date_posted": "2026-12-12",
+      "company": "TikTok",
+      "title": "US Immigration and Operations Specialist, AMS (San Jose)",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500599434/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "hollywood"
@@ -127,8 +193,19 @@
     {
       "company": "iHeartMedia",
       "title": "Account Coordinator",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4459041907/",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4460364808/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Manager, Client Success - National Digital",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4468286845/",
       "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
@@ -138,22 +215,143 @@
   ],
   "new_jobs": [
     {
-      "company": "Skydance",
+      "company": "Sony Pictures Entertainment",
+      "title": "Production Coordinator - Kids TV, Animation - NY",
+      "location": "New York, New York",
+      "url": "https://spe.wd1.myworkdayjobs.com/SonyPicturesEntertainment/job/New-York-New-York/Production-Coordinator_JR114875",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Universal Music Group",
       "title": "Executive Assistant",
-      "location": "Burbank, CA",
-      "url": "https://www.linkedin.com/jobs/view/4477603626/",
-      "date_posted": "2026-12-12",
-      "ats": "LinkedIn",
+      "location": "Santa Monica, CA",
+      "url": "https://umusic.wd5.myworkdayjobs.com/UMGUS/job/Santa-Monica-California/Executive-Assistant_UMG-27953",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
       "feeds": [
         "hollywood"
       ]
     },
     {
       "company": "Live Nation Entertainment",
-      "title": "Insomniac - Marketing Campaign Specialist, Concerts",
-      "location": "Calabasas, CA",
-      "url": "https://www.linkedin.com/jobs/view/4485236605/",
-      "date_posted": "2026-12-12",
+      "title": "Insomniac - Marketing Coordinator",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Marketing-Coordinator_JR-92541-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - Marketing Coordinator, Concerts",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Marketing-Coordinator--Concerts_JR-91421-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Partnership Marketing Coordinator, Warped Tour",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Partnership-Marketing-Coordinator--Warped-Tour_JR-89797-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "LN Venues, National Special Events Sales Coordinator",
+      "location": "Beverly Hills, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/LN-Venues--National-Special-Events-Sales-Coordinator_JR-93634",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - PR Coordinator",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---PR-Coordinator_JR-91024-4",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Production Coordinator- Part Time",
+      "location": "Los Angeles, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Los-Angeles-CA-USA/Production-Coordinator--Part-Time_JR-79424-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - Social Media Coordinator",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Social-Media-Coordinator_JR-90544-4",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - Social Media Coordinator, Tiktok",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Social-Media-Coordinator_JR-84019-2",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Lead Production Coordinator- PT- Gramercy",
+      "location": "New York, NY, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Lead-Production-Coordinator--PT--Gramercy_JR-94674-3",
+      "date_posted": "Posted 11 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "title": "Insomniac - Paid Spring Public Relations Intern",
+      "location": "Calabasas, CA, USA",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Paid-Spring-Public-Relations-Intern_JR-93565-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "TikTok",
+      "title": "US Immigration and Operations Specialist, AMS (San Jose)",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500599434/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "hollywood"
@@ -162,8 +360,19 @@
     {
       "company": "iHeartMedia",
       "title": "Account Coordinator",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4459041907/",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4460364808/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "hollywood"
+      ]
+    },
+    {
+      "company": "iHeartMedia",
+      "title": "Manager, Client Success - National Digital",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4468286845/",
       "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
@@ -175,7 +384,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 0,
+    "location": 1,
     "stale": 0
   }
 }
