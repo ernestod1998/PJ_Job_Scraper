@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-13 06:30 UTC",
-  "total": 6,
-  "new_count": 0,
+  "scraped_at": "2026-12-14 06:33 UTC",
+  "total": 7,
+  "new_count": 1,
   "jobs": [
     {
       "company": "City of Berkeley",
@@ -74,9 +74,34 @@
       "feeds": [
         "general"
       ]
+    },
+    {
+      "company": "City of Pasadena",
+      "title": "Program Coordinator II (Public Health \u2013 Community Engagement Programs \u2013 Limited Term)",
+      "location": "City of Pasadena, CA",
+      "url": "https://www.governmentjobs.com/jobs/5574252-0/program-coordinator-ii-public-health-community-engagement-programs-limited-t",
+      "date_posted": "",
+      "salary": "$97,269.00 - $121,586.00 Annually",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "City of Pasadena",
+      "title": "Program Coordinator II (Public Health \u2013 Community Engagement Programs \u2013 Limited Term)",
+      "location": "City of Pasadena, CA",
+      "url": "https://www.governmentjobs.com/jobs/5574252-0/program-coordinator-ii-public-health-community-engagement-programs-limited-t",
+      "date_posted": "",
+      "salary": "$97,269.00 - $121,586.00 Annually",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
