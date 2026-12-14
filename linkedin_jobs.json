@@ -1,13 +1,58 @@
 {
-  "scraped_at": "2026-12-14 04:58 UTC",
-  "total": 7,
-  "new_count": 7,
+  "scraped_at": "2026-12-14 05:21 UTC",
+  "total": 19,
+  "new_count": 12,
   "jobs": [
+    {
+      "company": "Riverton Services",
+      "title": "Human Resources (HR) Operations Specialist",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501920371/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "City of Hope",
+      "title": "Supervisor, Business Operations OC",
+      "location": "Irvine, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500956102/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "salary": "$36.00/hr - $60.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
     {
       "company": "EquipmentShare",
       "title": "Territory Account Manager",
       "location": "Newark, CA",
       "url": "https://www.linkedin.com/jobs/view/4501914300/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Crothall Healthcare",
+      "title": "Sterile Processing Project Specialist - Travel",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4501918320/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Crothall Healthcare",
+      "title": "Lead Sterile Processing Project Specialist",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4501915337/",
       "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
@@ -21,6 +66,7 @@
       "url": "https://www.linkedin.com/jobs/view/4499943233/",
       "date_posted": "2026-12-13",
       "ats": "LinkedIn",
+      "salary": "$100,000.00/yr - $145,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -37,10 +83,10 @@
       ]
     },
     {
-      "company": "LOST MARY",
-      "title": "Outside Sales Representative",
+      "company": "Kitchen Tune-Up Houston",
+      "title": "Remote Sales Associate & Executive Assistant",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4455267645/",
+      "url": "https://www.linkedin.com/jobs/view/4501909590/",
       "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
@@ -59,10 +105,10 @@
       ]
     },
     {
-      "company": "Gopuff",
-      "title": "Operations Associate, Lindbergh, #159",
+      "company": "Kitchen Tune-Up Houston",
+      "title": "Remote Sales Associate & Executive Assistant",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4501916340/",
+      "url": "https://www.linkedin.com/jobs/view/4501923017/",
       "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
@@ -74,6 +120,95 @@
       "title": "Remote Sales Associate & Executive Assistant",
       "location": "Atlanta, GA",
       "url": "https://www.linkedin.com/jobs/view/4501914468/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "LOST MARY",
+      "title": "Outside Sales Representative",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4455267645/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Angel Financial Group",
+      "title": "Sales Representative",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4500933730/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Angel Financial Group",
+      "title": "Life Insurance Sales Representative",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4500927898/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "salary": "$85,000.00/yr - $145,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Gopuff",
+      "title": "Operations Associate, Lindbergh, #159",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4501916340/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Application Support Specialist/Business Operations Associate",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4499933327/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jonathan Wesley",
+      "title": "Entry Level Sales Representative",
+      "location": "Naperville, IL",
+      "url": "https://www.linkedin.com/jobs/view/4497324396/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Perspective Development",
+      "title": "Entry Level Sales Representative",
+      "location": "Itasca, IL",
+      "url": "https://www.linkedin.com/jobs/view/4500925956/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Entegris",
+      "title": "Operations Associate, Mon-Fri, 6 am to 2:30 pm",
+      "location": "Aurora, IL",
+      "url": "https://www.linkedin.com/jobs/view/4501913502/",
       "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
@@ -83,10 +218,10 @@
   ],
   "new_jobs": [
     {
-      "company": "EquipmentShare",
-      "title": "Territory Account Manager",
-      "location": "Newark, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501914300/",
+      "company": "Riverton Services",
+      "title": "Human Resources (HR) Operations Specialist",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501920371/",
       "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
@@ -94,10 +229,22 @@
       ]
     },
     {
-      "company": "AscendHire",
-      "title": "Executive Assistant",
+      "company": "City of Hope",
+      "title": "Supervisor, Business Operations OC",
+      "location": "Irvine, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500956102/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "salary": "$36.00/hr - $60.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Crothall Healthcare",
+      "title": "Sterile Processing Project Specialist - Travel",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4499943233/",
+      "url": "https://www.linkedin.com/jobs/view/4501918320/",
       "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
@@ -105,21 +252,10 @@
       ]
     },
     {
-      "company": "S&P Global",
-      "title": "Sales Development Representative",
+      "company": "Crothall Healthcare",
+      "title": "Lead Sterile Processing Project Specialist",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500957241/",
-      "date_posted": "2026-12-13",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "LOST MARY",
-      "title": "Outside Sales Representative",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4455267645/",
+      "url": "https://www.linkedin.com/jobs/view/4501915337/",
       "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
@@ -130,18 +266,7 @@
       "company": "Kitchen Tune-Up Houston",
       "title": "Remote Sales Associate & Executive Assistant",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4501904792/",
-      "date_posted": "2026-12-13",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Gopuff",
-      "title": "Operations Associate, Lindbergh, #159",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4501916340/",
+      "url": "https://www.linkedin.com/jobs/view/4501909590/",
       "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
@@ -152,7 +277,74 @@
       "company": "Kitchen Tune-Up Houston",
       "title": "Remote Sales Associate & Executive Assistant",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4501914468/",
+      "url": "https://www.linkedin.com/jobs/view/4501923017/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Angel Financial Group",
+      "title": "Sales Representative",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4500933730/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Angel Financial Group",
+      "title": "Life Insurance Sales Representative",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4500927898/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "salary": "$85,000.00/yr - $145,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Application Support Specialist/Business Operations Associate",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4499933327/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jonathan Wesley",
+      "title": "Entry Level Sales Representative",
+      "location": "Naperville, IL",
+      "url": "https://www.linkedin.com/jobs/view/4497324396/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Perspective Development",
+      "title": "Entry Level Sales Representative",
+      "location": "Itasca, IL",
+      "url": "https://www.linkedin.com/jobs/view/4500925956/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Entegris",
+      "title": "Operations Associate, Mon-Fri, 6 am to 2:30 pm",
+      "location": "Aurora, IL",
+      "url": "https://www.linkedin.com/jobs/view/4501913502/",
       "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
@@ -164,7 +356,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 6,
+    "location": 12,
     "stale": 0
   }
 }
