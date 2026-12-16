@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-16 07:43 UTC",
+  "scraped_at": "2026-12-16 23:08 UTC",
   "total": 7,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "City of Berkeley",
@@ -88,20 +88,7 @@
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "City of South San Francisco",
-      "title": "Recreation & Community Services Program Coordinator - Aquatics (Part-Time/Regular)",
-      "location": "South San Francisco, CA",
-      "url": "https://www.governmentjobs.com/jobs/154864-1/recreation-community-services-program-coordinator-aquatics-part-time-regular",
-      "date_posted": "",
-      "salary": "$42,816.00 - $52,041.00 Annually",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
