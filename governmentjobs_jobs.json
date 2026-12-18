@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-17 20:40 UTC",
-  "total": 7,
-  "new_count": 0,
+  "scraped_at": "2026-12-18 20:38 UTC",
+  "total": 8,
+  "new_count": 2,
   "jobs": [
     {
       "company": "City of Berkeley",
@@ -76,19 +76,56 @@
       ]
     },
     {
-      "company": "City of South San Francisco",
-      "title": "Recreation & Community Services Program Coordinator - Aquatics (Part-Time/Regular)",
-      "location": "South San Francisco, CA",
-      "url": "https://www.governmentjobs.com/jobs/154864-1/recreation-community-services-program-coordinator-aquatics-part-time-regular",
+      "company": "City of Long Beach",
+      "title": "PREPAREDNESS & COMMUNITY ENGAGEMENT COORDINATOR (COMMUNITY PROGRAM SPECIALIST IV)",
+      "location": "City of Long Beach, CA",
+      "url": "https://www.governmentjobs.com/jobs/5575401-0/preparedness-community-engagement-coordinator-community-program-specialist-iv",
       "date_posted": "",
-      "salary": "$42,816.00 - $52,041.00 Annually",
+      "salary": "$38.48 - $52.31 Hourly",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "City of San Jose",
+      "title": "Events Coordinator I/II - The Office of Economic Development & Cultural Affairs",
+      "location": "San Jose",
+      "url": "https://www.governmentjobs.com/jobs/5584924-0/events-coordinator-i-ii-the-office-of-economic-development-cultural-affairs",
+      "date_posted": "",
+      "salary": "$90,330.24 - $120,971.76 Annually",
       "ats": "NEOGOV",
       "feeds": [
         "general"
       ]
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "City of Long Beach",
+      "title": "PREPAREDNESS & COMMUNITY ENGAGEMENT COORDINATOR (COMMUNITY PROGRAM SPECIALIST IV)",
+      "location": "City of Long Beach, CA",
+      "url": "https://www.governmentjobs.com/jobs/5575401-0/preparedness-community-engagement-coordinator-community-program-specialist-iv",
+      "date_posted": "",
+      "salary": "$38.48 - $52.31 Hourly",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "City of San Jose",
+      "title": "Events Coordinator I/II - The Office of Economic Development & Cultural Affairs",
+      "location": "San Jose",
+      "url": "https://www.governmentjobs.com/jobs/5584924-0/events-coordinator-i-ii-the-office-of-economic-development-cultural-affairs",
+      "date_posted": "",
+      "salary": "$90,330.24 - $120,971.76 Annually",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
