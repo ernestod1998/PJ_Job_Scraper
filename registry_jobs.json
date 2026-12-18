@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-17 18:39 UTC",
-  "total": 258,
-  "new_count": 91,
+  "scraped_at": "2026-12-18 18:24 UTC",
+  "total": 225,
+  "new_count": 11,
   "jobs": [
     {
       "company": "3dayblindscorporate",
@@ -42,17 +42,6 @@
       "location": "New York City, NY, United States",
       "url": "https://boards.greenhouse.io/6sense/jobs/8327145?gh_jid=8327145",
       "date_posted": "2026-10-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "84.51 Degrees",
-      "title": "Client Success Manager - Insights (P4441)",
-      "location": "Cincinnati, OH; Chicago, IL",
-      "url": "https://job-boards.greenhouse.io/8451/jobs/8976064002",
-      "date_posted": "2026-12-08",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -129,6 +118,17 @@
       "title": "Manager, Account Management - Adyen for Platforms",
       "location": "San Francisco",
       "url": "https://job-boards.greenhouse.io/adyen/jobs/8412805",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Adyen",
+      "title": "Team Lead, Sub Customer Onboarding",
+      "location": "Chicago",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8474396",
       "date_posted": "2026-12-17",
       "ats": "Greenhouse",
       "feeds": [
@@ -414,8 +414,8 @@
       "company": "Anduril",
       "title": "Strategic Supply Chain, Business Operations",
       "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329475007?gh_jid=5329475007",
-      "date_posted": "2026-12-16",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5165934007?gh_jid=5165934007",
+      "date_posted": "2026-12-17",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -425,8 +425,8 @@
       "company": "Anduril",
       "title": "Strategic Supply Chain, Business Operations",
       "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5165934007?gh_jid=5165934007",
-      "date_posted": "2026-12-16",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329475007?gh_jid=5329475007",
+      "date_posted": "2026-12-17",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -653,6 +653,17 @@
       ]
     },
     {
+      "company": "Archer",
+      "title": "Deployment Operations Coordinator",
+      "location": "San Jose, California, United States",
+      "url": "https://job-boards.greenhouse.io/archer56/jobs/7805058003",
+      "date_posted": "2026-12-16",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Astera Labs",
       "title": "Procurement Operations Specialist Intern",
       "location": "San Jose, CA",
@@ -668,18 +679,7 @@
       "title": "Electrical Engineer- SDR Hardware ",
       "location": "San Francisco",
       "url": "https://job-boards.greenhouse.io/astranis/jobs/4607847006",
-      "date_posted": "2026-12-14",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Astranis",
-      "title": "Recruiting Coordinator",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/astranis/jobs/4017477006",
-      "date_posted": "2026-12-14",
+      "date_posted": "2026-12-17",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -690,7 +690,18 @@
       "title": "Recruiting Coordinator Associate",
       "location": "San Francisco",
       "url": "https://job-boards.greenhouse.io/astranis/jobs/4609432006",
-      "date_posted": "2026-12-14",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Executive Recruiting Coordinator",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/atoms/jobs/8889416002",
+      "date_posted": "2026-12-16",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -785,6 +796,28 @@
       ]
     },
     {
+      "company": "Bridgewater Associates",
+      "title": "Recruiting Operations Associate",
+      "location": "Westport, CT & New York City, NY",
+      "url": "https://job-boards.greenhouse.io/bwaltpostings/jobs/8544221002",
+      "date_posted": "2026-11-11",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "c3iot",
+      "title": "Executive Assistant",
+      "location": "Redwood City, California, United States",
+      "url": "https://c3.ai/job-description/8993022002?gh_jid=8993022002",
+      "date_posted": "2026-12-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "c3iot",
       "title": "Executive Assistant to the CEO",
       "location": "Redwood City, California, United States",
@@ -862,11 +895,11 @@
       ]
     },
     {
-      "company": "Convene",
-      "title": "Inbound Sales Coordinator",
-      "location": "New York, NY",
-      "url": "https://job-boards.greenhouse.io/convene/jobs/8372093",
-      "date_posted": "2026-12-15",
+      "company": "Constellation",
+      "title": "Customer Success Specialist",
+      "location": "New York, New York",
+      "url": "https://job-boards.greenhouse.io/constellationsoftwareinc/jobs/4729851006",
+      "date_posted": "2026-11-16",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -975,8 +1008,8 @@
       "company": "DoorDash",
       "title": "Account Manager, CPG",
       "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487780",
-      "date_posted": "2026-12-16",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487768",
+      "date_posted": "2026-12-18",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -986,8 +1019,8 @@
       "company": "DoorDash",
       "title": "Account Manager, CPG",
       "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8488119",
-      "date_posted": "2026-12-16",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494738",
+      "date_posted": "2026-12-18",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -1009,6 +1042,39 @@
       "title": "Account Manager, CPG",
       "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487804",
+      "date_posted": "2026-12-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Account Manager, CPG",
+      "location": "New York, NY; San Francisco, CA; Los Angeles, CA; Chicago, IL; Atlanta, GA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7612643",
+      "date_posted": "2026-12-16",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Account Manager, CPG",
+      "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494426",
+      "date_posted": "2026-12-16",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Account Manager, CPG",
+      "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487780",
       "date_posted": "2026-12-16",
       "ats": "Greenhouse",
       "feeds": [
@@ -1030,40 +1096,7 @@
       "company": "DoorDash",
       "title": "Account Manager, CPG",
       "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487768",
-      "date_posted": "2026-12-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DoorDash",
-      "title": "Account Manager, CPG",
-      "location": "New York, NY; San Francisco, CA; Los Angeles, CA; Chicago, IL; Atlanta, GA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7612643",
-      "date_posted": "2026-12-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DoorDash",
-      "title": "Account Manager, CPG",
-      "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494738",
-      "date_posted": "2026-12-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DoorDash",
-      "title": "Account Manager, CPG",
-      "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494426",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8488119",
       "date_posted": "2026-12-16",
       "ats": "Greenhouse",
       "feeds": [
@@ -1131,6 +1164,17 @@
       "location": "Los Angeles, CA; San francisco, CA",
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487043",
       "date_posted": "2026-12-16",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Enterprise Account Manager II, DDfB",
+      "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8499099",
+      "date_posted": "2026-12-17",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -1602,8 +1646,8 @@
       "company": "Fashion Nova",
       "title": "Product Development & Production Coordinator ",
       "location": "Beverly Hills, CA",
-      "url": "https://job-boards.greenhouse.io/fashionnova/jobs/8010944",
-      "date_posted": "2026-06-16",
+      "url": "https://job-boards.greenhouse.io/fashionnova/jobs/5522518",
+      "date_posted": "2026-02-06",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -1613,8 +1657,8 @@
       "company": "Fashion Nova",
       "title": "Product Development & Production Coordinator ",
       "location": "Beverly Hills, CA",
-      "url": "https://job-boards.greenhouse.io/fashionnova/jobs/5522518",
-      "date_posted": "2026-02-06",
+      "url": "https://job-boards.greenhouse.io/fashionnova/jobs/8010944",
+      "date_posted": "2026-06-16",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -1733,6 +1777,17 @@
     {
       "company": "Flexport",
       "title": "Global Operations Associate",
+      "location": "Atlanta, Georgia, United States",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/7450530",
+      "date_posted": "2026-12-14",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Flexport",
+      "title": "Global Operations Associate",
       "location": "Los Angeles, California, United States",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/7450543",
       "date_posted": "2026-12-11",
@@ -1757,17 +1812,6 @@
       "title": "Global Operations Associate",
       "location": "Chicago, Illinois, United States",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/7450532",
-      "date_posted": "2026-12-14",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Flexport",
-      "title": "Global Operations Associate",
-      "location": "Atlanta, Georgia, United States",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/7450530",
       "date_posted": "2026-12-14",
       "ats": "Greenhouse",
       "feeds": [
@@ -2105,11 +2149,44 @@
       ]
     },
     {
-      "company": "Hearst",
-      "title": "Account Manager",
-      "location": "New York, NY, United States",
-      "url": "https://job-boards.greenhouse.io/hearst/jobs/4510653009",
-      "date_posted": "2026-12-10",
+      "company": "GuidePoint Security",
+      "title": "Associate Marketing Coordinator (Irvine, CA)",
+      "location": "Irvine, CA",
+      "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6242449004?gh_jid=6242449004",
+      "date_posted": "2026-11-03",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "hackerrank",
+      "title": "Customer Account Manager - Mid Market",
+      "location": "Hybrid in Santa Clara or Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8224639",
+      "date_posted": "2026-11-05",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "hackerrank",
+      "title": "Customer Account Manager - SMB",
+      "location": "Hybrid in Santa Clara or Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/hackerrank/jobs/7861045",
+      "date_posted": "2026-10-29",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "hackerrank",
+      "title": " Customer Account Manager - Strategic - West",
+      "location": "San Francisco Bay Area, New York, Los Angeles, Seattle, Salt Lake City, Phoenix, Denver",
+      "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8078029",
+      "date_posted": "2026-12-11",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -2120,6 +2197,17 @@
       "title": "Account Manager",
       "location": "New York, NY, United States",
       "url": "https://job-boards.greenhouse.io/hearst/jobs/4510713009",
+      "date_posted": "2026-12-10",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hearst",
+      "title": "Account Manager",
+      "location": "New York, NY, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4510653009",
       "date_posted": "2026-12-10",
       "ats": "Greenhouse",
       "feeds": [
@@ -2142,17 +2230,6 @@
       "title": "Operations Coordinator",
       "location": "New York, NY, United States",
       "url": "https://job-boards.greenhouse.io/hearst/jobs/4508818009",
-      "date_posted": "2026-12-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hearst",
-      "title": "Performance Marketing Associate, Social",
-      "location": "New York, NY, United States",
-      "url": "https://job-boards.greenhouse.io/hearst/jobs/4476704009",
       "date_posted": "2026-12-10",
       "ats": "Greenhouse",
       "feeds": [
@@ -2400,542 +2477,14 @@
       "feeds": [
         "general"
       ]
-    },
-    {
-      "company": "jackmortonworldwide",
-      "title": "Account Manager - Experiential ",
-      "location": "San Francisco, California, United States",
-      "url": "https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4539528009",
-      "date_posted": "2026-12-07",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jane Street",
-      "title": "Legal Operations Specialist",
-      "location": "New York, New York, United States",
-      "url": "https://www.janestreet.com/join-jane-street/apply/8324512002?gh_jid=8324512002",
-      "date_posted": "2026-12-08",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jane Street",
-      "title": "Operations Specialist",
-      "location": "New York, New York, United States",
-      "url": "https://www.janestreet.com/join-jane-street/apply/8360490002?gh_jid=8360490002",
-      "date_posted": "2026-12-08",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jane Street",
-      "title": "Recruiting Coordinator",
-      "location": "New York, New York, United States",
-      "url": "https://www.janestreet.com/join-jane-street/apply/8560087002?gh_jid=8560087002",
-      "date_posted": "2026-12-08",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jane Street",
-      "title": "Recruiting Operations Specialist",
-      "location": "New York, New York, United States",
-      "url": "https://www.janestreet.com/join-jane-street/apply/8687964002?gh_jid=8687964002",
-      "date_posted": "2026-12-08",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jane Street",
-      "title": "Talent Development, Infrastructure and Operations Specialist",
-      "location": "New York, New York, United States",
-      "url": "https://www.janestreet.com/join-jane-street/apply/8868904002?gh_jid=8868904002",
-      "date_posted": "2026-12-08",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Justworks",
-      "title": "Customer Onboarding Manager",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8404062?gh_jid=8404062",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Justworks",
-      "title": "Manager, Customer Onboarding",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8265612?gh_jid=8265612",
-      "date_posted": "2026-11-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Justworks",
-      "title": "Manager, Customer Success",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8375325?gh_jid=8375325",
-      "date_posted": "2026-11-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Justworks",
-      "title": "Market Researcher",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8346227?gh_jid=8346227",
-      "date_posted": "2026-11-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Justworks",
-      "title": "Sales Development Representative (SDR)",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/4923006?gh_jid=4923006",
-      "date_posted": "2026-11-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "k2spacecorporation",
-      "title": "Production Coordinator ",
-      "location": "Los Angeles, CA",
-      "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5325477008",
-      "date_posted": "2026-10-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Kairos Power",
-      "title": "Executive Assistant",
-      "location": "Alameda, CA",
-      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6229994004",
-      "date_posted": "2026-11-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "KnowBe4",
-      "title": "Account Manager (ENT/Strategic) (Remote) (Chicago, Illinois)",
-      "location": "Chicago, Illinois",
-      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8868242002",
-      "date_posted": "2026-11-25",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Kodiak Robotics",
-      "title": "Product Strategy & Operations Associate",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/kodiak/jobs/4418166009",
-      "date_posted": "2026-10-20",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "m+a",
-      "title": "Media Planner",
-      "location": "New York, New York",
-      "url": "https://mna.co/jobs?gh_jid=4666840006",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Mach Industries",
-      "title": "Field Operations Specialist",
-      "location": "Huntington Beach, California, United States",
-      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4388039009",
-      "date_posted": "2026-12-07",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Mach Industries",
-      "title": "Production Coordinator ",
-      "location": "Huntington Beach, California, United States",
-      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4430565009",
-      "date_posted": "2026-12-07",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Mach Industries",
-      "title": "Production Coordinator - 2nd Shift",
-      "location": "Huntington Beach, California, United States",
-      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4488980009",
-      "date_posted": "2026-12-07",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Mammoth Brands",
-      "title": "Growth Marketing Lead (Harry's)",
-      "location": "New York, NY",
-      "url": "https://job-boards.greenhouse.io/mammothbrands/jobs/8292656",
-      "date_posted": "2026-10-27",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Moxxi Digital",
-      "title": "Account Manager ",
-      "location": "New York, New York ",
-      "url": "https://job-boards.greenhouse.io/moxxidigital/jobs/5494556008",
-      "date_posted": "2026-11-25",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Moxxi Digital",
-      "title": "Junior Operations Specialist",
-      "location": "New York, New York ",
-      "url": "https://job-boards.greenhouse.io/moxxidigital/jobs/5457593008",
-      "date_posted": "2026-10-19",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "MrBeast",
-      "title": "Account Manager - Tech B2C",
-      "location": "Greenville, NC / New York, NY ",
-      "url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144425004",
-      "date_posted": "2026-12-08",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "MrBeast",
-      "title": "Account Manager -Telecommunications",
-      "location": "Greenville, NC / New York, NY ",
-      "url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144457004",
-      "date_posted": "2026-12-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Neros Technologies",
-      "title": "Flight Test Operations Specialist",
-      "location": "Torrance, California, United States",
-      "url": "https://www.neros.tech/role?gh_jid=5276787007",
-      "date_posted": "2026-12-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Neros Technologies",
-      "title": "Media Relations Manager",
-      "location": "Torrance, California, United States",
-      "url": "https://www.neros.tech/role?gh_jid=5197722007",
-      "date_posted": "2026-12-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "obexp",
-      "title": "Event Operations Coordinator",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/obexp/jobs/8926165002",
-      "date_posted": "2026-10-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "obexp",
-      "title": "Field Marketing Operations Support (Embedded)",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/obexp/jobs/8926157002",
-      "date_posted": "2026-10-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ooma",
-      "title": "Inside Sales Representative",
-      "location": "Newark, California",
-      "url": "https://job-boards.greenhouse.io/ooma/jobs/5276966007",
-      "date_posted": "2026-11-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "OpenTable",
-      "title": "Sales Development Representative (Hybrid)",
-      "location": "Chicago, IL",
-      "url": "https://job-boards.greenhouse.io/opentable/jobs/8927353002",
-      "date_posted": "2026-11-09",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Otter",
-      "title": "Customer Success Associate",
-      "location": "Los Angeles, CA",
-      "url": "https://job-boards.greenhouse.io/otter/jobs/8922491002",
-      "date_posted": "2026-12-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PagerDuty",
-      "title": "Business Development Representative - ATL",
-      "location": "Atlanta",
-      "url": "https://job-boards.greenhouse.io/pagerduty/jobs/5831509004",
-      "date_posted": "2026-08-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PagerDuty",
-      "title": "Business Development Representative - SF",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/pagerduty/jobs/5831506004",
-      "date_posted": "2026-08-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PagerDuty",
-      "title": "Future Openings - Business Development Representative",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6283156004",
-      "date_posted": "2026-12-07",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pallet",
-      "title": "Field & Event Marketing Manager",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/pallet/jobs/5303668007",
-      "date_posted": "2026-12-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Peregrine",
-      "title": "Post-Sales Operations Manager",
-      "location": "San Francisco, California, United States",
-      "url": "https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4764326005",
-      "date_posted": "2026-12-15",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Peregrine",
-      "title": "Recruiting Coordinator",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4750606005",
-      "date_posted": "2026-11-03",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PitchBook",
-      "title": "Account Manager",
-      "location": "New York, New York, United States",
-      "url": "https://job-boards.greenhouse.io/pitchbookdata/jobs/4727798006",
-      "date_posted": "2026-12-09",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Planet",
-      "title": "Customer Success Manager II, Commercial Markets",
-      "location": "San Francisco, CA; Denver, CO",
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8334402",
-      "date_posted": "2026-11-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Planet",
-      "title": "Intern, Content Marketing (Customer Storytelling)",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460727",
-      "date_posted": "2026-12-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
     }
   ],
   "new_jobs": [
     {
-      "company": "3dayblindscorporate",
-      "title": "Human Resources Operations Specialist ",
-      "location": "Irvine, CA, United States",
-      "url": "https://job-boards.greenhouse.io/3dayblindscorporate/jobs/8236487003",
-      "date_posted": "2026-12-15",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "617mediagroup",
-      "title": "Paid Public Relations & Marketing Internship",
-      "location": "New York, NY",
-      "url": "https://617mediagroup.com/careers/?gh_jid=8839014002",
-      "date_posted": "2026-09-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "6sense",
-      "title": "Business Development Representative",
-      "location": "Austin, Texas, United States; Madison, Wisconsin, United States; New York City, NY, United States",
-      "url": "https://boards.greenhouse.io/6sense/jobs/8164298?gh_jid=8164298",
-      "date_posted": "2026-09-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "6sense",
-      "title": "Business Development Representative - Enterprise",
-      "location": "New York City, NY, United States",
-      "url": "https://boards.greenhouse.io/6sense/jobs/8327145?gh_jid=8327145",
-      "date_posted": "2026-10-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "84.51 Degrees",
-      "title": "Client Success Manager - Insights (P4441)",
-      "location": "Cincinnati, OH; Chicago, IL",
-      "url": "https://job-boards.greenhouse.io/8451/jobs/8976064002",
-      "date_posted": "2026-12-08",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Addepar",
-      "title": "Business Development Representative - NYC",
-      "location": "New York, NY",
-      "url": "https://job-boards.greenhouse.io/addepar1/jobs/8842072002",
-      "date_posted": "2026-10-07",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Addepar",
-      "title": "Manager, Field Marketing Lead",
-      "location": "New York, NY",
-      "url": "https://job-boards.greenhouse.io/addepar1/jobs/8594212002",
-      "date_posted": "2026-10-07",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Addepar",
-      "title": "Social Media Manager",
-      "location": "New York, NY",
-      "url": "https://job-boards.greenhouse.io/addepar1/jobs/8959965002",
-      "date_posted": "2026-11-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Adyen",
-      "title": "Enterprise Account Manager",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/6762094",
+      "title": "Team Lead, Sub Customer Onboarding",
+      "location": "Chicago",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8474396",
       "date_posted": "2026-12-17",
       "ats": "Greenhouse",
       "feeds": [
@@ -2943,605 +2492,11 @@
       ]
     },
     {
-      "company": "Adyen",
-      "title": "Enterprise Account Manager, Adyen for Platforms ",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/6762044",
-      "date_posted": "2026-12-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Adyen",
-      "title": "Enterprise Business Development Representative",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/7540718",
-      "date_posted": "2026-12-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Adyen",
-      "title": "Manager, Account Management - Adyen for Platforms",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8412805",
-      "date_posted": "2026-12-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AEG",
-      "title": "Experiential Marketing Project Manager ",
-      "location": "Chicago, IL",
-      "url": "https://job-boards.greenhouse.io/aegworldwide/jobs/8931118002",
-      "date_posted": "2026-11-13",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AEG",
-      "title": "LA Galaxy, Digital Marketing Specialist ",
-      "location": "Carson, CA",
-      "url": "https://job-boards.greenhouse.io/aegworldwide/jobs/8972679002",
-      "date_posted": "2026-12-07",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AEG",
-      "title": "Premium Sales Coordinator (Crypto.com Arena)",
-      "location": "Los Angeles, CA",
-      "url": "https://job-boards.greenhouse.io/aegworldwide/jobs/8957977002",
-      "date_posted": "2026-12-01",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AEG",
-      "title": "Social Media Manager",
-      "location": "Chicago, IL",
-      "url": "https://job-boards.greenhouse.io/aegworldwide/jobs/8965287002",
-      "date_posted": "2026-12-01",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AlphaSense",
-      "title": "Sales Development Representative ",
-      "location": "New York, New York, United States",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8609652002",
-      "date_posted": "2026-11-15",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AlphaSense",
-      "title": "Team Lead of Customer Success, Financial Services, High Growth",
-      "location": "New York, New York, United States",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8846082002",
-      "date_posted": "2026-11-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "2027 Brand Marketing Intern",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "2027 Business Operations Engineer Intern",
-      "location": "Ashville, Ohio, United States; Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271672007?gh_jid=5271672007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "2027 Business Operations Intern - Connected Warfare",
-      "location": "Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "2027 Early Career Business Operations Analyst - Connected Warfare",
-      "location": "Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271811007?gh_jid=5271811007",
-      "date_posted": "2026-12-14",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Business Operations,  Anduril",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5324605007?gh_jid=5324605007",
-      "date_posted": "2026-12-14",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Business Operations Associate",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4951316007?gh_jid=4951316007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Business Operations Associate - Technical Projects",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4951318007?gh_jid=4951318007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Business Operations Engineer, Air Dominance & Strike ",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5111193007?gh_jid=5111193007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Business Operations Lead",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4951325007?gh_jid=4951325007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Business Operations Lead - Technical Projects",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5117374007?gh_jid=5117374007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Export Operations Associate",
-      "location": "Ashville, Ohio, United States; Atlanta, Georgia, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5328045007?gh_jid=5328045007",
-      "date_posted": "2026-12-15",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Legal Operations Associate",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5302473007?gh_jid=5302473007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Operations Associate, Corporate Technology (Rotational Program)",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308393007?gh_jid=5308393007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "People Operations Specialist ",
-      "location": "Atlanta, Georgia, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5285075007?gh_jid=5285075007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "People Operations Specialist ",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323968007?gh_jid=5323968007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Production Coordinator, Core Tech",
-      "location": "Santa Ana, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155164007?gh_jid=5155164007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Production Coordinator, Electromagnetic Warfare",
-      "location": "Irvine, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5124708007?gh_jid=5124708007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Production Coordinator, Intelligence Systems ",
-      "location": "Santa Ana, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5109193007?gh_jid=5109193007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Recruiting Coordinator (Contractor)",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4190079007?gh_jid=4190079007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Strategic Supply Chain, Business Operations",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329475007?gh_jid=5329475007",
+      "company": "Archer",
+      "title": "Deployment Operations Coordinator",
+      "location": "San Jose, California, United States",
+      "url": "https://job-boards.greenhouse.io/archer56/jobs/7805058003",
       "date_posted": "2026-12-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Strategic Supply Chain, Business Operations",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5165934007?gh_jid=5165934007",
-      "date_posted": "2026-12-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Technical Support Operations Specialist",
-      "location": "Santa Ana, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304075007?gh_jid=5304075007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anduril",
-      "title": "Winter 2027 Business Operations Engineer Co-op",
-      "location": "Ashville, Ohio, United States; Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271686007?gh_jid=5271686007",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "AV Operations Specialist",
-      "location": "New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5383710008",
-      "date_posted": "2026-12-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Business Development Representative",
-      "location": "San Francisco, CA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5396186008",
-      "date_posted": "2026-12-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Content Marketing Manager, Enterprise",
-      "location": "San Francisco, CA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497268008",
-      "date_posted": "2026-12-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Customer Success Manager, Beneficial Deployments",
-      "location": "San Francisco, CA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5398438008",
-      "date_posted": "2026-12-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Customer Success Manager, Beneficial Deployments - Life Sciences",
-      "location": "San Francisco, CA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5416026008",
-      "date_posted": "2026-12-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Customer Success Manager, Top Accounts",
-      "location": "San Francisco, CA; Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392957008",
-      "date_posted": "2026-12-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Enterprise Communications Specialist ",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482209008",
-      "date_posted": "2026-12-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Legal Operations Specialist",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501622008",
-      "date_posted": "2026-12-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Manager, Customer Success",
-      "location": "Austin, TX; Boston, MA; Chicago, IL; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497209008",
-      "date_posted": "2026-12-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Manager, Customer Success \u2013 Cyber",
-      "location": "Austin, TX; Boston, MA; Chicago, IL; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5421541008",
-      "date_posted": "2026-12-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Scaled Account Manager, Beneficial Deployments",
-      "location": "San Francisco, CA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473216008",
-      "date_posted": "2026-12-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Appian",
-      "title": "Sales Operations Analyst",
-      "location": "Atlanta, Georgia",
-      "url": "https://job-boards.greenhouse.io/appian/jobs/8498199",
-      "date_posted": "2026-12-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AppLovin",
-      "title": "Business Operations Analyst",
-      "location": "Palo Alto, CA",
-      "url": "https://boards.greenhouse.io/applovin/jobs/4723320006?gh_jid=4723320006",
-      "date_posted": "2026-11-05",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AppLovin",
-      "title": "Media Buyer, Emerging Channels - Growth Marketing",
-      "location": "Los Angeles/Santa Monica, CA",
-      "url": "https://boards.greenhouse.io/applovin/jobs/4698111006?gh_jid=4698111006",
-      "date_posted": "2026-11-05",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AppLovin",
-      "title": "Media Buyer, Emerging Channels - Growth Marketing",
-      "location": "New York City, NY",
-      "url": "https://boards.greenhouse.io/applovin/jobs/4697910006?gh_jid=4697910006",
-      "date_posted": "2026-11-05",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AppLovin",
-      "title": "Social Media Manager",
-      "location": "Palo Alto, CA",
-      "url": "https://boards.greenhouse.io/applovin/jobs/4725685006?gh_jid=4725685006",
-      "date_posted": "2026-11-24",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AppLovin",
-      "title": "Social Media Manager, Growth Marketing",
-      "location": "Los Angeles/Santa Monica, CA",
-      "url": "https://boards.greenhouse.io/applovin/jobs/4681220006?gh_jid=4681220006",
-      "date_posted": "2026-11-05",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Arc",
-      "title": "Business Operations, Defense",
-      "location": "Torrance, CA",
-      "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5493234008",
-      "date_posted": "2026-11-24",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Astera Labs",
-      "title": "Procurement Operations Specialist Intern",
-      "location": "San Jose, CA",
-      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731993005",
-      "date_posted": "2026-12-07",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Astranis",
-      "title": "Electrical Engineer- SDR Hardware ",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/astranis/jobs/4607847006",
-      "date_posted": "2026-12-14",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Astranis",
-      "title": "Recruiting Coordinator",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/astranis/jobs/4017477006",
-      "date_posted": "2026-12-14",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Astranis",
-      "title": "Recruiting Coordinator Associate",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/astranis/jobs/4609432006",
-      "date_posted": "2026-12-14",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "c3iot",
-      "title": "Executive Assistant to the CEO",
-      "location": "Redwood City, California, United States",
-      "url": "https://c3.ai/job-description/8564746002?gh_jid=8564746002",
-      "date_posted": "2026-09-23",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -3549,9 +2504,9 @@
     },
     {
       "company": "Atoms",
-      "title": "GTM Strategy & Business Development Associate",
+      "title": "Executive Recruiting Coordinator",
       "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8989889002",
+      "url": "https://job-boards.greenhouse.io/atoms/jobs/8889416002",
       "date_posted": "2026-12-16",
       "ats": "Greenhouse",
       "feeds": [
@@ -3559,142 +2514,32 @@
       ]
     },
     {
-      "company": "DoorDash",
-      "title": "Account Manager, Enterprise Ad Sales",
-      "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498507",
-      "date_posted": "2026-12-17",
+      "company": "Bridgewater Associates",
+      "title": "Recruiting Operations Associate",
+      "location": "Westport, CT & New York City, NY",
+      "url": "https://job-boards.greenhouse.io/bwaltpostings/jobs/8544221002",
+      "date_posted": "2026-11-11",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "DoorDash",
-      "title": "Franchise Account Manager, Enterprise Ad Sales",
-      "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8497884",
-      "date_posted": "2026-12-17",
+      "company": "c3iot",
+      "title": "Executive Assistant",
+      "location": "Redwood City, California, United States",
+      "url": "https://c3.ai/job-description/8993022002?gh_jid=8993022002",
+      "date_posted": "2026-12-18",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Enova",
-      "title": "Associate Renewals Account Manager (Hybrid)",
-      "location": "New York, NY",
-      "url": "https://job-boards.greenhouse.io/enova/jobs/8496937",
-      "date_posted": "2026-12-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EvolutionIQ",
-      "title": "Technical Engagement Manager / Account Manager (AI / SaaS)",
-      "location": "New York, NY",
-      "url": "https://job-boards.greenhouse.io/evolutioniq/jobs/5430772004",
-      "date_posted": "2026-12-08",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Faraday Future",
-      "title": "Key Account Manager, Education, EAI Robotics Regional Sales",
-      "location": "El Segundo, California, United States; New York, New York, United States",
-      "url": "https://job-boards.greenhouse.io/faradayfuture/jobs/7819889003",
-      "date_posted": "2026-11-18",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Faraday Future",
-      "title": "Key Account Manager, Events & Hospitality, EAI Robotics Regional Sales",
-      "location": "El Segundo, California, United States; New York, New York, United States",
-      "url": "https://job-boards.greenhouse.io/faradayfuture/jobs/7819890003",
-      "date_posted": "2026-11-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Faraday Future",
-      "title": "Key Account Manager, Industrial & Manufacturing, EAI Robotics Regional Sales",
-      "location": "El Segundo, California, United States; New York, New York, United States",
-      "url": "https://job-boards.greenhouse.io/faradayfuture/jobs/7819895003",
-      "date_posted": "2026-11-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Faraday Future",
-      "title": "Key Account Manager, Public Safety & Security, EAI Robotics Regional Sales",
-      "location": "El Segundo, California, United States; New York, New York, United States",
-      "url": "https://job-boards.greenhouse.io/faradayfuture/jobs/7819899003",
-      "date_posted": "2026-11-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Faraday Future",
-      "title": "Part time Regional Sales Representative, robotics sales for Education Institutes  and K12 ",
-      "location": "Bay Area, California, United States; El Segundo, California, United States; New York, New York, United States; San Jose, California, United States",
-      "url": "https://job-boards.greenhouse.io/faradayfuture/jobs/8035890003",
-      "date_posted": "2026-11-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Faraday Future",
-      "title": "Sales Representative, RoboShare",
-      "location": "El Segundo, California, United States",
-      "url": "https://job-boards.greenhouse.io/faradayfuture/jobs/8201052003",
-      "date_posted": "2026-11-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Faraday Future",
-      "title": "Supervisor, Event Marketing",
-      "location": "El Segundo, California, United States",
-      "url": "https://job-boards.greenhouse.io/faradayfuture/jobs/7985967003",
-      "date_posted": "2026-11-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fashion Nova",
-      "title": "Brand Marketing Manager, Sports",
-      "location": "Beverly Hills, CA, United States",
-      "url": "https://job-boards.greenhouse.io/fashionnova/jobs/8332738",
-      "date_posted": "2026-10-28",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fashion Nova",
-      "title": "Product Development Coordinator",
-      "location": "Beverly Hills, CA",
-      "url": "https://job-boards.greenhouse.io/fashionnova/jobs/5497777",
+      "company": "Constellation",
+      "title": "Customer Success Specialist",
+      "location": "New York, New York",
+      "url": "https://job-boards.greenhouse.io/constellationsoftwareinc/jobs/4729851006",
       "date_posted": "2026-11-16",
       "ats": "Greenhouse",
       "feeds": [
@@ -3702,65 +2547,10 @@
       ]
     },
     {
-      "company": "Fashion Nova",
-      "title": "Product Development & Production Coordinator ",
-      "location": "Beverly Hills, CA",
-      "url": "https://job-boards.greenhouse.io/fashionnova/jobs/7210945",
-      "date_posted": "2026-05-20",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fashion Nova",
-      "title": "Product Development & Production Coordinator ",
-      "location": "Beverly Hills, CA",
-      "url": "https://job-boards.greenhouse.io/fashionnova/jobs/8010944",
-      "date_posted": "2026-06-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fashion Nova",
-      "title": "Product Development & Production Coordinator ",
-      "location": "Beverly Hills, CA",
-      "url": "https://job-boards.greenhouse.io/fashionnova/jobs/5522518",
-      "date_posted": "2026-02-06",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fashion Nova",
-      "title": "Production Coordinator",
-      "location": "Beverly Hills, CA",
-      "url": "https://job-boards.greenhouse.io/fashionnova/jobs/5523762",
-      "date_posted": "2025-12-03",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fashion Nova",
-      "title": "Social Media Manager ",
-      "location": "Beverly Hills, California",
-      "url": "https://job-boards.greenhouse.io/fashionnova/jobs/6567269",
-      "date_posted": "2026-11-24",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Figma",
-      "title": "Growth Marketing Manager",
-      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
-      "url": "https://boards.greenhouse.io/figma/jobs/6281440004?gh_jid=6281440004",
+      "company": "DoorDash",
+      "title": "Enterprise Account Manager II, DDfB",
+      "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8499099",
       "date_posted": "2026-12-17",
       "ats": "Greenhouse",
       "feeds": [
@@ -3768,77 +2558,44 @@
       ]
     },
     {
-      "company": "Galaxy",
-      "title": "Business Operations Manager ",
-      "location": "New York, NY",
-      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6208577004",
-      "date_posted": "2026-11-12",
+      "company": "GuidePoint Security",
+      "title": "Associate Marketing Coordinator (Irvine, CA)",
+      "location": "Irvine, CA",
+      "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6242449004?gh_jid=6242449004",
+      "date_posted": "2026-11-03",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Glydways",
-      "title": "Executive Assistant",
-      "location": "Richmond, CA - Hybrid",
-      "url": "https://job-boards.greenhouse.io/glydways/jobs/5316536007",
-      "date_posted": "2026-12-03",
+      "company": "hackerrank",
+      "title": "Customer Account Manager - Mid Market",
+      "location": "Hybrid in Santa Clara or Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8224639",
+      "date_posted": "2026-11-05",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Goodfire",
-      "title": "Executive Assistant",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/goodfire/jobs/5373349008",
-      "date_posted": "2026-12-01",
+      "company": "hackerrank",
+      "title": "Customer Account Manager - SMB",
+      "location": "Hybrid in Santa Clara or Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/hackerrank/jobs/7861045",
+      "date_posted": "2026-10-29",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "jackmortonworldwide",
-      "title": "Account Manager - Experiential ",
-      "location": "San Francisco, California, United States",
-      "url": "https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4539528009",
-      "date_posted": "2026-12-07",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Mammoth Brands",
-      "title": "Growth Marketing Lead (Harry's)",
-      "location": "New York, NY",
-      "url": "https://job-boards.greenhouse.io/mammothbrands/jobs/8292656",
-      "date_posted": "2026-10-27",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Moxxi Digital",
-      "title": "Account Manager ",
-      "location": "New York, New York ",
-      "url": "https://job-boards.greenhouse.io/moxxidigital/jobs/5494556008",
-      "date_posted": "2026-11-25",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Moxxi Digital",
-      "title": "Junior Operations Specialist",
-      "location": "New York, New York ",
-      "url": "https://job-boards.greenhouse.io/moxxidigital/jobs/5457593008",
-      "date_posted": "2026-10-19",
+      "company": "hackerrank",
+      "title": " Customer Account Manager - Strategic - West",
+      "location": "San Francisco Bay Area, New York, Los Angeles, Seattle, Salt Lake City, Phoenix, Denver",
+      "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8078029",
+      "date_posted": "2026-12-11",
       "ats": "Greenhouse",
       "feeds": [
         "general"
