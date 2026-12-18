@@ -1,235 +1,274 @@
 # 🟦 Indeed — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-12-17 23:49 UTC*
+*Last updated: 2026-12-18 07:07 UTC*
 
-**47 new role(s)** since last run · 137 total in last 24h
+**55 new role(s)** since last run · 133 total in last 24h
 
-### [Event Coordinator](https://www.indeed.com/viewjob?jk=757913fade14b2f6) — CSC South Bay
-- 📍 **Location:** Torrance, CA, USA
-- 💰 **Salary:** $30/hr
+### [Administrative Coordinator III](https://www.indeed.com/viewjob?jk=0ec86cfb89ac23d4) — Kaiser Permanente
+- 📍 **Location:** Cerritos, CA, USA
+- 💰 **Salary:** $28.41–$36.75/hr
 - 🕒 **Posted:** 2026-12-17
 
-### [Event Operations Manager](https://www.indeed.com/viewjob?jk=c328b8a8883c3890) — Marriott International
-- 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $76k–$95k/yr
+### [HR & Administrative Coordinator (Bilingual Chinese/English)](https://www.indeed.com/viewjob?jk=649465943350730a) — Corporate eWaste Solutions
+- 📍 **Location:** Brea, CA, USA
+- 💰 **Salary:** $27–$33/hr
 - 🕒 **Posted:** 2026-12-17
 
-### [Marketing Operations Coordinator](https://www.indeed.com/viewjob?jk=0d3a88bb6019643f) — IPSY
-- 📍 **Location:** Santa Monica, CA, USA
-- 💰 **Salary:** $70k–$74k/yr
+### [Recruiting Coordinator](https://www.indeed.com/viewjob?jk=ef1dbb27d6926a9f) — Valar Atomics
+- 📍 **Location:** Hawthorne, CA, USA
+- 💰 **Salary:** $85k–$100k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Production Coordinator - Advanced Manufacturing](https://www.indeed.com/viewjob?jk=b26f0d3f4ad77bd9) — Divergent
-- 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $36–$50/hr
+### [Technology Sales Representative (Inside Sales)](https://www.indeed.com/viewjob?jk=32da59ba935a09e3) — Golden Star Technology
+- 📍 **Location:** Cerritos, CA, USA
+- 💰 **Salary:** $45k–$70k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Specialist, Digital Marketing (FX)](https://www.indeed.com/viewjob?jk=e8e0576c9221448c) — FX Networks, LLC PAY SVC
+### [Inside Sales Associate (Base + comission)](https://www.indeed.com/viewjob?jk=6e59a31f4b2a9016) — Maplevilles
+- 📍 **Location:** South El Monte, CA, USA
+- 💰 **Salary:** $23/hr
+- 🕒 **Posted:** 2026-12-17
+
+### [Sales Coordinator](https://www.indeed.com/viewjob?jk=6905ecf806477ef3) — Motive Companies
+- 📍 **Location:** Fountain Valley, CA, USA
+- 💰 **Salary:** $21–$27/hr
+- 🕒 **Posted:** 2026-12-17
+
+### [Inventory & Logistics Coordinator — Cannabis Operations](https://www.indeed.com/viewjob?jk=46108f9a73b48bcf) — Elusive
+- 📍 **Location:** North Hollywood, CA, USA
+- 💰 **Salary:** $20/hr
+- 🕒 **Posted:** 2026-12-17
+
+### [Executive Assistant, Original Programming (Disney Junior)](https://www.indeed.com/viewjob?jk=eab73b5a1f6bca85) — ABC Cable Networks Group
 - 📍 **Location:** Burbank, CA, USA
-- 💰 **Salary:** $66k–$89k/yr
+- 💰 **Salary:** $60k–$81k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Pediatric Sales Representative - Los Angeles, Bakersfield, and Torrance](https://www.indeed.com/viewjob?jk=b781f50374c36af4) — Abbott
-- 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $61k–$123k/yr
+### [Assistant Community Manager - Affordable](https://www.indeed.com/viewjob?jk=515bbd805599f87b) — Fairfield
+- 📍 **Location:** Buena Park, CA, USA
+- 💰 **Salary:** $24.67–$32.07/hr
 - 🕒 **Posted:** 2026-12-17
 
-### [Print and Marketing Production Assistant](https://www.indeed.com/viewjob?jk=d00e0b6ce9ae9d8c) — Leading Jewelers Guild
-- 📍 **Location:** Culver City, CA, USA
-- 💰 **Salary:** $48k–$52k/yr
+### [Public Relations & Marketing Coordinator](https://www.indeed.com/viewjob?jk=a9ab3dcbcfeec626) — Montage International
+- 📍 **Location:** Newport Beach, CA, USA
+- 💰 **Salary:** $24/hr
 - 🕒 **Posted:** 2026-12-17
 
-### [Assistant Account Manager](https://www.indeed.com/viewjob?jk=d3003379e08b2559) — Foundation Risk Partners
+### [Commercial Lines Assistant Account Manager](https://www.indeed.com/viewjob?jk=66f90a6cc1a4af03) — Foundation Risk Partners
 - 📍 **Location:** Newport Beach, CA, USA
 - 💰 **Salary:** $60k–$80k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Commercial Lines Account Manager](https://www.indeed.com/viewjob?jk=60c44c84f960607d) — Foundation Risk Partners
-- 📍 **Location:** Newport Beach, CA, USA
+### [Design Project Coordinator](https://www.indeed.com/viewjob?jk=fd4c99b6727a78a5) — Lawrence Livermore National Laboratory
+- 📍 **Location:** Livermore, CA, USA
+- 🕒 **Posted:** 2026-12-17
+
+### [Account Manager](https://www.indeed.com/viewjob?jk=1f75b9e589376854) — Brightview
+- 📍 **Location:** Burlingame, CA, USA
+- 💰 **Salary:** $75k–$85k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Account Manager | Beauty Brand Sales Strategy & Client Success | Headkount](https://www.indeed.com/viewjob?jk=850288fb577e2d4a) — Headkount
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $70k–$85k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Global Account Manager](https://www.indeed.com/viewjob?jk=02571986a8c3ff44) — Wesco
+- 📍 **Location:** Pleasanton, CA, USA
+- 💰 **Salary:** $115k–$144k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Digital Marketing Lead - Membership](https://www.indeed.com/viewjob?jk=ffc319e05a12240a) — AAA Mountain West Group
+- 📍 **Location:** Walnut Creek, CA, USA
+- 💰 **Salary:** $132k–$166k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Sales Development Representative](https://www.indeed.com/viewjob?jk=72c09a252c8d6983) — Nace AI
+- 📍 **Location:** Palo Alto, CA, USA
+- 💰 **Salary:** $65k–$80k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [T-Mobile Part Time Retail Sales Representative - El Camino](https://www.indeed.com/viewjob?jk=6123366594e34bc5) — MobileOne
+- 📍 **Location:** Santa Clara, CA, USA
+- 💰 **Salary:** $18.70–$38.70/hr
+- 🕒 **Posted:** 2026-12-17
+
+### [Logistics Coordinator / Material Handler (Multiple Levels)](https://www.indeed.com/viewjob?jk=cecd0ea0fb6f5a58) — Pyka Inc.
+- 📍 **Location:** Alameda, CA, USA
+- 💰 **Salary:** $33–$42/hr
+- 🕒 **Posted:** 2026-12-17
+
+### [Executive Assistant III](https://www.indeed.com/viewjob?jk=b24a64f3e168ec17) — Kaiser Permanente
+- 📍 **Location:** Oakland, CA, USA
+- 💰 **Salary:** $89k–$115k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Project Coordinator](https://www.indeed.com/viewjob?jk=2a1e3f5772219711) — STV Group
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $86k–$99k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Event Coordinator](https://www.indeed.com/viewjob?jk=23ea78531bbc273d) — AIG
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $82k–$91k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Experiential Marketing Coordinator Req# 13298](https://www.indeed.com/viewjob?jk=65ef8eeb1c5aa4ea) — HH Global
+- 📍 **Location:** New York, NY, USA
 - 💰 **Salary:** $75k–$100k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Lead Sales Account Manager](https://www.indeed.com/viewjob?jk=c59353fde6da07c8) — Synaptics
-- 📍 **Location:** Irvine, CA, USA
-- 💰 **Salary:** $151k–$238k/yr
-- 🕒 **Posted:** 2026-12-17
-
-### [Production Coordinator - Advanced Manufacturing](https://www.indeed.com/viewjob?jk=9b8fe86258632122) — Divergent
-- 📍 **Location:** Long Beach, CA, USA
-- 💰 **Salary:** $36–$50/hr
-- 🕒 **Posted:** 2026-12-17
-
-### [OCRO Administrative Coordinator](https://www.indeed.com/viewjob?jk=90878fc4cdc5f3dc) — Stanford University
-- 📍 **Location:** Redwood City, CA, USA
-- 💰 **Salary:** $40.10–$45.40/hr
-- 🕒 **Posted:** 2026-12-17
-
-### [Field Marketing Manager](https://www.indeed.com/viewjob?jk=a727706eabadd250) — PermitFlow
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $120k–$150k/yr
-- 🕒 **Posted:** 2026-12-17
-
-### [Outbound Sales Development Representative](https://www.indeed.com/viewjob?jk=f72ea8f675922f00) — DepthFirst
-- 📍 **Location:** San Francisco, CA, USA
-- 🕒 **Posted:** 2026-12-17
-
-### [Executive Assistant and Office Manager](https://www.indeed.com/viewjob?jk=942d84e61ede2043) — Amethod Public Schools
-- 📍 **Location:** Richmond, CA, USA
-- 💰 **Salary:** $85k–$105k/yr
-- 🕒 **Posted:** 2026-12-17
-
-### [TRIO Talent Search Program Coordinator II](https://www.indeed.com/viewjob?jk=1655b23a849cf295) — Rutgers University
-- 📍 **Location:** Newark, NJ, USA
-- 💰 **Salary:** $50k–$60k/yr
-- 🕒 **Posted:** 2026-12-17
-
-### [National Account Manager, Walmart](https://www.indeed.com/viewjob?jk=5a89c4f723968aaa) — David Protein
+### [Core Account Manager (New York)](https://www.indeed.com/viewjob?jk=0ac417fd02a033a2) — monday.com
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $150k–$200k/yr
+- 💰 **Salary:** $186k–$233k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Sales Account Manager, US LCS, Global Enterprise](https://www.indeed.com/viewjob?jk=c1128cff05b22534) — Amazon.com
+### [Account Manager](https://www.indeed.com/viewjob?jk=85853e0e28440c39) — City Safe Partners Security
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $86k–$150k/yr
+- 💰 **Salary:** $65k–$85k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Junior Account Manager, Buy-Side](https://www.indeed.com/viewjob?jk=e97b65a9807aa0f5) — Trading Technologies
+### [Junior Account Manager, Buy-Side](https://www.indeed.com/viewjob?jk=1a1b87e581c6a484) — Trading Technologies
 - 📍 **Location:** New York, NY, USA
 - 💰 **Salary:** $70k–$85k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Bilingual Social Media Account Manager (English/Spanish)](https://www.indeed.com/viewjob?jk=63a7a71a66991959) — MC Digital Marketing
-- 📍 **Location:** Queens, NY, USA
-- 💰 **Salary:** $22–$28/hr
-- 🕒 **Posted:** 2026-12-17
-
-### [Client Success Manager](https://www.indeed.com/viewjob?jk=26cdfdc24b66e11c) — Chicory
+### [Account Manager II](https://www.indeed.com/viewjob?jk=ead91c4deaad9194) — Meltwater
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $60k–$85k/yr
+- 💰 **Salary:** $74k–$99k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Advertising Campaign Operations Associate](https://www.indeed.com/viewjob?jk=290fb34fda565ab0) — Chicory
+### [Customer Success Manager, Enterprise Strategic](https://www.indeed.com/viewjob?jk=f41767a901d1968b) — Uber
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $60k–$70k/yr
+- 💰 **Salary:** $95k–$132k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Client Success Engineer](https://www.indeed.com/viewjob?jk=a999222e55fbf753) — Kraken
+### [Client Success Manager, Fortune Live Media](https://www.indeed.com/viewjob?jk=32edfeb33d90aa7d) — FORTUNE
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $90k–$120k/yr
+- 💰 **Salary:** $90k–$100k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Business Development Representative – Data Foundation (New York)](https://www.indeed.com/viewjob?jk=32628c7ae70fe005) — Salesforce
+### [Executive Assistant](https://www.indeed.com/viewjob?jk=03712816904693b0) — Snap Inc.
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $51k–$74k/yr
+- 💰 **Salary:** $36.53–$63.94/hr
 - 🕒 **Posted:** 2026-12-17
 
-### [Regional Client Services Manager - East Coast](https://www.indeed.com/viewjob?jk=cbbc3972d00ac96a) — Edelman Financial Engines
+### [Customer Success Associate](https://www.indeed.com/viewjob?jk=d9ecf7cfabb3d8e7) — Hifi
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $99k–$132k/yr
+- 💰 **Salary:** $100k–$120k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Social Media Manager & Content Creator](https://www.indeed.com/viewjob?jk=d4822b255467e60a) — crepe house
+### [Business Development Representative](https://www.indeed.com/viewjob?jk=12c4570e5c56d249) — TrueBlue Internal
+- 📍 **Location:** Manhattan, NY, USA
+- 💰 **Salary:** $60k–$72k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Executive Assistant (Temporary Assignment)](https://www.indeed.com/viewjob?jk=15f50af4ecbe4dbd) — Nomura
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $58k–$70k/yr
+- 💰 **Salary:** $43.25–$55.25/hr
 - 🕒 **Posted:** 2026-12-17
 
-### [Commercial Lines New Business Marketing Specialist](https://www.indeed.com/viewjob?jk=379065a95dfd4e12) — USI Insurance Services
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $110k–$120k/yr
-- 🕒 **Posted:** 2026-12-17
-
-### [Membership and Marketing Assistant](https://www.indeed.com/viewjob?jk=0da9ebd8cb1b4cf9) — Whitney Museum of American Art
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $59k/yr
-- 🕒 **Posted:** 2026-12-17
-
-### [Jr Administrative/Social Media Coordinator](https://www.indeed.com/viewjob?jk=8985c0c0f8d93c38) — Ignite Digital
+### [HR Program Specialist I](https://www.indeed.com/viewjob?jk=f46ce5f29397fc22) — Ampcus Inc
 - 📍 **Location:** Atlanta, GA, USA
-- 💰 **Salary:** $55k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Americas Consulting Marketing Alliances Sponsorships and Client Experiences Manager-Assistant Direct](https://www.indeed.com/viewjob?jk=d3f96bf22934a425) — EY
+### [Entry Level Marketing Coordinator](https://www.indeed.com/viewjob?jk=66837cb2b25991a4) — Moodreact
 - 📍 **Location:** Atlanta, GA, USA
-- 💰 **Salary:** $100k–$204k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Account Manager - Janitorial](https://www.indeed.com/viewjob?jk=6dc342765dc22860) — Integrity National Corporation
+### [Account Manager - State Farm Agent Team Member](https://www.indeed.com/viewjob?jk=23127720457d9a23) — State Farm
 - 📍 **Location:** Atlanta, GA, USA
-- 💰 **Salary:** $70k–$80k/yr
+- 💰 **Salary:** $52k–$78k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Account Manager](https://www.indeed.com/viewjob?jk=2962c025b67738f3) — Jonathan Phillips - State Farm Agency
-- 📍 **Location:** Smyrna, GA, USA
-- 💰 **Salary:** $500k/yr
-- 🕒 **Posted:** 2026-12-17
-
-### [Marketing Operations and Account Manager](https://www.indeed.com/viewjob?jk=5c7cbaa0c2520725) — Georgia State University
-- 📍 **Location:** Atlanta, GA, USA
-- 💰 **Salary:** $65k–$75k/yr
-- 🕒 **Posted:** 2026-12-17
-
-### [Customer Success Manager](https://www.indeed.com/viewjob?jk=505ed15142b38507) — Turf Tank
+### [Commercial Lines Account Manager](https://www.indeed.com/viewjob?jk=c33f12d60177bce9) — Biltmore Insurance Services
 - 📍 **Location:** Marietta, GA, USA
 - 🕒 **Posted:** 2026-12-17
 
-### [Marketing Digital y Atención al Cliente / Digital Marketing & Customer Service Specialist (Spanish)](https://www.indeed.com/viewjob?jk=348c213159f982fe) — AMTL GLOBAL SERVICE LLC
-- 📍 **Location:** Norcross, GA, USA
-- 💰 **Salary:** $2000/mo
-- 🕒 **Posted:** 2026-12-17
-
-### [Outbound Sales Development Representative](https://www.indeed.com/viewjob?jk=2b46dad6de7b7414) — Geotab
-- 📍 **Location:** Atlanta, GA, USA
-- 💰 **Salary:** $52k–$60k/yr
-- 🕒 **Posted:** 2026-12-17
-
-### [Entry-Level Sales Representative - Aerospace](https://www.indeed.com/viewjob?jk=9b2fc3da67b4cbe9) — PPG
+### [Strategic Account Manager](https://www.indeed.com/viewjob?jk=48945cb528eb07f8) — Airgas
 - 📍 **Location:** Kennesaw, GA, USA
 - 🕒 **Posted:** 2026-12-17
 
-### [Inside Sales Executive](https://www.indeed.com/viewjob?jk=3e3367d0e501251f) — Fiserv
+### [EDI Implementation Specialist](https://www.indeed.com/viewjob?jk=70f1ba651507e12e) — ADP
 - 📍 **Location:** Alpharetta, GA, USA
+- 💰 **Salary:** $18.56–$34.66/hr
 - 🕒 **Posted:** 2026-12-17
 
-### [Temporary Program Coordinator](https://www.indeed.com/viewjob?jk=c7e053f0f835c0fc) — The University of Chicago
+### [Bilingual Sales Coordinator (Spanish)](https://www.indeed.com/viewjob?jk=02f5b6daa02b0f2f) — Sherwin-Williams
+- 📍 **Location:** Kennesaw, GA, USA
+- 💰 **Salary:** $16/hr
+- 🕒 **Posted:** 2026-12-17
+
+### [Sales Representative and Trainer](https://www.indeed.com/viewjob?jk=c690d618ffd66403) — Cleft of the Rock, Inc.
+- 📍 **Location:** Marietta, GA, USA
+- 💰 **Salary:** $85k–$105k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Airport Business Manager II- Executive Assistant (Maintenance)](https://www.indeed.com/viewjob?jk=cf0e869d1581df3c) — City of Atlanta
+- 📍 **Location:** Atlanta, GA, USA
+- 💰 **Salary:** $73k–$90k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Program Coordinator ULS](https://www.indeed.com/viewjob?jk=bf7dd8c9665070fa) — NEW LIFE CENTERS OF CHICAGOLAND NFP
 - 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $25–$30/hr
+- 💰 **Salary:** $55k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Program Coordinator, Chicago](https://www.indeed.com/viewjob?jk=118ba9f2d4cc3ef1) — Common Threads
+### [Event Coordinator](https://www.indeed.com/viewjob?jk=52cb0684f155b762) — Italian Village Restaurants
 - 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $48k–$52k/hr
+- 💰 **Salary:** $67k–$80k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Event Marketing Specialist](https://www.indeed.com/viewjob?jk=632ff689b79c9e92) — Phamily
-- 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $70k–$80k/yr
+### [Account Manager - Inventory Finance](https://www.indeed.com/viewjob?jk=db70ff75d6b47789) — Huntington Bank
+- 📍 **Location:** Schaumburg, IL, USA
+- 💰 **Salary:** $63k–$124k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Enterprise Named Account Manager](https://www.indeed.com/viewjob?jk=76bc202ea029b23e) — Fortinet
-- 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $230k–$280k/yr
-- 🕒 **Posted:** 2026-12-17
-
-### [Junior Account Manager, Buy-Side](https://www.indeed.com/viewjob?jk=0863ccc75470cb02) — Trading Technologies
+### [Junior Account Manager, Buy-Side](https://www.indeed.com/viewjob?jk=f4583e163578f6fb) — Trading Technologies
 - 📍 **Location:** Chicago, IL, USA
 - 💰 **Salary:** $60k–$75k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Customer Success Manager III - Chicago, IL](https://www.indeed.com/viewjob?jk=61efa505372d03e7) — OpenGov
+### [Long Term Care Account Manager - Chicago, IL](https://www.indeed.com/viewjob?jk=2d7a0b9f71cab9ab) — Teva Pharmaceuticals
 - 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $105k–$135k/yr
+- 💰 **Salary:** $88k–$160k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Executive Assistant](https://www.indeed.com/viewjob?jk=ac855124a462d1dc) — ARCO Companies
+### [Strategic Account Manager](https://www.indeed.com/viewjob?jk=bf7bc7e08746e81a) — Invesco
 - 📍 **Location:** Downers Grove, IL, USA
-- 💰 **Salary:** $70k–$100k/yr
+- 💰 **Salary:** $120k–$130k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Executive Assistant](https://www.indeed.com/viewjob?jk=23844928d6ff7acf) — ARCO a Family of Construction Companies
-- 📍 **Location:** Downers Grove, IL, USA
-- 💰 **Salary:** $70k–$100k/yr
+### [Key Account Manager](https://www.indeed.com/viewjob?jk=1d9b5055705a5797) — DSV
+- 📍 **Location:** Itasca, IL, USA
+- 💰 **Salary:** $104k–$130k/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Executive Assistant](https://www.indeed.com/viewjob?jk=0c24fa24bd708beb) — Chicago Cook Workforce Partnership
+### [Regional Key Account Manager](https://www.indeed.com/viewjob?jk=80358395aa51c391) — DSV
+- 📍 **Location:** Itasca, IL, USA
+- 💰 **Salary:** $104k–$130k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Territory Sales Representative](https://www.indeed.com/viewjob?jk=5538e22013fdbd1d) — Trimark USA
 - 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $57k–$75k/yr
+- 💰 **Salary:** $75k–$85k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [EDI Implementation Specialist](https://www.indeed.com/viewjob?jk=adae00c983becb83) — ADP
+- 📍 **Location:** Schaumburg, IL, USA
+- 💰 **Salary:** $18.56–$34.66/hr
+- 🕒 **Posted:** 2026-12-17
+
+### [Social Media Specialist ll](https://www.indeed.com/viewjob?jk=ad3b7dc9eb22fce0) — Cision
+- 📍 **Location:** Chicago, IL, USA
+- 💰 **Salary:** $60k–$82k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [National Mobile Home Sales Coordinator](https://www.indeed.com/viewjob?jk=04ca48b59fc1046e) — Osprey Management
+- 📍 **Location:** Chicago, IL, USA
+- 💰 **Salary:** $80k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Business Development Representative III, U4B Health](https://www.indeed.com/viewjob?jk=c4716228fce80a3e) — Uber
+- 📍 **Location:** Chicago, IL, USA
+- 💰 **Salary:** $62k–$110k/yr
 - 🕒 **Posted:** 2026-12-17
