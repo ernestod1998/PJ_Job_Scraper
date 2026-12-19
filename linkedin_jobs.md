@@ -1,270 +1,90 @@
 # 🔥 LinkedIn — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-12-19 18:17 UTC*
+*Last updated: 2026-12-19 22:57 UTC*
 
-**65 new role(s)** since last run · 65 total in last 4h
+**21 new role(s)** since last run · 21 total in last 4h
 
-### [Assistant Project Manager - Multifamily Construction](https://www.linkedin.com/jobs/view/4499479987/) — Hays
-- 📍 **Location:** Los Angeles, CA
+### [Program Coordinator](https://www.linkedin.com/jobs/view/4503374931/) — IATSE Entertainment and Exhibition Industries Training Trust Fund
+- 📍 **Location:** Burbank, CA
 - 🕒 **Posted:** 2026-12-19
 
-### [Distribution Project Management, Associate Project Manager](https://www.linkedin.com/jobs/view/4504365580/) — Southern California Edison (SCE)
-- 📍 **Location:** Pomona, CA
-- 💰 **Salary:** $114,400.00/yr - $171,600.00/yr
-- 🕒 **Posted:** 2026-12-19
-
-### [Time Critical Logistics Coordinator](https://www.linkedin.com/jobs/view/4480112785/) — Forward Air Corporation
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-19
-
-### [Executive Assistant](https://www.linkedin.com/jobs/view/4503377558/) — Evlo AI
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-19
-
-### [Client Experience Associate SAFE ACT - AVP](https://www.linkedin.com/jobs/view/4486924443/) — Citi
-- 📍 **Location:** Beverly Hills, CA
-- 🕒 **Posted:** 2026-12-19
-
-### [Business Development Representative - PCA Skin & EltaMD - Los Angeles (Pasadena)](https://www.linkedin.com/jobs/view/4486014740/) — CP Skin Health Group
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-19
-
-### [Field Sales Representative II - IP&E](https://www.linkedin.com/jobs/view/4480306400/) — Arrow Electronics
+### [Volunteer Program Specialist](https://www.linkedin.com/jobs/view/4504366734/) — Irvine Ranch Conservancy
 - 📍 **Location:** Irvine, CA
 - 🕒 **Posted:** 2026-12-19
 
-### [Account Manager, Biologics (South Bay, CA)](https://www.linkedin.com/jobs/view/4460686218/) — Smith+Nephew
-- 📍 **Location:** Torrance, CA
+### [Entry Level Event Coordinator](https://www.linkedin.com/jobs/view/4503396144/) — start club
+- 📍 **Location:** Culver City, CA
 - 🕒 **Posted:** 2026-12-19
 
-### [Assistant Project Manager](https://www.linkedin.com/jobs/view/4314180519/) — Webcor
-- 📍 **Location:** San Francisco Bay Area
+### [Administrative Coordinator](https://www.linkedin.com/jobs/view/4503382449/) — Legacy Remediation, Inc.
+- 📍 **Location:** Santa Ana, CA
 - 🕒 **Posted:** 2026-12-19
 
-### [Events Coordinator](https://www.linkedin.com/jobs/view/4504374128/) — Truex Métier
+### [Customer Relations Sales Representative](https://www.linkedin.com/jobs/view/4502592878/) — Sun Chlorella USA Corp.
+- 📍 **Location:** Irvine, CA
+- 💰 **Salary:** $18.00/hr - $24.00/hr
+- 🕒 **Posted:** 2026-12-19
+
+### [Associate Account Manager](https://www.linkedin.com/jobs/view/4502593736/) — Klyros Growth Solutions
+- 📍 **Location:** Los Angeles, CA
+- 🕒 **Posted:** 2026-12-19
+
+### [Clinical Research Coordinator](https://www.linkedin.com/jobs/view/4503236307/) — University of California, San Francisco
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-19
 
-### [Customer Success Manager](https://www.linkedin.com/jobs/view/4498323203/) — Mitchell Martin Inc.
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $100,000.00/yr - $110,000.00/yr
+### [Product Operations Specialist (Governance Product) - TikTok LIVE](https://www.linkedin.com/jobs/view/4503382452/) — TikTok
+- 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-19
 
-### [Brand Marketing Manager | Biossance](https://www.linkedin.com/jobs/view/4486787755/) — THG
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-19
-
-### [Sales Development Representative](https://www.linkedin.com/jobs/view/4503381370/) — Evlo AI
+### [Business Operations Manager](https://www.linkedin.com/jobs/view/4503375812/) — Echidna Giving
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-19
 
-### [Account Manager- Optical Solutions](https://www.linkedin.com/jobs/view/4469771314/) — Molex
-- 📍 **Location:** Fremont, CA
-- 🕒 **Posted:** 2026-12-19
-
-### [Account Manager- Datacom](https://www.linkedin.com/jobs/view/4469777169/) — Molex
-- 📍 **Location:** Fremont, CA
-- 🕒 **Posted:** 2026-12-19
-
-### [Account Manager - Enterprise](https://www.linkedin.com/jobs/view/4366622119/) — NexHealth
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-19
-
-### [Sales Representative -Oakland, CA](https://www.linkedin.com/jobs/view/4504364549/) — Sysco
-- 📍 **Location:** Oakland, CA
-- 💰 **Salary:** $53,000.00/yr - $88,400.00/yr
-- 🕒 **Posted:** 2026-12-19
-
-### [Territory Sales Representative](https://www.linkedin.com/jobs/view/4486921932/) — Carlisle Construction Materials
+### [Operations Coordinator](https://www.linkedin.com/jobs/view/4502606929/) — University of California, San Francisco
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-19
 
-### [Customer Success Manager - Growth and Retention](https://www.linkedin.com/jobs/view/4472259447/) — Rubrik
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-19
-
-### [Sales Operations Manager- Renewals, Up Sell and Cancellations](https://www.linkedin.com/jobs/view/4488190667/) — Tekion Corp
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $82,875.00/yr - $138,000.00/yr
-- 🕒 **Posted:** 2026-12-19
-
-### [Client Experience Associate SAFE Act - AVP - San Francisco, CA](https://www.linkedin.com/jobs/view/4486924348/) — Citi
+### [Executive Assistant](https://www.linkedin.com/jobs/view/4502808185/) — Fulcrum
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-19
 
-### [Revenue Operations Analyst](https://www.linkedin.com/jobs/view/4503382377/) — Evlo AI
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-19
-
-### [Asset Management Business Support and Sales Coordinator](https://www.linkedin.com/jobs/view/4495222998/) — HSBC
+### [Assistant Media Planner](https://www.linkedin.com/jobs/view/4504373517/) — Noble People
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-19
 
-### [Events Coordinator](https://www.linkedin.com/jobs/view/4472932667/) — NYC Campaign Finance Board
-- 📍 **Location:** Manhattan, NY
-- 💰 **Salary:** $60,001.00/yr - $64,999.00/yr
-- 🕒 **Posted:** 2026-12-19
-
-### [Administrative Coordinator](https://www.linkedin.com/jobs/view/4502596474/) — Columbia University Irving Medical Center
+### [Commercial Marketing Specialist - Americas AVS & NBD](https://www.linkedin.com/jobs/view/4503383550/) — Sonos, Inc.
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-19
 
-### [Communications Specialist](https://www.linkedin.com/jobs/view/4502566148/) — Weill Cornell Medicine
+### [Amazon Marketing Specialist - Americas](https://www.linkedin.com/jobs/view/4503388418/) — Sonos, Inc.
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-19
 
-### [Sales and Events Coordinator](https://www.linkedin.com/jobs/view/4461379356/) — Morton's The Steakhouse
+### [Entry Level  Marketing Assistant](https://www.linkedin.com/jobs/view/4500584548/) — GSP Campaigns
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-19
 
-### [Enterprise Business Development Representative](https://www.linkedin.com/jobs/view/4502578897/) — Phamily
-- 📍 **Location:** New York, NY
+### [Digital Marketing and Content Manager](https://www.linkedin.com/jobs/view/4504375629/) — LaSante Health Center
+- 📍 **Location:** Brooklyn, NY
 - 🕒 **Posted:** 2026-12-19
 
-### [Sales Development Representative](https://www.linkedin.com/jobs/view/4453119080/) — Eon.io
-- 📍 **Location:** New York, NY
+### [Logistics Coordinator - L2 (78341)](https://www.linkedin.com/jobs/view/4504369622/) — gourmet FOODS
+- 📍 **Location:** Decatur, GA
 - 🕒 **Posted:** 2026-12-19
 
-### [Account Manager, Partnerships (Mid-Market)](https://www.linkedin.com/jobs/view/4487370317/) — Vendelux
-- 📍 **Location:** New York, NY
+### [Field Business Development Representative](https://www.linkedin.com/jobs/view/4504377396/) — Mount Valley Foundation Services
+- 📍 **Location:** East Point, GA
 - 🕒 **Posted:** 2026-12-19
 
-### [Inside Sales Representative](https://www.linkedin.com/jobs/view/4486930384/) — Pavion
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-19
-
-### [Account Manager - Local Government (NYC)](https://www.linkedin.com/jobs/view/4488461344/) — Esri
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-19
-
-### [Growth Marketing Campaigns Associate](https://www.linkedin.com/jobs/view/4488055917/) — Progyny, Inc.
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-19
-
-### [Client Success Manager](https://www.linkedin.com/jobs/view/4480175301/) — Verra Mobility
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-19
-
-### [Account Manager, Partnerships](https://www.linkedin.com/jobs/view/4478803471/) — 160over90
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-19
-
-### [Account Manager](https://www.linkedin.com/jobs/view/4488068476/) — Nalco Water, An Ecolab Company
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-19
-
-### [Major Account Manager, SLED](https://www.linkedin.com/jobs/view/4479319338/) — Check Point Software
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-19
-
-### [Customer Success Manager](https://www.linkedin.com/jobs/view/4503381365/) — Evlo AI
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-19
-
-### [Enterprise Customer Success Manager](https://www.linkedin.com/jobs/view/4443708636/) — SentiLink
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-19
-
-### [Client Operations Technical Account Manager](https://www.linkedin.com/jobs/view/4443549055/) — The Depository Trust & Clearing Corporation (DTCC)
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-19
-
-### [Mill Sales Coordinator](https://www.linkedin.com/jobs/view/4478826167/) — ARAUCO - North America
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-19
-
-### [Associate Field Marketing Manager, Emerging - Dunkin' - Georgia](https://www.linkedin.com/jobs/view/4502800110/) — Inspire
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-19
-
-### [Executive Assistant](https://www.linkedin.com/jobs/view/4502594525/) — Rexel USA
-- 📍 **Location:** Norcross, GA
-- 🕒 **Posted:** 2026-12-19
-
-### [Account Manager, Contract Surety](https://www.linkedin.com/jobs/view/4480123851/) — Higginbotham
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-19
-
-### [Community Manager - Northwest Atlanta](https://www.linkedin.com/jobs/view/4504365374/) — JPMorganChase
+### [Assistant Community Manager- Ashton Arbors](https://www.linkedin.com/jobs/view/4504367758/) — Peak Living
 - 📍 **Location:** Marietta, GA
 - 🕒 **Posted:** 2026-12-19
 
-### [Account Manager, Partnerships](https://www.linkedin.com/jobs/view/4478817053/) — 160over90
-- 📍 **Location:** Atlanta, GA
+### [People Operations Assistant - Chicago](https://www.linkedin.com/jobs/view/4504329417/) — ESP Global Services
+- 📍 **Location:** Rosemont, IL
+- 💰 **Salary:** $45,000.00/yr - $55,000.00/yr
 - 🕒 **Posted:** 2026-12-19
 
-### [Sales Development Representative](https://www.linkedin.com/jobs/view/4504366190/) — Accelon Consulting
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-19
-
-### [Inside Sales Account Manager (Rental)](https://www.linkedin.com/jobs/view/4503382256/) — Ryder System, Inc.
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-19
-
-### [Paid Media Planner/Buyer](https://www.linkedin.com/jobs/view/4502586653/) — Dagger
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-19
-
-### [Paid Media Planner/Buyer](https://www.linkedin.com/jobs/view/4504368005/) — Dagger
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-19
-
-### [Technical Account Manager](https://www.linkedin.com/jobs/view/4443418853/) — Tractian
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-19
-
-### [Operational Key Account Manager](https://www.linkedin.com/jobs/view/4487366434/) — DSV - Global Transport and Logistics
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-19
-
-### [Account Manager, Enterprise Browser](https://www.linkedin.com/jobs/view/4486259360/) — Palo Alto Networks
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-19
-
-### [Executive Assistant](https://www.linkedin.com/jobs/view/4476374844/) — Chervon North America, Inc
-- 📍 **Location:** Naperville, IL
-- 🕒 **Posted:** 2026-12-19
-
-### [Client Onboarding Fund Controller](https://www.linkedin.com/jobs/view/4487352749/) — Standish Management, LLC
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-19
-
-### [Customer Success Associate](https://www.linkedin.com/jobs/view/4434360045/) — Wolters Kluwer
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-19
-
-### [Sales Development Representative (SDR)](https://www.linkedin.com/jobs/view/4497527984/) — Contruent
-- 📍 **Location:** Naperville, IL
-- 🕒 **Posted:** 2026-12-19
-
-### [Field Sales Representative (Starlink) - Joliet](https://www.linkedin.com/jobs/view/4488700427/) — SpaceX
-- 📍 **Location:** Joliet, IL
-- 🕒 **Posted:** 2026-12-19
-
-### [Account Manager, Banking](https://www.linkedin.com/jobs/view/4486243900/) — Northern Trust
-- 📍 **Location:** Oakbrook Terrace, IL
-- 🕒 **Posted:** 2026-12-19
-
-### [Ceded Reinsurance Account Manager](https://www.linkedin.com/jobs/view/4502593664/) — CyberCoders
-- 📍 **Location:** Chicago, IL
-- 💰 **Salary:** $90,000.00/yr - $110,000.00/yr
-- 🕒 **Posted:** 2026-12-19
-
-### [Strategic Account Manager- Hyperscaler](https://www.linkedin.com/jobs/view/4486289740/) — Molex
-- 📍 **Location:** Lisle, IL
-- 🕒 **Posted:** 2026-12-19
-
-### [Account Manager, Small and Medium Business Group (SMBG)](https://www.linkedin.com/jobs/view/4502805071/) — Meta
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-19
-
-### [Account Manager, Enterprise](https://www.linkedin.com/jobs/view/4488018291/) — Grubhub
-- 📍 **Location:** Greater Chicago Area
-- 🕒 **Posted:** 2026-12-19
-
-### [Channel Account Manager](https://www.linkedin.com/jobs/view/4485854910/) — Justrite Safety Group
-- 📍 **Location:** Deerfield, IL
-- 🕒 **Posted:** 2026-12-19
-
-### [Account Manager, Enterprise](https://www.linkedin.com/jobs/view/4488020003/) — Wonder
-- 📍 **Location:** Greater Chicago Area
+### [Account Manager - Midwest](https://www.linkedin.com/jobs/view/4504365852/) — Batory Foods
+- 📍 **Location:** Des Plaines, IL
 - 🕒 **Posted:** 2026-12-19
