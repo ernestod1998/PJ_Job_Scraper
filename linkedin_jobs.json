@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-20 06:06 UTC",
-  "total": 14,
-  "new_count": 14,
+  "scraped_at": "2026-12-20 07:08 UTC",
+  "total": 13,
+  "new_count": 4,
   "jobs": [
     {
       "company": "Amerit Consulting",
@@ -16,53 +16,6 @@
       ]
     },
     {
-      "company": "Allegro International Services, Inc.",
-      "title": "Import/Export Operations Specialist",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503395383/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Norwalk, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503600129/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Vacaville, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503390557/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Daly City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503387746/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Confidential Startup SaaS Company",
       "title": "Sales Development Representative",
       "location": "San Francisco, CA",
@@ -131,10 +84,33 @@
       ]
     },
     {
-      "company": "Alcanza Clinical Research",
-      "title": "Clinical Research Coordinator",
-      "location": "Decatur, GA",
-      "url": "https://www.linkedin.com/jobs/view/4501827982/",
+      "company": "Cogent Communications",
+      "title": "Global Account Manager",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4504507046/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Archer",
+      "title": "NA Sales Representative, Data Platform Financial Services & Insurance (Enterprise Sales Processes)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4503612005/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$126,600.00/yr - $217,700.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Ted's Montana Grill",
+      "title": "Marketing Operations Coordinator",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4502823120/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -159,6 +135,18 @@
       "url": "https://www.linkedin.com/jobs/view/4504393349/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Archer",
+      "title": "NA Sales Representative, Data Platform - Manufacturing & Transportation",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4503612006/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$110,000.00/yr - $194,400.00/yr",
       "feeds": [
         "general"
       ]
@@ -166,91 +154,10 @@
   ],
   "new_jobs": [
     {
-      "company": "Amerit Consulting",
-      "title": "Healthcare Department / Administrative Coordinator (Night Shift)",
-      "location": "Beverly Hills, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504385785/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$30.00/hr - $32.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Allegro International Services, Inc.",
-      "title": "Import/Export Operations Specialist",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503395383/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Norwalk, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503600129/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Vacaville, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503390557/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Daly City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503387746/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Confidential Startup SaaS Company",
-      "title": "Sales Development Representative",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503397332/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Valley Spring Marketing LLC",
-      "title": "Outside Sales Representative \u2013 Residential Fiber",
-      "location": "Berkeley, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503607026/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Constellation",
-      "title": "Customer Success Specialist",
+      "company": "Cogent Communications",
+      "title": "Global Account Manager",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4490689471/",
+      "url": "https://www.linkedin.com/jobs/view/4504507046/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -258,56 +165,22 @@
       ]
     },
     {
-      "company": "Skill",
-      "title": "Community Manager [SK-31666]",
+      "company": "Archer",
+      "title": "NA Sales Representative, Data Platform Financial Services & Insurance (Enterprise Sales Processes)",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4502592290/",
+      "url": "https://www.linkedin.com/jobs/view/4503612005/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
-      "salary": "$110,000.00/yr - $120,000.00/yr",
+      "salary": "$126,600.00/yr - $217,700.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Aquent",
-      "title": "Account Manager [AQ-31679]",
-      "location": "Hoboken, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4502591329/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$46.00/hr - $51.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BioSpace",
-      "title": "Account Manager/Specialty Account Manager (Rare Disease) - Krystexxa, Manhattan South",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504396499/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alcanza Clinical Research",
-      "title": "Clinical Research Coordinator",
-      "location": "Decatur, GA",
-      "url": "https://www.linkedin.com/jobs/view/4501827982/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "City of Atlanta",
-      "title": "ATL311 Social Media Coordinator",
+      "company": "Ted's Montana Grill",
+      "title": "Marketing Operations Coordinator",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4494945309/",
+      "url": "https://www.linkedin.com/jobs/view/4502823120/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -315,12 +188,13 @@
       ]
     },
     {
-      "company": "Baxter International Inc.",
-      "title": "Associate Sales Representative, Acute Care (Atlanta Territory),",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504393349/",
+      "company": "Archer",
+      "title": "NA Sales Representative, Data Platform - Manufacturing & Transportation",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4503612006/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
+      "salary": "$110,000.00/yr - $194,400.00/yr",
       "feeds": [
         "general"
       ]
@@ -330,7 +204,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 7,
+    "location": 6,
     "stale": 0
   }
 }
