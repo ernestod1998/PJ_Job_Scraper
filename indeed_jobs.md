@@ -1,33 +1,29 @@
 # 🟦 Indeed — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-12-19 23:25 UTC*
+*Last updated: 2026-12-20 07:00 UTC*
 
-**6 new role(s)** since last run · 85 total in last 24h
+**5 new role(s)** since last run · 25 total in last 24h
 
-### [Executive Assistant](https://www.indeed.com/viewjob?jk=d0fa8143656620d2) — Fulcrum
-- 📍 **Location:** San Francisco, CA, USA
+### [Sales Representative](https://www.indeed.com/viewjob?jk=ed15d1c80811040e) — Elysian Consultants
+- 📍 **Location:** Buena Park, CA, USA
+- 💰 **Salary:** $850–$975/wk
 - 🕒 **Posted:** 2026-12-19
 
-### [Business Development Representative](https://www.indeed.com/viewjob?jk=16d4539e8ca230ea) — CLERA
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $70k–$80k/yr
+### [Sales Representative -Oakland, CA](https://www.indeed.com/viewjob?jk=b24c9fb41efb0ca1) — Sysco
+- 📍 **Location:** Oakland, CA, USA
+- 💰 **Salary:** $53k–$88k/yr
 - 🕒 **Posted:** 2026-12-19
 
-### [Logistics Coordinator](https://www.indeed.com/viewjob?jk=48eba6513db529ea) — Roof and Realm
-- 📍 **Location:** Walnut Creek, CA, USA
-- 💰 **Salary:** $26.75–$32.22/hr
+### [Retail Sales Representatives - Hourly + Commission based roles](https://www.indeed.com/viewjob?jk=5a276c24e4e9e391) — TCC Wireless LLC- T-MOBILE DIRECT PARTNER
+- 📍 **Location:** Brooklyn, NY, USA
+- 💰 **Salary:** $18–$25/hr
 - 🕒 **Posted:** 2026-12-19
 
-### [Revenue Operations Program Manager](https://www.indeed.com/viewjob?jk=5a846c5598c2b2cd) — Cyera
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $100k–$130k/yr
+### [Business Development Representative – Home Care](https://www.indeed.com/viewjob?jk=5e1ce19bc01b3577) — FirstLight Home Care
+- 📍 **Location:** Marietta, GA, USA
+- 💰 **Salary:** $40k–$85k/yr
 - 🕒 **Posted:** 2026-12-19
 
-### [Account Manager, Manufacturing](https://www.indeed.com/viewjob?jk=ae87e18c67aaf126) — Grainger
-- 📍 **Location:** Norcross, GA, USA
-- 💰 **Salary:** $62k–$104k/yr
-- 🕒 **Posted:** 2026-12-19
-
-### [Outside Sales Representative](https://www.indeed.com/viewjob?jk=146dbe2a3ef5a4aa) — The Big Blue Box
-- 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $50k–$60k/yr
+### [Outside Sales Representative](https://www.indeed.com/viewjob?jk=09060b5b67c91f72) — Anchora Financial
+- 📍 **Location:** Marietta, GA, USA
+- 💰 **Salary:** $74k–$86k/yr
 - 🕒 **Posted:** 2026-12-19
