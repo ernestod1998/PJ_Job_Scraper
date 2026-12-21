@@ -1,6 +1,8 @@
 # 🏛 NEOGOV — State & Local Government Roles
-*Last updated: 2026-12-20 20:11 UTC*
+*Last updated: 2026-12-21 23:07 UTC*
 
-**0 new role(s)** since last run · 7 total in recent GovernmentJobs postings
+**1 new role(s)** since last run · 8 total in recent GovernmentJobs postings
 
-No new state/local-gov roles since the last run.
+### [Events Coordinator I/II - The Office of Economic Development & Cultural Affairs](https://www.governmentjobs.com/jobs/5584924-0/events-coordinator-i-ii-the-office-of-economic-development-cultural-affairs) — City of San Jose
+- 📍 **Location:** San Jose
+- 💰 **Salary:** $90,330.24 - $120,971.76 Annually
