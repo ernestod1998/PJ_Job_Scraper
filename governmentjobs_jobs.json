@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-21 23:07 UTC",
+  "scraped_at": "2026-12-22 21:36 UTC",
   "total": 8,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "City of Berkeley",
@@ -100,20 +100,7 @@
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "City of San Jose",
-      "title": "Events Coordinator I/II - The Office of Economic Development & Cultural Affairs",
-      "location": "San Jose",
-      "url": "https://www.governmentjobs.com/jobs/5584924-0/events-coordinator-i-ii-the-office-of-economic-development-cultural-affairs",
-      "date_posted": "",
-      "salary": "$90,330.24 - $120,971.76 Annually",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
