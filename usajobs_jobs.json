@@ -1,14 +1,40 @@
 {
-  "scraped_at": "2026-12-22 20:59 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": [],
+  "scraped_at": "2026-12-23 20:52 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "Veterans Health Administration",
+      "title": "Health Science Specialist- Research Project Coordinator",
+      "location": "Los Angeles, California",
+      "url": "https://www.usajobs.gov/job/897812100",
+      "date_posted": "2026-12-23",
+      "salary": "Starting at $71,957 Per year (GS 9)",
+      "ats": "USAJOBS",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Veterans Health Administration",
+      "title": "Health Science Specialist- Research Project Coordinator",
+      "location": "Los Angeles, California",
+      "url": "https://www.usajobs.gov/job/897812100",
+      "date_posted": "2026-12-23",
+      "salary": "Starting at $71,957 Per year (GS 9)",
+      "ats": "USAJOBS",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 12,
+    "location": 9,
     "stale": 0
   }
 }
