@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-23 00:52 UTC",
-  "total": 171,
-  "new_count": 166,
+  "scraped_at": "2026-12-23 02:09 UTC",
+  "total": 125,
+  "new_count": 14,
   "jobs": [
     {
       "company": "Trident Consulting",
@@ -15,10 +15,10 @@
       ]
     },
     {
-      "company": "J.R. Berry Search Group, Inc.",
-      "title": "Executive Assistant - Legal Department ($125k)",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502984764/",
+      "company": "start club",
+      "title": "Entry Level Event Coordinator",
+      "location": "Los Angeles Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4504627543/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -26,10 +26,22 @@
       ]
     },
     {
-      "company": "Filevine EU",
-      "title": "Manager, Field Marketing \u203a",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504626253/",
+      "company": "Kingston Technology",
+      "title": "Sales Account Manager, LATAM",
+      "location": "Fountain Valley, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504634203/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "salary": "$87,000.00/yr - $102,300.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SEPHORA",
+      "title": "Operations Associate - Part Time",
+      "location": "Glendale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505603307/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -71,33 +83,21 @@
       ]
     },
     {
-      "company": "Ideology Studio Inc.",
-      "title": "We\u2019re Hiring: Marketing & Content Coordinator",
-      "location": "Union City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498654978/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SewerAI",
-      "title": "Talent Coordinator",
-      "location": "Walnut Creek, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505494597/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$95,000.00/yr - $95,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Filevine EU",
       "title": "Manager, Field Marketing \u203a",
       "location": "San Francisco, CA",
       "url": "https://www.linkedin.com/jobs/view/4504623472/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Ideology Studio Inc.",
+      "title": "We\u2019re Hiring: Marketing & Content Coordinator",
+      "location": "Union City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498654978/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -116,12 +116,46 @@
       ]
     },
     {
+      "company": "SewerAI",
+      "title": "Talent Coordinator",
+      "location": "Walnut Creek, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505494597/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Hewlett Packard Enterprise",
       "title": "Inside Sales Account Manager II",
       "location": "Sunnyvale, CA",
       "url": "https://www.linkedin.com/jobs/view/4504570121/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Foxconn Interconnect Technology (FIT)",
+      "title": "Sales Account Manager",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4480295886/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Domu",
+      "title": "Customer Success Lead",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504620915/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "salary": "$150.00/yr - $225.00/yr",
       "feeds": [
         "general"
       ]
@@ -138,10 +172,45 @@
       ]
     },
     {
-      "company": "Scholastic",
-      "title": "Licensing Assistant",
+      "company": "Roo",
+      "title": "Revenue Operations Analyst",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505608432/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Calion Wealth Group",
+      "title": "Junior Sales Representative - Work from Home",
+      "location": "San Ramon, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504641097/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "salary": "$50,000.00/yr - $250,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Calion Wealth Group",
+      "title": "Junior Sales Representative - Work from Home",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504630511/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "salary": "$50,000.00/yr - $250,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "COGENT Infotech",
+      "title": "Communications Specialist",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505602095/",
+      "url": "https://www.linkedin.com/jobs/view/4504596990/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -160,6 +229,17 @@
       ]
     },
     {
+      "company": "Scholastic",
+      "title": "Licensing Assistant",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4505602095/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Pathstone",
       "title": "Executive Assistant",
       "location": "New York, NY",
@@ -171,22 +251,21 @@
       ]
     },
     {
-      "company": "Prospect Schools",
-      "title": "HR Operations Specialist",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505489721/",
+      "company": "Pets+People Consumer Products",
+      "title": "Social Media Manager",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4505608009/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
-      "salary": "$71,000.00/yr - $91,286.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Pets+People Consumer Products",
-      "title": "Social Media Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505608009/",
+      "company": "Royal Imports",
+      "title": "Inside Sales Representative \u2013 Customer Relations & Office Support",
+      "location": "Brooklyn, NY",
+      "url": "https://www.linkedin.com/jobs/view/4503560225/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -227,18 +306,6 @@
       ]
     },
     {
-      "company": "Lime",
-      "title": "Junior Operations Associate",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504625355/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$28.00/hr - $28.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Filevine EU",
       "title": "Manager, Field Marketing \u203a",
       "location": "Atlanta, GA",
@@ -250,10 +317,10 @@
       ]
     },
     {
-      "company": "ITW",
-      "title": "Strategic Account Manager",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505491759/",
+      "company": "Cogent Communications",
+      "title": "National Account Manager",
+      "location": "Atlanta Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4505616093/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -261,10 +328,10 @@
       ]
     },
     {
-      "company": "Cogent Communications",
-      "title": "National Account Manager",
-      "location": "Atlanta Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4505616093/",
+      "company": "ITW",
+      "title": "Strategic Account Manager",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4505491759/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -287,17 +354,6 @@
       "title": "CSR- In office Sales Representative",
       "location": "Norcross, GA",
       "url": "https://www.linkedin.com/jobs/view/4504638023/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "iSphere",
-      "title": "Information Technology Operations Specialist",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4494951378/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -448,43 +504,22 @@
       ]
     },
     {
-      "company": "Ibis Agency LA",
-      "title": "Junior Talent Coordinator",
+      "company": "Boomlions",
+      "title": "Entry Level Marketing Coordinator",
       "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504618536/",
+      "url": "https://www.linkedin.com/jobs/view/4503541877/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
+      "salary": "$3,800.00/mo - $4,475.00/mo",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "InfoCheck Solutions",
-      "title": "Revenue Operations Administrator",
-      "location": "Burbank, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504612538/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "JR286",
-      "title": "FlexPLM Operations Specialist",
-      "location": "Torrance, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504613599/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lynol Cooling Systems Inc",
-      "title": "B2B Marketing & Sales Coordinator",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504600668/",
+      "company": "Sphere Entertainment Co.",
+      "title": "Social Media Specialist (Temporary)",
+      "location": "Los Angeles Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4504613291/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -493,9 +528,9 @@
     },
     {
       "company": "Alpha School",
-      "title": "Campus Operations Coordinator, Alpha - $90,000/year USD",
+      "title": "Operations Coordinator, Alpha - $90,000/year USD",
       "location": "Torrance, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504602859/",
+      "url": "https://www.linkedin.com/jobs/view/4504621165/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "salary": "$90,000.00/yr - $90,000.00/yr",
@@ -517,35 +552,11 @@
     },
     {
       "company": "Alpha School",
-      "title": "Operations Coordinator, Alpha - $90,000/year USD",
+      "title": "Campus Operations Coordinator, Alpha - $90,000/year USD",
       "location": "Torrance, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504617320/",
+      "url": "https://www.linkedin.com/jobs/view/4504602859/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
-      "salary": "$90,000.00/yr - $90,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Razer",
-      "title": "Influencer Marketing Specialist",
-      "location": "Irvine, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505451853/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alpha School",
-      "title": "Literacy Program Coordinator, Alpha - $100,000/year USD",
-      "location": "Lake Forest, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504601885/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$100,000.00/yr - $100,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -563,13 +574,48 @@
       ]
     },
     {
-      "company": "Boomlions",
-      "title": "Entry Level Marketing Coordinator",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503541877/",
+      "company": "Alpha School",
+      "title": "Operations Coordinator, Alpha - $90,000/year USD",
+      "location": "Santa Monica, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504612492/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
-      "salary": "$3,800.00/mo - $4,475.00/mo",
+      "salary": "$90,000.00/yr - $90,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Alpha School",
+      "title": "Operations Coordinator, Alpha - $90,000/year USD",
+      "location": "Anaheim, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504624030/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "salary": "$90,000.00/yr - $90,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Alpha School",
+      "title": "School Operations Coordinator, Alpha - $90,000/year USD",
+      "location": "Anaheim, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504625079/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "salary": "$90,000.00/yr - $90,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Alpha School",
+      "title": "Operations Coordinator, Alpha - $90,000/year USD",
+      "location": "Torrance, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504617320/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
@@ -586,10 +632,10 @@
       ]
     },
     {
-      "company": "Rocket",
-      "title": "Executive Assistant I",
-      "location": "Lake Forest, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499522241/",
+      "company": "InfoCheck Solutions",
+      "title": "Revenue Operations Administrator",
+      "location": "Burbank, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504612538/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -630,73 +676,6 @@
       ]
     },
     {
-      "company": "Radiant",
-      "title": "Warehouse Operations Specialist",
-      "location": "El Segundo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504606504/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$33.00/hr - $45.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Sphere Entertainment Co.",
-      "title": "Social Media Specialist (Temporary)",
-      "location": "Los Angeles Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4504613291/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Sapporo USA",
-      "title": "Sales Representative",
-      "location": "Orange County, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505488144/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Schindler Elevator Corporation (U.S.)",
-      "title": "Sales Account Manager - Existing Installation",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497965677/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pilot Property Management, Inc.",
-      "title": "Client Experience Associate",
-      "location": "Irvine, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504620486/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Keystone Pacific Property Management",
-      "title": "Client Experience Associate",
-      "location": "Irvine, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505457854/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "ABM Industries",
       "title": "Strategic Account Manager - BNI West",
       "location": "Los Angeles, CA",
@@ -719,44 +698,10 @@
       ]
     },
     {
-      "company": "Advantech USA",
-      "title": "Inside Sales Representative",
-      "location": "Tustin, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498671178/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ganahl Lumber",
-      "title": "Counter Sales Representative",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505492011/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alpha School",
-      "title": "Operations Coordinator, Alpha - $90,000/year USD",
-      "location": "Santa Monica, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504612492/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$90,000.00/yr - $90,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cushman & Wakefield",
-      "title": "Transaction Coordinator",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505454996/",
+      "company": "JR286",
+      "title": "FlexPLM Operations Specialist",
+      "location": "Torrance, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504613599/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -779,51 +724,6 @@
       "title": "Administrative Coordinator/Word Processor",
       "location": "Alameda, CA",
       "url": "https://www.linkedin.com/jobs/view/4505494334/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$28.00/hr - $33.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "STGi",
-      "title": "Clinical Operations Assistant",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504622393/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Spottr Labs, Inc",
-      "title": "Growth & Marketing Associate",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4504605466/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "VetJobs",
-      "title": "Claim Operations Specialist - Walnut Creek, CA",
-      "location": "Walnut Creek, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504604599/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Business Operations Analyst",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505497123/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -853,58 +753,45 @@
       ]
     },
     {
+      "company": "Cisco",
+      "title": "Business Operations Analyst",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505497123/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "STGi",
+      "title": "Clinical Operations Assistant",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504622393/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "VetJobs",
+      "title": "Claim Operations Specialist - Walnut Creek, CA",
+      "location": "Walnut Creek, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504604599/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "TheKey",
       "title": "Account Manager",
       "location": "Walnut Creek, CA",
       "url": "https://www.linkedin.com/jobs/view/4504604946/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ARCH Premiers",
-      "title": "Entry-Level Business Development Representative",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504607577/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BizLink Group",
-      "title": "Technical Account Manager",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4492982883/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$140,000.00/yr - $160,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "HYFIX Spatial Intelligence, Inc",
-      "title": "Social Media Manager",
-      "location": "Santa Clara County, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504606346/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BizLink Group",
-      "title": "Technical Sales Account Manager",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4490363850/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$90,000.00/yr - $120,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -988,6 +875,17 @@
       ]
     },
     {
+      "company": "ARCH Premiers",
+      "title": "Entry-Level Business Development Representative",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504607577/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Trinus Corporation",
       "title": "Logistics Coordinator \u2013 IT Lab Operations",
       "location": "Santa Clara, CA",
@@ -1010,76 +908,10 @@
       ]
     },
     {
-      "company": "Cushman & Wakefield",
-      "title": "Transaction Coordinator",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505459798/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Delta Air Lines",
-      "title": "Business Operations Advanced Specialist, Media Network",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504619036/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Heartshare",
       "title": "Development Operations Coordinator",
       "location": "Brooklyn, NY",
       "url": "https://www.linkedin.com/jobs/view/4505482621/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Apex Companies",
-      "title": "Environmental Associate Project Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505451984/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Penske Media Corporation",
-      "title": "She Media: Temporary Media & Events Coordinator",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4504618530/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "WTW",
-      "title": "Associate Project Manager - Alternative Asset Insurance Solutions",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505491247/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CYLNDR Studios",
-      "title": "CYLNDR Studios Internship - Production Coordinator",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505476019/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -1098,76 +930,10 @@
       ]
     },
     {
-      "company": "Free Agency New York",
-      "title": "Marketing Coordinator",
+      "company": "Penske Media Corporation",
+      "title": "She Media: Temporary Media & Events Coordinator",
       "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4504606382/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Associate Allied Chemicals",
-      "title": "Administrative & Operations Assistant",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4503558071/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Confidential Company",
-      "title": "Executive Assistant / Travel Coordinator",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504494743/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Suffolk Construction",
-      "title": "Executive Assistant",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505462975/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BDO USA",
-      "title": "Executive Assistant",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503127889/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Joss Search",
-      "title": "Executive Assistant",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505492181/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Summit Staffing Partners",
-      "title": "Executive Assistant",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4460990198/",
+      "url": "https://www.linkedin.com/jobs/view/4504618530/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -1186,34 +952,25 @@
       ]
     },
     {
-      "company": "Traffic New York",
-      "title": "Charity Campaign Coordinator and Sales Team Lead",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4482781268/",
+      "company": "Associate Allied Chemicals",
+      "title": "Administrative & Operations Assistant",
+      "location": "Jersey City, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4503558071/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
+      "salary": "$55,000.00/yr - $75,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "ISC (Integrated Specialty Coverages, LLC)",
-      "title": "Business Development Representative- Insurance  (NY/NJ/MA/PA)",
+      "company": "Suffolk Construction",
+      "title": "Executive Assistant",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503533890/",
+      "url": "https://www.linkedin.com/jobs/view/4505462975/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Nodi",
-      "title": "Business Development Associate",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504607443/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
+      "salary": "$98,000.00/yr - $142,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -1223,94 +980,6 @@
       "title": "Sales Development Representative, New Initiatives",
       "location": "New York, NY",
       "url": "https://www.linkedin.com/jobs/view/4505477576/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AlwaysHired",
-      "title": "Sales Development Representative",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4504627018/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "OpenFortune \ud83e\udd60",
-      "title": "Business Development Representative",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503548414/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AlwaysHired",
-      "title": "Sales Development Representative",
-      "location": "Newark, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4504606882/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Milrose Consultants",
-      "title": "Inside Sales Representative",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505423513/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Enchant\u00e9 Accessories",
-      "title": "Sales Account Manager",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4505466843/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "GEICO",
-      "title": "Marketing Associate, Affiliates",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504608499/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Janus Henderson Investors",
-      "title": "Marketing Specialist - Macro & Customized Investing (MCI)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503525950/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jennifer Bett Communications",
-      "title": "Media Relations - Spring Intern",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4494923510/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -1329,21 +998,10 @@
       ]
     },
     {
-      "company": "StoryCorps",
-      "title": "Account Manager, StoryCorps Studios",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505472602/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Seated",
-      "title": "Account Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503536762/",
+      "company": "Enchant\u00e9 Accessories",
+      "title": "Sales Account Manager",
+      "location": "New York City Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4505466843/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -1395,10 +1053,10 @@
       ]
     },
     {
-      "company": "AbilityLinks",
-      "title": "AWS Account Manager, Commercial, Northeast",
+      "company": "Juicebox",
+      "title": "Enterprise Customer Success Manager",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504613710/",
+      "url": "https://www.linkedin.com/jobs/view/4505492157/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -1412,6 +1070,7 @@
       "url": "https://www.linkedin.com/jobs/view/4505489120/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
+      "salary": "$165,000.00/yr - $230,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -1423,1696 +1082,7 @@
       "url": "https://www.linkedin.com/jobs/view/4503537982/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Medtronic",
-      "title": "GYN Sales Representative - New York",
-      "location": "Manhattan, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500855413/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Juicebox",
-      "title": "Enterprise Customer Success Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505492157/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SWEET ROBO",
-      "title": "Sales Representative",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505464151/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Careers @Empower Community Care",
-      "title": "Specialty Sales Representative \u2013 Behavioral Health & Human Services Solutions",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505470870/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "My Big Three",
-      "title": "Public Relations Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505462576/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "RoadSync",
-      "title": "Implementation Specialist",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504619167/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Business Operations Analyst",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505480676/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alpha School",
-      "title": "Youth Program Coordinator, Alpha - $100,000/year USD",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504618285/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Gauld Health",
-      "title": "Digital Marketing Specialist",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4503538673/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Georgia Probate Law Group",
-      "title": "Client Experience Specialist",
-      "location": "Marietta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505469566/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "24 Seven Talent",
-      "title": "Content Marketing Manager",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505463697/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Osaic",
-      "title": "New Grad - Business Development Representative",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4497378956/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DoorDash",
-      "title": "Sales Development Representative",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4503559037/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Baxter International Inc.",
-      "title": "Associate Sales Representative, Acute Care (Atlanta Territory),",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505479236/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Medline",
-      "title": "Front Line Care Sales Representative - Atlanta",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4503539666/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Landscape Workshop",
-      "title": "Associate Account Manager",
-      "location": "Kennesaw, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504613176/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Customer Experience Customer Success Specialist",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505496133/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Venturi Supply",
-      "title": "Outside Sales Representative - Alabama, Louisiana, Mississippi",
-      "location": "Decatur, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505477994/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Collabera",
-      "title": "Business Operations Project Manager- Pharma",
-      "location": "North Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504606454/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Motion Recruitment",
-      "title": "Residence Life Operations Coordinator / Contract / Onsite / Chicago, IL",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505491457/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ida Lillie Psychotherapy and Wellness",
-      "title": "Administrative Coordinator",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504499711/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Northwestern Medicine",
-      "title": "Operations Coordinator SCL Inpatient Inventory Management Full Time Days",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4503544531/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Children of America",
-      "title": "Program Coordinator",
-      "location": "North Aurora, IL",
-      "url": "https://www.linkedin.com/jobs/view/4503540814/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "GEICO",
-      "title": "Marketing Associate, Affiliates",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504612229/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lifespace Communities, Inc.",
-      "title": "Independent Living Community Outreach Coordinator",
-      "location": "Lombard, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505477689/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Curaleaf",
-      "title": "Community Outreach Representative",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505486093/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Mack & Associates, Ltd.",
-      "title": "Sales & Marketing Coordinator (Part-Time)",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504603444/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cushman & Wakefield",
-      "title": "Operations Coordinator",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505461820/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Business Operations Analyst",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505486541/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DoorDash",
-      "title": "Sales Development Representative",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4503547404/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Rainbow Robotics",
-      "title": "Sales Development Representative",
-      "location": "Greater Chicago Area",
-      "url": "https://www.linkedin.com/jobs/view/4503557172/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Luye Pharma USA Ltd.",
-      "title": "Psychiatric Account Manager - Chicago IL",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4479092472/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Chase & Associates",
-      "title": "Key Account Manager",
-      "location": "Greater Chicago Area",
-      "url": "https://www.linkedin.com/jobs/view/4504471993/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "VelocityEHS",
-      "title": "Mid-Market Account Manager",
-      "location": "Greater Chicago Area",
-      "url": "https://www.linkedin.com/jobs/view/4505455936/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Chervon North America, Inc",
-      "title": "National Account Manager, Ace Hardware Ecommerce",
-      "location": "Naperville, IL",
-      "url": "https://www.linkedin.com/jobs/view/4502790222/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "StoneX Group Inc.",
-      "title": "Client Onboarding Lead",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4503550511/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Filter Services Inc",
-      "title": "Outside Sales Representative",
-      "location": "Des Plaines, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505473709/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Xylem",
-      "title": "Flygt Industrial Sales Representative",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504056757/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Mack & Associates, Ltd.",
-      "title": "Business Development Representative",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504494941/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Xeris Pharmaceuticals, Inc.",
-      "title": "Account Representative, Inside Sales",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4503548443/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Puremind",
-      "title": "Outside Sales Representative",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504613199/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Careers @Empower Community Care",
-      "title": "Specialty Sales Representative \u2013 Behavioral Health & Human Services Solutions",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505475422/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Mack & Associates, Ltd.",
-      "title": "Receptionist / Junior Executive Assistant",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504609326/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
-  "new_jobs": [
-    {
-      "company": "Trident Consulting",
-      "title": "Project Coordinator",
-      "location": "Pomona, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505493477/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "J.R. Berry Search Group, Inc.",
-      "title": "Executive Assistant - Legal Department ($125k)",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502984764/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Filevine EU",
-      "title": "Manager, Field Marketing \u203a",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504626253/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Intuitive",
-      "title": "Project Coordinator",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505606301/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$104,400.00/yr - $176,600.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ArchKey",
-      "title": "Associate Project Manager, Construction Technologies",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505491839/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SOCOTEC US",
-      "title": "Administrative Coordinator/Word Processor",
-      "location": "Alameda, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505601110/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ideology Studio Inc.",
-      "title": "We\u2019re Hiring: Marketing & Content Coordinator",
-      "location": "Union City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498654978/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SewerAI",
-      "title": "Talent Coordinator",
-      "location": "Walnut Creek, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505494597/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$95,000.00/yr - $95,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Filevine EU",
-      "title": "Manager, Field Marketing \u203a",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504623472/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cultivar Group",
-      "title": "Account Manager - Landscaping",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505497704/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hewlett Packard Enterprise",
-      "title": "Inside Sales Account Manager II",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504570121/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Amazon Web Services (AWS)",
-      "title": "Cloud Technical Account Manager, ES - NAMER - US-AUTOMFG",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505605110/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Scholastic",
-      "title": "Licensing Assistant",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505602095/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Burson",
-      "title": "Executive Assistant, Burson Creative Suite",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503565059/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pathstone",
-      "title": "Executive Assistant",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505611122/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Prospect Schools",
-      "title": "HR Operations Specialist",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505489721/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$71,000.00/yr - $91,286.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pets+People Consumer Products",
-      "title": "Social Media Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505608009/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Forza Group",
-      "title": "Assistant Project Manager/ Project Engineer - Electrical",
-      "location": "Marietta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505616123/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DJS Financial Services",
-      "title": "Business Operations Specialist",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505492654/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lime",
-      "title": "Junior Operations Associate",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504625355/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$28.00/hr - $28.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Filevine EU",
-      "title": "Manager, Field Marketing \u203a",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504610888/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ITW",
-      "title": "Strategic Account Manager",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505491759/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cogent Communications",
-      "title": "National Account Manager",
-      "location": "Atlanta Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4505616093/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fred Loya Insurance Agency",
-      "title": "CSR- In office Sales Representative",
-      "location": "Lawrenceville, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504622696/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fred Loya Insurance Agency",
-      "title": "CSR- In office Sales Representative",
-      "location": "Norcross, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504638023/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "iSphere",
-      "title": "Information Technology Operations Specialist",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4494951378/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Elantis",
-      "title": "Field Marketing Specialist I",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4503766619/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Filevine EU",
-      "title": "Event Operations Coordinator \u203a",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504611810/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Morgan Stanley",
-      "title": "Client Relationship Analyst",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504614695/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ferrara",
-      "title": "Account Manager, Kroger",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505491873/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fortinet",
-      "title": "Named Regional Account Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505496528/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fortinet",
-      "title": "Major Account Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505601296/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ITW",
-      "title": "Strategic Account Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505601210/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504615920/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504621653/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504631320/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504637016/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Integrated Resources, Inc ( IRI )",
-      "title": "Construction project coordinator",
-      "location": "Pomona, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505492448/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cresa",
-      "title": "Assistant Project Manager",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505474915/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ibis Agency LA",
-      "title": "Junior Talent Coordinator",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504618536/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "InfoCheck Solutions",
-      "title": "Revenue Operations Administrator",
-      "location": "Burbank, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504612538/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "JR286",
-      "title": "FlexPLM Operations Specialist",
-      "location": "Torrance, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504613599/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lynol Cooling Systems Inc",
-      "title": "B2B Marketing & Sales Coordinator",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504600668/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alpha School",
-      "title": "Campus Operations Coordinator, Alpha - $90,000/year USD",
-      "location": "Torrance, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504602859/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$90,000.00/yr - $90,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Robert Half",
-      "title": "Advertising Coordinator",
-      "location": "El Segundo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504621084/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$22.00/hr - $24.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alpha School",
-      "title": "Operations Coordinator, Alpha - $90,000/year USD",
-      "location": "Torrance, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504617320/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$90,000.00/yr - $90,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Razer",
-      "title": "Influencer Marketing Specialist",
-      "location": "Irvine, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505451853/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alpha School",
-      "title": "Literacy Program Coordinator, Alpha - $100,000/year USD",
-      "location": "Lake Forest, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504601885/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$100,000.00/yr - $100,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alpha School",
-      "title": "School Operations Coordinator, Alpha - $90,000/year USD",
-      "location": "Torrance, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504606777/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$90,000.00/yr - $90,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Boomlions",
-      "title": "Entry Level Marketing Coordinator",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503541877/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$3,800.00/mo - $4,475.00/mo",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "St. John's Community Health",
-      "title": "Administrative Coordinator",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500541681/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Rocket",
-      "title": "Executive Assistant I",
-      "location": "Lake Forest, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499522241/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CTC Global",
-      "title": "Executive Assistant",
-      "location": "Irvine, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504618168/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Maxima",
-      "title": "Sales Development Representative",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505475506/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cast & Crew",
-      "title": "Business Development Representative",
-      "location": "Burbank, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504627137/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Radiant",
-      "title": "Warehouse Operations Specialist",
-      "location": "El Segundo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504606504/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$33.00/hr - $45.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Sphere Entertainment Co.",
-      "title": "Social Media Specialist (Temporary)",
-      "location": "Los Angeles Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4504613291/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Sapporo USA",
-      "title": "Sales Representative",
-      "location": "Orange County, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505488144/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Schindler Elevator Corporation (U.S.)",
-      "title": "Sales Account Manager - Existing Installation",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497965677/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pilot Property Management, Inc.",
-      "title": "Client Experience Associate",
-      "location": "Irvine, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504620486/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Keystone Pacific Property Management",
-      "title": "Client Experience Associate",
-      "location": "Irvine, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505457854/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Clariant",
-      "title": "Account Manager, Industrial Lubricants",
-      "location": "El Segundo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505490114/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Advantech USA",
-      "title": "Inside Sales Representative",
-      "location": "Tustin, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498671178/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ganahl Lumber",
-      "title": "Counter Sales Representative",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505492011/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alpha School",
-      "title": "Operations Coordinator, Alpha - $90,000/year USD",
-      "location": "Santa Monica, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504612492/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$90,000.00/yr - $90,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cushman & Wakefield",
-      "title": "Transaction Coordinator",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505454996/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lawrence Livermore National Laboratory",
-      "title": "Mission Partner Sites IT Operations Associate - ACTIVE SECURITY CLEARANCE REQUIRED",
-      "location": "Livermore, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505481678/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SOCOTEC",
-      "title": "Administrative Coordinator/Word Processor",
-      "location": "Alameda, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505494334/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$28.00/hr - $33.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "STGi",
-      "title": "Clinical Operations Assistant",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504622393/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Spottr Labs, Inc",
-      "title": "Growth & Marketing Associate",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4504605466/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "VetJobs",
-      "title": "Claim Operations Specialist - Walnut Creek, CA",
-      "location": "Walnut Creek, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504604599/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Business Operations Analyst",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505497123/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PagerDuty",
-      "title": "Event Marketing Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505492136/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Maxima",
-      "title": "Sales Development Representative",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505476474/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TheKey",
-      "title": "Account Manager",
-      "location": "Walnut Creek, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504604946/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ARCH Premiers",
-      "title": "Entry-Level Business Development Representative",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504607577/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BizLink Group",
-      "title": "Technical Account Manager",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4492982883/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$140,000.00/yr - $160,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "HYFIX Spatial Intelligence, Inc",
-      "title": "Social Media Manager",
-      "location": "Santa Clara County, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504606346/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BizLink Group",
-      "title": "Technical Sales Account Manager",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4490363850/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$90,000.00/yr - $120,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Galderma",
-      "title": "Account Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505492520/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Galderma",
-      "title": "Account Manager",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505493459/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Goodwin Recruiting",
-      "title": "Account Manager JN -122026-184595",
-      "location": "Walnut Creek, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499799369/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Arista Networks",
-      "title": "Major Account Manager - South/ East Bay",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4461698961/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FANUC America Corporation",
-      "title": "Strategic Account Manager - AI, Robotics, & Emerging Technologies",
-      "location": "Union City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505481753/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Arista Networks",
-      "title": "Major Account Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4454482344/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vinci",
-      "title": "Technical Customer Success Manager",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505486182/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "salary": "$130,000.00/yr - $150,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Trinus Corporation",
-      "title": "Logistics Coordinator \u2013 IT Lab Operations",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503541669/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Business Operations Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505485617/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cushman & Wakefield",
-      "title": "Transaction Coordinator",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505459798/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Delta Air Lines",
-      "title": "Business Operations Advanced Specialist, Media Network",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504619036/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Heartshare",
-      "title": "Development Operations Coordinator",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505482621/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Apex Companies",
-      "title": "Environmental Associate Project Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505451984/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Penske Media Corporation",
-      "title": "She Media: Temporary Media & Events Coordinator",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4504618530/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "WTW",
-      "title": "Associate Project Manager - Alternative Asset Insurance Solutions",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505491247/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CYLNDR Studios",
-      "title": "CYLNDR Studios Internship - Production Coordinator",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505476019/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AHRC New York City",
-      "title": "Francis of Paola ELC-Program Coordinator",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505492588/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Free Agency New York",
-      "title": "Marketing Coordinator",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4504606382/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Associate Allied Chemicals",
-      "title": "Administrative & Operations Assistant",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4503558071/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Confidential Company",
-      "title": "Executive Assistant / Travel Coordinator",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504494743/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Suffolk Construction",
-      "title": "Executive Assistant",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505462975/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BDO USA",
-      "title": "Executive Assistant",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503127889/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Joss Search",
-      "title": "Executive Assistant",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505492181/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Summit Staffing Partners",
-      "title": "Executive Assistant",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4460990198/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "D&D Consulting Group",
-      "title": "Marketing Communications Consultant",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4501493257/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Traffic New York",
-      "title": "Charity Campaign Coordinator and Sales Team Lead",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4482781268/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ISC (Integrated Specialty Coverages, LLC)",
-      "title": "Business Development Representative- Insurance  (NY/NJ/MA/PA)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503533890/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Nodi",
-      "title": "Business Development Associate",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504607443/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verse Medical",
-      "title": "Sales Development Representative, New Initiatives",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505477576/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AlwaysHired",
-      "title": "Sales Development Representative",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4504627018/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
+      "salary": "$102,000.00/yr - $120,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -3131,6 +1101,17 @@
     {
       "company": "AlwaysHired",
       "title": "Sales Development Representative",
+      "location": "New York City Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4504627018/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AlwaysHired",
+      "title": "Sales Development Representative",
       "location": "Newark, NJ",
       "url": "https://www.linkedin.com/jobs/view/4504606882/",
       "date_posted": "2026-12-22",
@@ -3140,208 +1121,10 @@
       ]
     },
     {
-      "company": "Enchant\u00e9 Accessories",
-      "title": "Sales Account Manager",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4505466843/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "GEICO",
-      "title": "Marketing Associate, Affiliates",
+      "company": "Milrose Consultants",
+      "title": "Inside Sales Representative",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504608499/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jennifer Bett Communications",
-      "title": "Media Relations - Spring Intern",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4494923510/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Titan",
-      "title": "Social Media Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505481544/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "StoryCorps",
-      "title": "Account Manager, StoryCorps Studios",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505472602/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Seated",
-      "title": "Account Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503536762/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Delta Dental Ins.",
-      "title": "Key Account Manager - Albany, NY",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505485700/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Stryker",
-      "title": "Arterial Account Manager - NYC Metro - Peripheral Vascular",
-      "location": "Hoboken, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4492111161/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PIMCO",
-      "title": "Intermediary Account Manager - Growth Markets",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4464161032/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AbilityLinks",
-      "title": "AWS Account Manager, Commercial, Northeast",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504613710/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Juicebox",
-      "title": "Customer Success Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505489120/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Checkout.com",
-      "title": "Technical Account Manager - Crypo & iGaming",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503537982/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Medtronic",
-      "title": "GYN Sales Representative - New York",
-      "location": "Manhattan, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500855413/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Juicebox",
-      "title": "Enterprise Customer Success Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505492157/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SWEET ROBO",
-      "title": "Sales Representative",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505464151/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Careers @Empower Community Care",
-      "title": "Specialty Sales Representative \u2013 Behavioral Health & Human Services Solutions",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505470870/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "My Big Three",
-      "title": "Public Relations Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505462576/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "RoadSync",
-      "title": "Implementation Specialist",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504619167/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Business Operations Analyst",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505480676/",
+      "url": "https://www.linkedin.com/jobs/view/4505423513/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -3353,39 +1136,6 @@
       "title": "Youth Program Coordinator, Alpha - $100,000/year USD",
       "location": "Atlanta, GA",
       "url": "https://www.linkedin.com/jobs/view/4504618285/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Gauld Health",
-      "title": "Digital Marketing Specialist",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4503538673/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Georgia Probate Law Group",
-      "title": "Client Experience Specialist",
-      "location": "Marietta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505469566/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "24 Seven Talent",
-      "title": "Content Marketing Manager",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505463697/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -3426,10 +1176,10 @@
       ]
     },
     {
-      "company": "Medline",
-      "title": "Front Line Care Sales Representative - Atlanta",
+      "company": "RoadSync",
+      "title": "Implementation Specialist",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4503539666/",
+      "url": "https://www.linkedin.com/jobs/view/4504619167/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -3437,10 +1187,21 @@
       ]
     },
     {
-      "company": "Landscape Workshop",
-      "title": "Associate Account Manager",
-      "location": "Kennesaw, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504613176/",
+      "company": "Cisco",
+      "title": "Business Operations Analyst",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4505480676/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "24 Seven Talent",
+      "title": "Content Marketing Manager",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4505463697/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -3459,54 +1220,10 @@
       ]
     },
     {
-      "company": "Venturi Supply",
-      "title": "Outside Sales Representative - Alabama, Louisiana, Mississippi",
-      "location": "Decatur, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505477994/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Collabera",
-      "title": "Business Operations Project Manager- Pharma",
-      "location": "North Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504606454/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Motion Recruitment",
-      "title": "Residence Life Operations Coordinator / Contract / Onsite / Chicago, IL",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505491457/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ida Lillie Psychotherapy and Wellness",
-      "title": "Administrative Coordinator",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504499711/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Northwestern Medicine",
-      "title": "Operations Coordinator SCL Inpatient Inventory Management Full Time Days",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4503544531/",
+      "company": "Medline",
+      "title": "Front Line Care Sales Representative - Atlanta",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4503539666/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -3525,10 +1242,21 @@
       ]
     },
     {
-      "company": "GEICO",
-      "title": "Marketing Associate, Affiliates",
+      "company": "Motion Recruitment",
+      "title": "Residence Life Operations Coordinator / Contract / Onsite / Chicago, IL",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504612229/",
+      "url": "https://www.linkedin.com/jobs/view/4505491457/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Alpha School",
+      "title": "Reading Program Coordinator, Alpha - $120,000/year USD",
+      "location": "Joliet, IL",
+      "url": "https://www.linkedin.com/jobs/view/4504621205/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -3558,39 +1286,6 @@
       ]
     },
     {
-      "company": "Mack & Associates, Ltd.",
-      "title": "Sales & Marketing Coordinator (Part-Time)",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504603444/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cushman & Wakefield",
-      "title": "Operations Coordinator",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505461820/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Business Operations Analyst",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505486541/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "DoorDash",
       "title": "Sales Development Representative",
       "location": "Chicago, IL",
@@ -3613,32 +1308,21 @@
       ]
     },
     {
+      "company": "Cisco",
+      "title": "Business Operations Analyst",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4505486541/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Luye Pharma USA Ltd.",
       "title": "Psychiatric Account Manager - Chicago IL",
       "location": "Chicago, IL",
       "url": "https://www.linkedin.com/jobs/view/4479092472/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Chase & Associates",
-      "title": "Key Account Manager",
-      "location": "Greater Chicago Area",
-      "url": "https://www.linkedin.com/jobs/view/4504471993/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "VelocityEHS",
-      "title": "Mid-Market Account Manager",
-      "location": "Greater Chicago Area",
-      "url": "https://www.linkedin.com/jobs/view/4505455936/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -3668,6 +1352,17 @@
       ]
     },
     {
+      "company": "Xeris Pharmaceuticals, Inc.",
+      "title": "Account Representative, Inside Sales",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4503548443/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Filter Services Inc",
       "title": "Outside Sales Representative",
       "location": "Des Plaines, IL",
@@ -3690,39 +1385,6 @@
       ]
     },
     {
-      "company": "Mack & Associates, Ltd.",
-      "title": "Business Development Representative",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504494941/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Xeris Pharmaceuticals, Inc.",
-      "title": "Account Representative, Inside Sales",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4503548443/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Puremind",
-      "title": "Outside Sales Representative",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504613199/",
-      "date_posted": "2026-12-22",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Careers @Empower Community Care",
       "title": "Specialty Sales Representative \u2013 Behavioral Health & Human Services Solutions",
       "location": "Chicago, IL",
@@ -3732,12 +1394,164 @@
       "feeds": [
         "general"
       ]
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "start club",
+      "title": "Entry Level Event Coordinator",
+      "location": "Los Angeles Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4504627543/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
     },
     {
-      "company": "Mack & Associates, Ltd.",
-      "title": "Receptionist / Junior Executive Assistant",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504609326/",
+      "company": "Kingston Technology",
+      "title": "Sales Account Manager, LATAM",
+      "location": "Fountain Valley, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504634203/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "salary": "$87,000.00/yr - $102,300.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SEPHORA",
+      "title": "Operations Associate - Part Time",
+      "location": "Glendale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505603307/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Foxconn Interconnect Technology (FIT)",
+      "title": "Sales Account Manager",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4480295886/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Domu",
+      "title": "Customer Success Lead",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504620915/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "salary": "$150.00/yr - $225.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Roo",
+      "title": "Revenue Operations Analyst",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505608432/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Calion Wealth Group",
+      "title": "Junior Sales Representative - Work from Home",
+      "location": "San Ramon, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504641097/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "salary": "$50,000.00/yr - $250,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Calion Wealth Group",
+      "title": "Junior Sales Representative - Work from Home",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504630511/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "salary": "$50,000.00/yr - $250,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "COGENT Infotech",
+      "title": "Communications Specialist",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4504596990/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Royal Imports",
+      "title": "Inside Sales Representative \u2013 Customer Relations & Office Support",
+      "location": "Brooklyn, NY",
+      "url": "https://www.linkedin.com/jobs/view/4503560225/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Alpha School",
+      "title": "Operations Coordinator, Alpha - $90,000/year USD",
+      "location": "Torrance, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504621165/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "salary": "$90,000.00/yr - $90,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Alpha School",
+      "title": "Operations Coordinator, Alpha - $90,000/year USD",
+      "location": "Anaheim, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504624030/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "salary": "$90,000.00/yr - $90,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Alpha School",
+      "title": "School Operations Coordinator, Alpha - $90,000/year USD",
+      "location": "Anaheim, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504625079/",
+      "date_posted": "2026-12-22",
+      "ats": "LinkedIn",
+      "salary": "$90,000.00/yr - $90,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Alpha School",
+      "title": "Reading Program Coordinator, Alpha - $120,000/year USD",
+      "location": "Joliet, IL",
+      "url": "https://www.linkedin.com/jobs/view/4504621205/",
       "date_posted": "2026-12-22",
       "ats": "LinkedIn",
       "feeds": [
@@ -3749,7 +1563,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 44,
+    "location": 39,
     "stale": 0
   }
 }
