@@ -1,32 +1,8 @@
 {
-  "scraped_at": "2026-12-22 21:36 UTC",
-  "total": 8,
-  "new_count": 0,
+  "scraped_at": "2026-12-23 21:24 UTC",
+  "total": 5,
+  "new_count": 1,
   "jobs": [
-    {
-      "company": "City of Berkeley",
-      "title": "Community Development Project Coordinator (Temporary)",
-      "location": "Berkeley, CA",
-      "url": "https://www.governmentjobs.com/jobs/5566661-0/community-development-project-coordinator-temporary",
-      "date_posted": "",
-      "salary": "$119,676.34 - $144,697.90 Annually",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "City of El Monte",
-      "title": "Program Coordinator",
-      "location": "El Monte, CA",
-      "url": "https://www.governmentjobs.com/jobs/5567644-0/program-coordinator",
-      "date_posted": "",
-      "salary": "",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    },
     {
       "company": "City of Redondo Beach",
       "title": "Program Coordinator (Part-Time) - Teen Center",
@@ -40,24 +16,12 @@
       ]
     },
     {
-      "company": "City of Huntington Beach",
-      "title": "PROGRAM COORDINATOR (Part Time) - RENTALS & EVENTS",
-      "location": "Huntington Beach, CA",
-      "url": "https://www.governmentjobs.com/jobs/5564964-0/program-coordinator-part-time-rentals-events",
+      "company": "County of San Mateo",
+      "title": "Program Coordinator I - Probation Department (County Promotional Only)",
+      "location": "County of San Mateo, CA",
+      "url": "https://www.governmentjobs.com/jobs/5582358-0/program-coordinator-i-probation-department-county-promotional-only",
       "date_posted": "",
-      "salary": "$19.62 - $26.30 Hourly",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "City of Huntington Beach",
-      "title": "PROGRAM COORDINATOR (Part Time) - Beach Parking & Camping",
-      "location": "Huntington Beach, CA",
-      "url": "https://www.governmentjobs.com/jobs/5564919-0/program-coordinator-part-time-beach-parking-camping",
-      "date_posted": "",
-      "salary": "$19.62 - $26.30 Hourly",
+      "salary": "$93,808.00 - $117,270.40 Annually",
       "ats": "NEOGOV",
       "feeds": [
         "general"
@@ -100,7 +64,20 @@
       ]
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "County of San Mateo",
+      "title": "Program Coordinator I - Probation Department (County Promotional Only)",
+      "location": "County of San Mateo, CA",
+      "url": "https://www.governmentjobs.com/jobs/5582358-0/program-coordinator-i-probation-department-county-promotional-only",
+      "date_posted": "",
+      "salary": "$93,808.00 - $117,270.40 Annually",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,

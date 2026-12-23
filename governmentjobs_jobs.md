@@ -1,6 +1,8 @@
 # 🏛 NEOGOV — State & Local Government Roles
-*Last updated: 2026-12-22 21:36 UTC*
+*Last updated: 2026-12-23 21:24 UTC*
 
-**0 new role(s)** since last run · 8 total in recent GovernmentJobs postings
+**1 new role(s)** since last run · 5 total in recent GovernmentJobs postings
 
-No new state/local-gov roles since the last run.
+### [Program Coordinator I - Probation Department (County Promotional Only)](https://www.governmentjobs.com/jobs/5582358-0/program-coordinator-i-probation-department-county-promotional-only) — County of San Mateo
+- 📍 **Location:** County of San Mateo, CA
+- 💰 **Salary:** $93,808.00 - $117,270.40 Annually
