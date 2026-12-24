@@ -1,209 +1,200 @@
 # 🟦 Indeed — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-12-24 00:43 UTC*
+*Last updated: 2026-12-24 07:49 UTC*
 
-**42 new role(s)** since last run · 106 total in last 24h
+**40 new role(s)** since last run · 118 total in last 24h
 
-### [Project Coordinator - Service Plumbing](https://www.indeed.com/viewjob?jk=91f7f9f7b65d9ce7) — ACCO Engineered Systems
-- 📍 **Location:** El Segundo, CA, USA
-- 💰 **Salary:** $26.92–$33.65/hr
-- 🕒 **Posted:** 2026-12-23
-
-### [Security Account Manager](https://www.indeed.com/viewjob?jk=016a90f58fd93247) — RMI Intl.
-- 📍 **Location:** Paramount, CA, USA
-- 💰 **Salary:** $70k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [E-Commerce & Digital Marketing Manager](https://www.indeed.com/viewjob?jk=9a3508eecaa34a19) — Karo Studios
-- 📍 **Location:** Burbank, CA, USA
-- 💰 **Salary:** $60k–$70k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Project Coordinator - Service Plumbing](https://www.indeed.com/viewjob?jk=9a9c4e38a6e19037) — ACCO Engineered Systems
+### [Project Coordinator](https://www.indeed.com/viewjob?jk=19d9e31636832834) — Ecos
 - 📍 **Location:** Cypress, CA, USA
-- 💰 **Salary:** $26.92–$33.65/hr
+- 💰 **Salary:** $28–$31/hr
 - 🕒 **Posted:** 2026-12-23
 
-### [Work from home office and operations coordinator](https://www.indeed.com/viewjob?jk=6d87f3f5f07295d1) — BENIZ
-- 📍 **Location:** Irvine, CA, USA
-- 💰 **Salary:** $71k–$76k/yr
+### [Recruiting Operations Specialist](https://www.indeed.com/viewjob?jk=74488bd9eff6d3fc) — CHAOS Industries
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $47–$70/hr
 - 🕒 **Posted:** 2026-12-23
 
-### [Sales Development Representative](https://www.indeed.com/viewjob?jk=35ca8a06819d22ba) — Cie
-- 📍 **Location:** Irvine, CA, USA
+### [Entry Level Marketing Coordinator](https://www.indeed.com/viewjob?jk=332d56a491a7d86c) — Lorygen Group
+- 📍 **Location:** Los Angeles, CA, USA
 - 🕒 **Posted:** 2026-12-23
 
-### [Inside Sales Representative](https://www.indeed.com/viewjob?jk=c9911ba8ddae4dc7) — QXO
-- 📍 **Location:** Santa Ana, CA, USA
-- 💰 **Salary:** $17.91–$34.33/hr
+### [Account Manager-Logistics](https://www.indeed.com/viewjob?jk=5b9f85897bccea9a) — OCEAN ALLIANCE LOGISTICS LLC
+- 📍 **Location:** Long Beach, CA, USA
+- 💰 **Salary:** $80k–$105k/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Assistant Project Manager - Civil Engineering -Land Development](https://www.indeed.com/viewjob?jk=caef080256ed1926) — Fuscoe Engineering, Inc.
-- 📍 **Location:** Irvine, CA, USA
-- 💰 **Salary:** $105k–$125k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Customer Success Manager](https://www.indeed.com/viewjob?jk=cebdeb0ec1673104) — Airwallex
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $100k–$140k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Inside Sales Representative - Overlay Quota](https://www.indeed.com/viewjob?jk=149dd904dcc32331) — Adobe
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $125k–$233k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Community Outreach Specialist](https://www.indeed.com/viewjob?jk=764a23337d22dc4c) — Upward Health
-- 📍 **Location:** Alameda, CA, USA
-- 💰 **Salary:** $23–$26/hr
-- 🕒 **Posted:** 2026-12-23
-
-### [Community Manager](https://www.indeed.com/viewjob?jk=0400b63c43f0e311) — Asset Living
-- 📍 **Location:** Dublin, CA, USA
-- 💰 **Salary:** $78k–$80k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Growth Marketing Manager](https://www.indeed.com/viewjob?jk=8e14b787750414f3) — Art of Comfort
-- 📍 **Location:** Pleasanton, CA, USA
+### [Specialty Account Manager, AUVELITY (Burbank, CA)](https://www.indeed.com/viewjob?jk=81727a7e6a451446) — Axsome Therapeutics, Inc.
+- 📍 **Location:** Glendale, CA, USA
 - 💰 **Salary:** $100k–$160k/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Sales Development Representative](https://www.indeed.com/viewjob?jk=e975d375457f63cf) — Pacific Coast Executives
-- 📍 **Location:** Hayward, CA, USA
-- 💰 **Salary:** $52k–$63k/yr
+### [Branch Operations Associate Manager Larchmont Village](https://www.indeed.com/viewjob?jk=365ed5626698ae4f) — Wells Fargo
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $26.75–$40.50/hr
 - 🕒 **Posted:** 2026-12-23
 
-### [Executive Operations Coordinator – Home Health](https://www.indeed.com/viewjob?jk=983a47db7da46b56) — Health Link Home Health Agency
+### [Social Media Manager](https://www.indeed.com/viewjob?jk=42d9004bed1ba59a) — PragerU
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $75k–$95k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Field Sales Representative III, Retail, Google Cloud](https://www.indeed.com/viewjob?jk=c867d4ae03fb94fd) — Google
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $118k–$171k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Sales Development Representative](https://www.indeed.com/viewjob?jk=311d21f6c5353868) — Slide
+- 📍 **Location:** Orange, CA, USA
+- 💰 **Salary:** $40k–$50k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Communications Assistant- Immediate Start](https://www.indeed.com/viewjob?jk=b06e2546469aa9bf) — Lorygen Group
+- 📍 **Location:** Los Angeles, CA, USA
+- 🕒 **Posted:** 2026-12-23
+
+### [Legal Executive Assistant - Disputes](https://www.indeed.com/viewjob?jk=f128684b6a43e124) — DLA Piper
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $45.32–$60.06/hr
+- 🕒 **Posted:** 2026-12-23
+
+### [Account Manager](https://www.indeed.com/viewjob?jk=5456762d66acde9a) — Acrisure LLC
+- 📍 **Location:** Costa Mesa, CA, USA
+- 💰 **Salary:** $70k–$95k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Facility Account Manager](https://www.indeed.com/viewjob?jk=96a012ba66d74edb) — Able Services
+- 📍 **Location:** Newport Beach, CA, USA
+- 💰 **Salary:** $80k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Account Manager (SSO Division – Location: Irvine, CA)](https://www.indeed.com/viewjob?jk=97b572792cbb409f) — Parker Hannifin
+- 📍 **Location:** Irvine, CA, USA
+- 💰 **Salary:** $123k–$215k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Specialty Account Manager, AUVELITY (Anaheim, CA)](https://www.indeed.com/viewjob?jk=cc249d5604fc2387) — Axsome Therapeutics, Inc.
+- 📍 **Location:** Orange, CA, USA
+- 💰 **Salary:** $100k–$160k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Part-Time Inside Sales Representative (Sales Opener)](https://www.indeed.com/viewjob?jk=901d83b12e1f4ffb) — Guardian Tax
+- 📍 **Location:** Irvine, CA, USA
+- 💰 **Salary:** $18–$46/hr
+- 🕒 **Posted:** 2026-12-23
+
+### [New PSA Service Sales Representative 2](https://www.indeed.com/viewjob?jk=3c821aca29e0681a) — Johnson Controls
+- 📍 **Location:** Huntington Beach, CA, USA
+- 💰 **Salary:** $52k–$78k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Onsite Community Manager LIHTC/HOME - Bonterra](https://www.indeed.com/viewjob?jk=07ea15ee575e764f) — Quality Management Group
+- 📍 **Location:** Brea, CA, USA
+- 💰 **Salary:** $29.85–$31.85/hr
+- 🕒 **Posted:** 2026-12-23
+
+### [Social Worker (Program Coordinator)-HPACT](https://www.indeed.com/viewjob?jk=cac01de9518e935d) — US Department of Veterans Affairs
+- 📍 **Location:** Oakland, CA, USA
+- 💰 **Salary:** $126k–$164k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Program Coordinator – POWER](https://www.indeed.com/viewjob?jk=1d3ada3912015b4c) — Build It Green
+- 📍 **Location:** Oakland, CA, USA
+- 💰 **Salary:** $37.98–$40.38/hr
+- 🕒 **Posted:** 2026-12-23
+
+### [Field Marketing Manager](https://www.indeed.com/viewjob?jk=900c2c4ff4320c74) — ORB
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $40–$55/hr
+- 💰 **Salary:** $145k–$195k/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Assistant Project Manager](https://www.indeed.com/viewjob?jk=a1072397b31133e8) — UG2
+### [Service Account Manager NALA](https://www.indeed.com/viewjob?jk=84da8917f934a16c) — Topcon
+- 📍 **Location:** Livermore, CA, USA
+- 💰 **Salary:** $109k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Sales Operations Analyst](https://www.indeed.com/viewjob?jk=35ed32feb9a5279d) — Ambient.ai
+- 📍 **Location:** Redwood City, CA, USA
+- 💰 **Salary:** $90k–$115k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Sales Development Representative (SDR) - San Francisco Bay Area](https://www.indeed.com/viewjob?jk=f01973b54bf19dab) — DCL Logistics
+- 📍 **Location:** Fremont, CA, USA
+- 💰 **Salary:** $32.69–$39.42/hr
+- 🕒 **Posted:** 2026-12-23
+
+### [Customer Service Representative (CSR) / Customer Experience Specialist](https://www.indeed.com/viewjob?jk=0ff12755f0e03c05) — Art of Comfort
+- 📍 **Location:** Pleasanton, CA, USA
+- 💰 **Salary:** $26–$30/hr
+- 🕒 **Posted:** 2026-12-23
+
+### [Sales Development Representative](https://www.indeed.com/viewjob?jk=fd0007f08bea6f67) — CLERA
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $90k/yr
+- 💰 **Salary:** $70k–$80k/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Program Coordinator/Social Worker](https://www.indeed.com/viewjob?jk=6152e2514120ecb3) — Brooklyn Community Services
-- 📍 **Location:** Brooklyn, NY, USA
-- 💰 **Salary:** $75k/yr
+### [Field Sales Representative III, Retail, Google Cloud](https://www.indeed.com/viewjob?jk=222eb88af9a144b3) — Google
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $118k–$171k/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Term Program Coordinator, MA Program, Economics](https://www.indeed.com/viewjob?jk=e08e0dff05c8062c) — Columbia University
+### [New PSA Service Sales Representative 2](https://www.indeed.com/viewjob?jk=959f449c1bbeea91) — Johnson Controls
+- 📍 **Location:** Livermore, CA, USA
+- 💰 **Salary:** $58k–$86k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Project Coordinator, Event Production](https://www.indeed.com/viewjob?jk=d50aabd891da7f83) — TAIT
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $48k/yr
+- 💰 **Salary:** $68k–$75k/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Technical Account Manager](https://www.indeed.com/viewjob?jk=731cf97857389dd1) — Box
+### [Assistant Parole Services Program Specialist](https://www.indeed.com/viewjob?jk=112c12e4aad6f8ee) — State of New York - Corrections and Community Supervision, Department of
+- 📍 **Location:** Bronx, NY, USA
+- 💰 **Salary:** $101k–$127k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Media Development Coordinator](https://www.indeed.com/viewjob?jk=cd6445d4784ca53c) — School of Visual Arts
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $97k–$120k/yr
+- 💰 **Salary:** $52k/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Sales Account Manager - Staten Island & Brooklyn, NY](https://www.indeed.com/viewjob?jk=05fc864555cc6184) — Ultradent Products Inc
+### [Marketing Coordinator](https://www.indeed.com/viewjob?jk=cd8b0255b88e06be) — CMTA Consulting Engineers
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $80k–$86k/yr
+- 💰 **Salary:** $80k–$105k/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Public Relations Assistant Account Executive](https://www.indeed.com/viewjob?jk=0525bfbdcb9447ef) — Development Counsellors International
+### [Cashier/Customer Service Representative and Social Media Manager](https://www.indeed.com/viewjob?jk=221fa0161d80e23e) — House of Joy Restaurant
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $44k–$53k/yr
+- 💰 **Salary:** $20/hr
 - 🕒 **Posted:** 2026-12-23
 
-### [Corporate Sales Development Representative](https://www.indeed.com/viewjob?jk=dd4a74b524205b77) — Staffbase
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $55k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Sales Coordinator](https://www.indeed.com/viewjob?jk=e1d886f68958c390) — HSH Group (owner and operator of The Peninsula Hotels)
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $33/hr
-- 🕒 **Posted:** 2026-12-23
-
-### [Volunteer & Operations Coordinator](https://www.indeed.com/viewjob?jk=8385dd82c2475749) — Nido de Esperanza
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $24.99–$25/hr
-- 🕒 **Posted:** 2026-12-23
-
-### [Production Coordinator](https://www.indeed.com/viewjob?jk=d18199361307f760) — Vida Shoes International
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $50k–$60k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Product Development Assistant](https://www.indeed.com/viewjob?jk=9f749aec3c86d967) — Macy's
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $56k–$94k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Part-Time Front Desk & Social Media Coordinator](https://www.indeed.com/viewjob?jk=6aa0e5f1e80a2913) — High End Men's Salon in North Buckhead / Brookhaven
-- 📍 **Location:** Atlanta, GA, USA
-- 💰 **Salary:** $18–$25/hr
-- 🕒 **Posted:** 2026-12-23
-
-### [Administrative Operations Coordinator](https://www.indeed.com/viewjob?jk=70099509c5940fcd) — Georgia Tech
-- 📍 **Location:** Atlanta, GA, USA
-- 💰 **Salary:** $24.03–$25.48/hr
-- 🕒 **Posted:** 2026-12-23
-
-### [Account Coordinator](https://www.indeed.com/viewjob?jk=5f755c1d66f54607) — McKenney's Inc
+### [Sales Account Manager - Atlanta, GA](https://www.indeed.com/viewjob?jk=6d5e4dbe3706e8c6) — Great Lakes Petroleum
 - 📍 **Location:** Atlanta, GA, USA
 - 🕒 **Posted:** 2026-12-23
 
-### [Key Account Manager](https://www.indeed.com/viewjob?jk=3d711395801ed89d) — QXO
+### [Sales Representative and Trainer](https://www.indeed.com/viewjob?jk=1004b98908e482bb) — Cleft of the Rock, Inc.
+- 📍 **Location:** Roswell, GA, USA
+- 💰 **Salary:** $85k–$105k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Business Operations Coordinator](https://www.indeed.com/viewjob?jk=872f93b15c81a954) — Travel + Leisure Co.
 - 📍 **Location:** Atlanta, GA, USA
 - 🕒 **Posted:** 2026-12-23
 
-### [Account Manager - - Business Inkjet (End User Sales)](https://www.indeed.com/viewjob?jk=949ca098cffe98f9) — Epson
-- 📍 **Location:** Atlanta, GA, USA
-- 💰 **Salary:** $80k–$120k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Field Business Development Representative](https://www.indeed.com/viewjob?jk=99f38a0cfddaf725) — Groundworks
-- 📍 **Location:** East Point, GA, USA
-- 💰 **Salary:** $20–$22.87/hr
-- 🕒 **Posted:** 2026-12-23
-
-### [Assistant Project Manager](https://www.indeed.com/viewjob?jk=dc775c3b68947b6b) — Faith Technologies Incorporated
-- 📍 **Location:** Smyrna, GA, USA
-- 🕒 **Posted:** 2026-12-23
-
-### [Material Handling Sales Development Representative](https://www.indeed.com/viewjob?jk=b459045793dc2c1c) — Weisiger Group - USA
-- 📍 **Location:** Atlanta, GA, USA
-- 🕒 **Posted:** 2026-12-23
-
-### [Customer Support & Inside Sales Specialist](https://www.indeed.com/viewjob?jk=5555dafb9d9923ef) — Arrow Exterminators
-- 📍 **Location:** Woodstock, GA, USA
-- 💰 **Salary:** $18/hr
-- 🕒 **Posted:** 2026-12-23
-
-### [Administrative Coordinator](https://www.indeed.com/viewjob?jk=8c2ca412e9f2b52a) — Hubbard Street Technology
+### [Correctional Treatment Specialist (Specialty Treatment Program Specialist - Advanced Care Level)](https://www.indeed.com/viewjob?jk=8624d620ea518775) — Federal Bureau of Prisons
 - 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $64k–$77k/yr
+- 💰 **Salary:** $83k–$107k/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Account Manager](https://www.indeed.com/viewjob?jk=944e171ea706b0e4) — Netlovepets
+### [Trust Fund Program Specialist (Trust Fund Specialist)](https://www.indeed.com/viewjob?jk=e8bf32e5ac290e73) — Federal Bureau of Prisons
 - 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $63k–$150k/yr
+- 💰 **Salary:** $71k–$92k/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Technical Account Manager](https://www.indeed.com/viewjob?jk=ac55b0677508b362) — Box
+### [Healthcare Account Executive / Sales Representative](https://www.indeed.com/viewjob?jk=c3c552a5d6728cdd) — Independence Plus
+- 📍 **Location:** Oak Brook, IL, USA
+- 💰 **Salary:** $90k–$100k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Insurance Sales Representative | Training Program](https://www.indeed.com/viewjob?jk=2e0b15818ae06af3) — Farmers Insurance Group
 - 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $97k–$120k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Sales Representative - First Aid and Safety](https://www.indeed.com/viewjob?jk=6b7a03a8c7b90841) — Cintas
-- 📍 **Location:** Schaumburg, IL, USA
-- 💰 **Salary:** $60k–$150k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [DIGITAL MARKETING SPECIALIST](https://www.indeed.com/viewjob?jk=cac1c4fffcf1a368) — Marcel Digital
-- 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $65k–$75k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Executive Assistant](https://www.indeed.com/viewjob?jk=d1450ec76154815e) — Baker McKenzie
-- 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $100k–$112k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Assistant Project Manager](https://www.indeed.com/viewjob?jk=9ecb4493098bd40b) — Globetrotters
-- 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $105k–$145k/yr
+- 💰 **Salary:** $60k–$72k/yr
 - 🕒 **Posted:** 2026-12-23
