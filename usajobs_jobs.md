@@ -1,9 +1,9 @@
 # 🇺🇸 USAJOBS — Federal Roles
-*Last updated: 2026-12-23 20:52 UTC*
+*Last updated: 2026-12-24 20:48 UTC*
 
-**1 new role(s)** since last run · 1 total in current USAJOBS postings
+**1 new role(s)** since last run · 2 total in current USAJOBS postings
 
-### [Health Science Specialist- Research Project Coordinator](https://www.usajobs.gov/job/897812100) — Veterans Health Administration
-- 📍 **Location:** Los Angeles, California
-- 💰 **Salary:** Starting at $71,957 Per year (GS 9)
+### [Social Worker (Program Coordinator)-HPACT](https://www.usajobs.gov/job/897919600) — Veterans Health Administration
+- 📍 **Location:** Oakland, California
+- 💰 **Salary:** Starting at $126,164 Per year (GS 12)
 - 🕒 **Posted:** 2026-12-23

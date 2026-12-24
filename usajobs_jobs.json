@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-23 20:52 UTC",
-  "total": 1,
+  "scraped_at": "2026-12-24 20:48 UTC",
+  "total": 2,
   "new_count": 1,
   "jobs": [
     {
@@ -14,16 +14,28 @@
       "feeds": [
         "general"
       ]
+    },
+    {
+      "company": "Veterans Health Administration",
+      "title": "Social Worker (Program Coordinator)-HPACT",
+      "location": "Oakland, California",
+      "url": "https://www.usajobs.gov/job/897919600",
+      "date_posted": "2026-12-23",
+      "salary": "Starting at $126,164 Per year (GS 12)",
+      "ats": "USAJOBS",
+      "feeds": [
+        "general"
+      ]
     }
   ],
   "new_jobs": [
     {
       "company": "Veterans Health Administration",
-      "title": "Health Science Specialist- Research Project Coordinator",
-      "location": "Los Angeles, California",
-      "url": "https://www.usajobs.gov/job/897812100",
+      "title": "Social Worker (Program Coordinator)-HPACT",
+      "location": "Oakland, California",
+      "url": "https://www.usajobs.gov/job/897919600",
       "date_posted": "2026-12-23",
-      "salary": "Starting at $71,957 Per year (GS 9)",
+      "salary": "Starting at $126,164 Per year (GS 12)",
       "ats": "USAJOBS",
       "feeds": [
         "general"
