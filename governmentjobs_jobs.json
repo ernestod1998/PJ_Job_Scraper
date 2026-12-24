@@ -1,20 +1,8 @@
 {
-  "scraped_at": "2026-12-23 21:24 UTC",
-  "total": 5,
-  "new_count": 1,
+  "scraped_at": "2026-12-24 21:21 UTC",
+  "total": 4,
+  "new_count": 0,
   "jobs": [
-    {
-      "company": "City of Redondo Beach",
-      "title": "Program Coordinator (Part-Time) - Teen Center",
-      "location": "Community Services Department Redondo Beach, CA",
-      "url": "https://www.governmentjobs.com/jobs/5560363-0/program-coordinator-part-time-teen-center",
-      "date_posted": "",
-      "salary": "$22.00 - $25.00 Hourly",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    },
     {
       "company": "County of San Mateo",
       "title": "Program Coordinator I - Probation Department (County Promotional Only)",
@@ -64,20 +52,7 @@
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "County of San Mateo",
-      "title": "Program Coordinator I - Probation Department (County Promotional Only)",
-      "location": "County of San Mateo, CA",
-      "url": "https://www.governmentjobs.com/jobs/5582358-0/program-coordinator-i-probation-department-county-promotional-only",
-      "date_posted": "",
-      "salary": "$93,808.00 - $117,270.40 Annually",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
