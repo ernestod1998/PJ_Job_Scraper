@@ -1,13 +1,24 @@
 {
-  "scraped_at": "2026-12-25 19:44 UTC",
-  "total": 38,
-  "new_count": 38,
+  "scraped_at": "2026-12-25 20:15 UTC",
+  "total": 51,
+  "new_count": 15,
   "jobs": [
     {
       "company": "L.A. Care Health Plan",
       "title": "Network Operations Specialist II",
       "location": "Los Angeles, CA",
       "url": "https://www.linkedin.com/jobs/view/4495731767/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hays",
+      "title": "Assistant Project Manager - Multifamily Construction",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506374348/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -60,10 +71,10 @@
       ]
     },
     {
-      "company": "Marvell Technology",
-      "title": "Executive Assistant",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4495742472/",
+      "company": "SpaceX Super Intelligence",
+      "title": "Business Operations Analyst (Human Data)",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498281482/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -82,10 +93,10 @@
       ]
     },
     {
-      "company": "Applied Materials",
-      "title": "Supplier Account Manager (B5)",
+      "company": "Marvell Technology",
+      "title": "Executive Assistant",
       "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484373869/",
+      "url": "https://www.linkedin.com/jobs/view/4495742472/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -104,10 +115,45 @@
       ]
     },
     {
-      "company": "SpaceX Super Intelligence",
-      "title": "Business Operations Analyst (Human Data)",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498281482/",
+      "company": "Applied Materials",
+      "title": "Supplier Account Manager (B5)",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4484373869/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scribe",
+      "title": "Customer Success Specialist, SMB",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498279367/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$95,000.00/yr - $95,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scribe",
+      "title": "Manager, Customer Success (Enterprise)",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498274734/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$170,000.00/yr - $250,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Zip",
+      "title": "Payment Operations Specialist",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498259822/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -137,10 +183,88 @@
       ]
     },
     {
+      "company": "City of New York",
+      "title": "Bureau of Bridges -Associate Project Manager II",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4504264800/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Steve Madden",
+      "title": "Public Relations - Temp",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4498296464/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Solomon Page",
+      "title": "Executive Assistant",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4495751090/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Confidential Startup SaaS Company",
       "title": "Sales Development Representative",
       "location": "New York City Metropolitan Area",
       "url": "https://www.linkedin.com/jobs/view/4503357995/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "BairesDev",
+      "title": "Client Account Manager - Remote Work",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4505262446/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Edwards Lifesciences",
+      "title": "Associate Cardiovascular Sales Representative, NYC, Surgical Structural Heart",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4504269566/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "MSI",
+      "title": "Commercial Specification Sales Representative",
+      "location": "Hoboken, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4443205323/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$95,000.00/yr - $110,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "The RealReal",
+      "title": "Social Media Manager",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4488585037/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -160,28 +284,6 @@
       ]
     },
     {
-      "company": "BairesDev",
-      "title": "Client Account Manager - Remote Work",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505262446/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "The RealReal",
-      "title": "Social Media Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4488585037/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Porter Group",
       "title": "Inside Sales Representative",
       "location": "Brooklyn, NY",
@@ -193,43 +295,43 @@
       ]
     },
     {
-      "company": "Edwards Lifesciences",
-      "title": "Associate Cardiovascular Sales Representative, NYC, Surgical Structural Heart",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504269566/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SimplyTech Electronics, Inc.",
-      "title": "Wholesale Sales Representative",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505251580/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "MSI",
-      "title": "Commercial Specification Sales Representative",
-      "location": "Hoboken, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4443205323/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Winebow",
       "title": "Logistics Coordinator",
       "location": "Atlanta, GA",
       "url": "https://www.linkedin.com/jobs/view/4506363577/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "ATI Physical Therapy",
+      "title": "Business Development Associate - Healthcare Sales - GA",
+      "location": "Atlanta Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4472112102/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Talentrift",
+      "title": "Management Program Associate",
+      "location": "Alpharetta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4504276229/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "POWERS",
+      "title": "Business Development (Inside sales based in Atlanta, GA or Rochester, NY)",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4506359797/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -259,32 +361,10 @@
       ]
     },
     {
-      "company": "Ministry Brands",
-      "title": "Client Account Manager",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4497318826/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Talentrift",
-      "title": "Management Program Associate",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504276229/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ATI Physical Therapy",
-      "title": "Business Development Associate - Healthcare Sales - GA",
-      "location": "Atlanta Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4472112102/",
+      "company": "Sage",
+      "title": "Manager Inside Sales Fixed Assets",
+      "location": "Lawrenceville, GA",
+      "url": "https://www.linkedin.com/jobs/view/4498207729/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -314,10 +394,10 @@
       ]
     },
     {
-      "company": "Mark Anthony Brands Inc.",
-      "title": "Marketing Associate, National Sponsorships & Events",
+      "company": "The HistoryMakers",
+      "title": "Producing, Travel and Logistics Coordinator",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4482153025/",
+      "url": "https://www.linkedin.com/jobs/view/4495883682/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -336,12 +416,24 @@
       ]
     },
     {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504272347/",
+      "company": "Mark Anthony Brands Inc.",
+      "title": "Marketing Associate, National Sponsorships & Events",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4482153025/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Application Support Specialist/Business Operations Associate",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4504272539/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$75,000.00/yr - $115,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -358,18 +450,6 @@
       ]
     },
     {
-      "company": "CyberCoders",
-      "title": "Ceded Reinsurance Account Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504268642/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "salary": "$90,000.00/yr - $110,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "RXO, Inc.",
       "title": "Associate Carrier Sales Representative",
       "location": "Chicago, IL",
@@ -381,10 +461,10 @@
       ]
     },
     {
-      "company": "C.H. Robinson",
-      "title": "Customer Success Intern (Summer 2027)",
+      "company": "Kroff, Inc.",
+      "title": "Selling Account Manager - Water & Wastewater Treatment - Ohio & Western PA",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4497397897/",
+      "url": "https://www.linkedin.com/jobs/view/4506379052/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -406,7 +486,76 @@
       "company": "Vantive",
       "title": "Service Inside Sales Representative",
       "location": "Deerfield, IL",
+      "url": "https://www.linkedin.com/jobs/view/4504272347/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Ceded Reinsurance Account Manager",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4504268642/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$90,000.00/yr - $110,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Stateside Brands",
+      "title": "Key Account Manager | Chicagoland",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4495748004/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$104,500.00/yr - $126,500.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Ceded Reinsurance Account Manager",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4504276329/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$90,000.00/yr - $110,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Vantive",
+      "title": "Service Inside Sales Representative",
+      "location": "Deerfield, IL",
       "url": "https://www.linkedin.com/jobs/view/4504260745/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Wolters Kluwer",
+      "title": "Customer Success Partner",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4463547634/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "C.H. Robinson",
+      "title": "Customer Success Intern (Summer 2027)",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4497397897/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -427,10 +576,10 @@
   ],
   "new_jobs": [
     {
-      "company": "L.A. Care Health Plan",
-      "title": "Network Operations Specialist II",
+      "company": "Hays",
+      "title": "Assistant Project Manager - Multifamily Construction",
       "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4495731767/",
+      "url": "https://www.linkedin.com/jobs/view/4506374348/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -438,44 +587,34 @@
       ]
     },
     {
-      "company": "SpaceX",
-      "title": "Production Coordinator (Starship)",
-      "location": "Hawthorne, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498254683/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ASML",
-      "title": "PLM Project Coordinator",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498508754/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "salary": "$90,000.00/yr - $144,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Skadden, Arps, Slate, Meagher & Flom LLP and Affiliates",
-      "title": "Administrative Project Coordinator",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4488254528/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Abode",
-      "title": "Associate Project Manager, Real Estate Development",
+      "company": "Scribe",
+      "title": "Customer Success Specialist, SMB",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506366502/",
+      "url": "https://www.linkedin.com/jobs/view/4498279367/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$95,000.00/yr - $95,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scribe",
+      "title": "Manager, Customer Success (Enterprise)",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498274734/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$170,000.00/yr - $250,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Zip",
+      "title": "Payment Operations Specialist",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498259822/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -483,65 +622,32 @@
       ]
     },
     {
-      "company": "Marvell Technology",
+      "company": "City of New York",
+      "title": "Bureau of Bridges -Associate Project Manager II",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4504264800/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Steve Madden",
+      "title": "Public Relations - Temp",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4498296464/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Solomon Page",
       "title": "Executive Assistant",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4495742472/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Palo Alto Networks",
-      "title": "Marketing Specialist and Analyst (Contract)",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489070754/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Supplier Account Manager (B5)",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484373869/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Confidential Startup SaaS Company",
-      "title": "Sales Development Representative",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503397332/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SpaceX Super Intelligence",
-      "title": "Business Operations Analyst (Human Data)",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498281482/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hearst Magazines",
-      "title": "Post Production Coordinator",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4497534554/",
+      "url": "https://www.linkedin.com/jobs/view/4495751090/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -549,121 +655,10 @@
       ]
     },
     {
-      "company": "Cond\u00e9 Nast",
-      "title": "Account Coordinator",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4481164076/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Confidential Startup SaaS Company",
-      "title": "Sales Development Representative",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4503357995/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Gallagher Re",
-      "title": "Account Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4495750441/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "salary": "$53,000.00/yr - $103,500.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BairesDev",
-      "title": "Client Account Manager - Remote Work",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505262446/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "The RealReal",
-      "title": "Social Media Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4488585037/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Porter Group",
-      "title": "Inside Sales Representative",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504267626/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Edwards Lifesciences",
-      "title": "Associate Cardiovascular Sales Representative, NYC, Surgical Structural Heart",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504269566/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SimplyTech Electronics, Inc.",
-      "title": "Wholesale Sales Representative",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505251580/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "MSI",
-      "title": "Commercial Specification Sales Representative",
-      "location": "Hoboken, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4443205323/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Winebow",
-      "title": "Logistics Coordinator",
+      "company": "POWERS",
+      "title": "Business Development (Inside sales based in Atlanta, GA or Rochester, NY)",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4506363577/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CBIZ",
-      "title": "Account Manager | Property & Casualty",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4454924313/",
+      "url": "https://www.linkedin.com/jobs/view/4506359797/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -672,9 +667,9 @@
     },
     {
       "company": "Sage",
-      "title": "Corporate Account Manager",
-      "location": "Atlanta Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4446162049/",
+      "title": "Manager Inside Sales Fixed Assets",
+      "location": "Lawrenceville, GA",
+      "url": "https://www.linkedin.com/jobs/view/4498207729/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -682,98 +677,10 @@
       ]
     },
     {
-      "company": "Ministry Brands",
-      "title": "Client Account Manager",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4497318826/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Talentrift",
-      "title": "Management Program Associate",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4504276229/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ATI Physical Therapy",
-      "title": "Business Development Associate - Healthcare Sales - GA",
-      "location": "Atlanta Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4472112102/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "VIATechnik",
-      "title": "Project Coordinator, Electrical",
+      "company": "The HistoryMakers",
+      "title": "Producing, Travel and Logistics Coordinator",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4506353816/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Motus",
-      "title": "Implementation Specialist",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4498556817/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Mark Anthony Brands Inc.",
-      "title": "Marketing Associate, National Sponsorships & Events",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4482153025/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Enova International",
-      "title": "Strategy & Operations Associate (Hybrid)",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4490390329/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504272347/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CCC Intelligent Solutions",
-      "title": "Inside Sales Associate",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4498249271/",
+      "url": "https://www.linkedin.com/jobs/view/4495883682/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -782,9 +689,44 @@
     },
     {
       "company": "CyberCoders",
+      "title": "Application Support Specialist/Business Operations Associate",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4504272539/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$75,000.00/yr - $115,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Kroff, Inc.",
+      "title": "Selling Account Manager - Water & Wastewater Treatment - Ohio & Western PA",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4506379052/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Stateside Brands",
+      "title": "Key Account Manager | Chicagoland",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4495748004/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$104,500.00/yr - $126,500.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
       "title": "Ceded Reinsurance Account Manager",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504268642/",
+      "url": "https://www.linkedin.com/jobs/view/4504276329/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "salary": "$90,000.00/yr - $110,000.00/yr",
@@ -793,54 +735,10 @@
       ]
     },
     {
-      "company": "RXO, Inc.",
-      "title": "Associate Carrier Sales Representative",
+      "company": "Wolters Kluwer",
+      "title": "Customer Success Partner",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4454782488/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "C.H. Robinson",
-      "title": "Customer Success Intern (Summer 2027)",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4497397897/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ecolab",
-      "title": "Market Sales Representative",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4498268482/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504260745/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Reveal",
-      "title": "Specialist, Revenue Operations",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4498216331/",
+      "url": "https://www.linkedin.com/jobs/view/4463547634/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -852,7 +750,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 8,
+    "location": 11,
     "stale": 0
   }
 }
