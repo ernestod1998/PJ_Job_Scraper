@@ -1,53 +1,43 @@
 # 🟦 Indeed — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-12-25 00:38 UTC*
+*Last updated: 2026-12-25 08:01 UTC*
 
-**10 new role(s)** since last run · 74 total in last 24h
+**8 new role(s)** since last run · 45 total in last 24h
 
-### [Account Manager](https://www.indeed.com/viewjob?jk=e5079bb334d0085f) — Spectrum Medical Imaging Company
-- 📍 **Location:** Santa Monica, CA, USA
-- 💰 **Salary:** $50k–$65k/yr
-- 🕒 **Posted:** 2026-12-24
+### [Community Outreach Liaison](https://www.indeed.com/viewjob?jk=dac3c67f9e2ba305) — Clearview Treatment Programs
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $72k–$95k/yr
+- 🕒 **Posted:** 2026-12-25
 
-### [Production Coordinator Manufacturing](https://www.indeed.com/viewjob?jk=ac064a53e584cd04) — ClearPath Medical LLC
-- 📍 **Location:** Tustin, CA, USA
-- 💰 **Salary:** $23–$25/hr
-- 🕒 **Posted:** 2026-12-24
+### [Project Coordinator, SHC Timely Discharge Program](https://www.indeed.com/viewjob?jk=a7f8510765cc4c96) — Stanford Health Care
+- 📍 **Location:** Palo Alto, CA, USA
+- 💰 **Salary:** $45.08–$58.61/hr
+- 🕒 **Posted:** 2026-12-25
 
-### [Client Services Coordinator](https://www.indeed.com/viewjob?jk=e6332353992b92b3) — JLL
-- 📍 **Location:** Redwood City, CA, USA
-- 💰 **Salary:** $70k–$78k/yr
-- 🕒 **Posted:** 2026-12-24
-
-### [Sales Development Representative](https://www.indeed.com/viewjob?jk=bc32e5767cec3ba4) — Kargo AI
+### [Program Coordinator - YAWL Work Based Learning](https://www.indeed.com/viewjob?jk=34183aa61baba381) — Community Youth Center of San Francisco
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $100k–$120k/yr
-- 🕒 **Posted:** 2026-12-24
+- 💰 **Salary:** $30–$34/hr
+- 🕒 **Posted:** 2026-12-25
 
-### [Project Coordinator (Office of Policy Research and Analysis) - NYC](https://www.indeed.com/viewjob?jk=a37d38f348254891) — State of New York - Labor, Department of
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $46.51–$58.10/hr
-- 🕒 **Posted:** 2026-12-24
+### [Program Coordinator - YAWL Young Adult Job Centers](https://www.indeed.com/viewjob?jk=98051a226fcf81dd) — Community Youth Center of San Francisco
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $30–$34/hr
+- 🕒 **Posted:** 2026-12-25
 
-### [People operations coordinator](https://www.indeed.com/viewjob?jk=e1668da4f9da4583) — 1 Hotels
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $37/hr
-- 🕒 **Posted:** 2026-12-24
+### [Program Specialist - TOPS](https://www.indeed.com/viewjob?jk=1eef28b7374f2764) — Community Youth Center of San Francisco
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $26–$30/hr
+- 🕒 **Posted:** 2026-12-25
 
-### [Program Operations Coordinator](https://www.indeed.com/viewjob?jk=3875983efdaecce3) — CDC Foundation
+### [Advanced Practice Provider Operations Coordinator](https://www.indeed.com/viewjob?jk=9bf2215e6473fc34) — United Digestive
 - 📍 **Location:** Atlanta, GA, USA
-- 💰 **Salary:** $65k–$75k/yr
-- 🕒 **Posted:** 2026-12-24
+- 🕒 **Posted:** 2026-12-25
 
-### [Sales Account Manager - Marietta, GA](https://www.indeed.com/viewjob?jk=1bcfcada8137ce8b) — Great Lakes Petroleum
-- 📍 **Location:** Marietta, GA, USA
-- 🕒 **Posted:** 2026-12-24
+### [Associate Account Manager](https://www.indeed.com/viewjob?jk=283666b0ca153d84) — Yardi Systems
+- 📍 **Location:** Chicago, IL, USA
+- 💰 **Salary:** $30.76–$34.61/hr
+- 🕒 **Posted:** 2026-12-25
 
-### [Manufacturing Purchasing Coordinator](https://www.indeed.com/viewjob?jk=464c33243199b87b) — Atlas Fibre
+### [Client Services Supervisor - Northbrook, Illinois](https://www.indeed.com/viewjob?jk=367e3592bdf9d705) — Premier Beauty Supply
 - 📍 **Location:** Northbrook, IL, USA
-- 💰 **Salary:** $68k–$72k/yr
-- 🕒 **Posted:** 2026-12-24
-
-### [Employee Benefits Associate Account Manager](https://www.indeed.com/viewjob?jk=d325a15a3d4756b9) — HUB International
-- 📍 **Location:** Downers Grove, IL, USA
-- 💰 **Salary:** $65k–$75k/yr
-- 🕒 **Posted:** 2026-12-24
+- 💰 **Salary:** $60k/yr
+- 🕒 **Posted:** 2026-12-25
