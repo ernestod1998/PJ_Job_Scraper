@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-24 20:48 UTC",
+  "scraped_at": "2026-12-25 20:48 UTC",
   "total": 2,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Veterans Health Administration",
@@ -28,20 +28,7 @@
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Veterans Health Administration",
-      "title": "Social Worker (Program Coordinator)-HPACT",
-      "location": "Oakland, California",
-      "url": "https://www.usajobs.gov/job/897919600",
-      "date_posted": "2026-12-23",
-      "salary": "Starting at $126,164 Per year (GS 12)",
-      "ats": "USAJOBS",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
