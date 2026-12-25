@@ -1,236 +1,340 @@
 # 🗃 Direct ATS Registry — Marketing / Account Mgmt / Coordinator Roles
-*Last updated: 2026-12-24 19:42 UTC*
+*Last updated: 2026-12-25 19:28 UTC*
 
-**58 new role(s)** since last run · 216 total in current registry shard
+**84 new role(s)** since last run · 244 total in current registry shard
 
-### [Logistics Coordinator 1 - Pleasanton, CA](https://job-boards.greenhouse.io/natera/jobs/6291545004) — Natera
-- 📍 **Location:** Pleasanton, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Flight Test Operations Specialist](https://www.neros.tech/role?gh_jid=5276787007) — Neros Technologies
-- 📍 **Location:** Torrance, California, United States
-- 🕒 **Posted:** 2026-12-17
-
-### [Media Relations Manager](https://www.neros.tech/role?gh_jid=5197722007) — Neros Technologies
-- 📍 **Location:** Torrance, California, United States
-- 🕒 **Posted:** 2026-12-17
-
-### [Account Manager, Local Ads](https://job-boards.greenhouse.io/newsbreak/jobs/4733555006) — NewsBreak
-- 📍 **Location:** Mountain View, California, United States
-- 🕒 **Posted:** 2026-12-18
-
-### [Event Operations Coordinator](https://job-boards.greenhouse.io/obexp/jobs/8926165002) — obexp
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-10-30
-
-### [Field Marketing Operations Support (Embedded)](https://job-boards.greenhouse.io/obexp/jobs/8926157002) — obexp
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-10-30
-
-### [Operations Associate](https://job-boards.greenhouse.io/oklo/jobs/6239167004) — Oklo
-- 📍 **Location:** Santa Clara, CA or Remote
-- 🕒 **Posted:** 2026-12-21
-
-### [Inside Sales Representative](https://job-boards.greenhouse.io/ooma/jobs/5326711007) — Ooma
-- 📍 **Location:** Newark, California
-- 🕒 **Posted:** 2026-12-18
-
-### [Sales Development Representative (Hybrid)](https://job-boards.greenhouse.io/opentable/jobs/8927353002) — OpenTable
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-11-09
-
-### [Operations Specialist, Risk Adjustment](https://oscarhealth.com/careers/jobs?gh_jid=8303591) — Oscar Health
-- 📍 **Location:** New York, New York, United States
-- 🕒 **Posted:** 2026-12-23
-
-### [Customer Success Associate](https://job-boards.greenhouse.io/otter/jobs/8922491002) — Otter
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-23
-
-### [Business Development Representative - ATL](https://job-boards.greenhouse.io/pagerduty/jobs/5831509004) — PagerDuty
-- 📍 **Location:** Atlanta
-- 🕒 **Posted:** 2026-08-16
-
-### [Business Development Representative - SF](https://job-boards.greenhouse.io/pagerduty/jobs/5831506004) — PagerDuty
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-08-16
-
-### [Event Marketing Manager](https://job-boards.greenhouse.io/pagerduty/jobs/6293828004) — PagerDuty
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-12-23
-
-### [Future Openings - Business Development Representative](https://job-boards.greenhouse.io/pagerduty/jobs/6283156004) — PagerDuty
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-12-07
-
-### [Field & Event Marketing Manager](https://job-boards.greenhouse.io/pallet/jobs/5303668007) — Pallet
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Post-Sales Operations Manager](https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4764326005) — Peregrine
-- 📍 **Location:** San Francisco, California, United States
-- 🕒 **Posted:** 2026-12-15
-
-### [Account Manager](https://job-boards.greenhouse.io/pitchbookdata/jobs/4727798006) — PitchBook
-- 📍 **Location:** New York, New York, United States
-- 🕒 **Posted:** 2026-12-09
-
-### [Customer Success Manager II, Commercial Markets](https://job-boards.greenhouse.io/planetlabs/jobs/8334402) — Planet
-- 📍 **Location:** San Francisco, CA; Denver, CO
-- 🕒 **Posted:** 2026-12-18
-
-### [Intern, Content Marketing (Customer Storytelling)](https://job-boards.greenhouse.io/planetlabs/jobs/8460727) — Planet
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Security Operations Specialist](https://boards.greenhouse.io/point72/jobs/8773510002?gh_jid=8773510002) — Point72
-- 📍 **Location:** New York, NY 
-- 🕒 **Posted:** 2026-12-18
-
-### [Communications Specialist, Global Sales Communications, PMO](https://job-boards.greenhouse.io/purestorage/jobs/8484978) — Pure Storage
-- 📍 **Location:** Santa Clara, California
-- 🕒 **Posted:** 2026-12-17
-
-### [Customer Success Manager ](https://job-boards.greenhouse.io/purestorage/jobs/8300846) — Pure Storage
-- 📍 **Location:** Raleigh, North Carolina; Santa Clara, California
-- 🕒 **Posted:** 2026-12-23
-
-### [Lead HR Operations Specialist, AMER](https://job-boards.greenhouse.io/purestorage/jobs/8353214) — Pure Storage
-- 📍 **Location:** Santa Clara, California
-- 🕒 **Posted:** 2026-11-17
-
-### [Lifecycle Account Manager](https://job-boards.greenhouse.io/purestorage/jobs/8325140) — Pure Storage
-- 📍 **Location:** Chicago, Illinois; New York, New York
-- 🕒 **Posted:** 2026-12-15
-
-### [Lifecycle Account Manager](https://job-boards.greenhouse.io/purestorage/jobs/8439627) — Pure Storage
-- 📍 **Location:** Atlanta, Georgia; Chicago, Illinois; New York, New York
-- 🕒 **Posted:** 2026-12-05
-
-### [Partner Account Manager - Bay Area ](https://job-boards.greenhouse.io/purestorage/jobs/8289985) — Pure Storage
-- 📍 **Location:** Santa Clara, California
-- 🕒 **Posted:** 2026-11-13
-
-### [Recruiting Coordinator (12 month contract) In Person - Santa Clara, CA](https://job-boards.greenhouse.io/purestorage/jobs/7270980) — Pure Storage
-- 📍 **Location:** Santa Clara, California
-- 🕒 **Posted:** 2026-12-10
-
-### [Sales Development Representative](https://job-boards.greenhouse.io/purestorage/jobs/8412378) — Pure Storage
-- 📍 **Location:** Chicago, Illinois
-- 🕒 **Posted:** 2026-11-23
-
-### [Sales Operations Manager, Commercial](https://job-boards.greenhouse.io/purestorage/jobs/8327227) — Pure Storage
-- 📍 **Location:** Chicago, Illinois
-- 🕒 **Posted:** 2026-12-17
-
-### [Sales Operations Manager, Enterprise ](https://job-boards.greenhouse.io/purestorage/jobs/8318747) — Pure Storage
-- 📍 **Location:** New York, New York
-- 🕒 **Posted:** 2026-12-17
-
-### [Account Manager (Healthcare Communications)](https://job-boards.greenhouse.io/realchemistry/jobs/5498322008) — Real Chemistry
-- 📍 **Location:** Boston - Massachusetts; Carmel - Indiana; Chicago - Illinois; Lambertville - New Jersey; Remote - USA
-- 🕒 **Posted:** 2026-12-16
-
-### [Account Manager (Healthcare Communications)](https://job-boards.greenhouse.io/realchemistry/jobs/5458526008) — Real Chemistry
-- 📍 **Location:** Boston - Massachusetts; Carmel - Indiana; Chicago - Illinois; Lambertville - New Jersey; Remote - USA
-- 🕒 **Posted:** 2026-12-16
-
-### [Account Manager (Healthcare Communications)](https://job-boards.greenhouse.io/realchemistry/jobs/5498320008) — Real Chemistry
-- 📍 **Location:** Boston - Massachusetts; Carmel - Indiana; Chicago - Illinois; Lambertville - New Jersey; Remote - USA
-- 🕒 **Posted:** 2026-12-16
-
-### [Event Coordinator (Contractor) ](https://boards.greenhouse.io/relativity/jobs/8943551002?gh_jid=8943551002) — Relativity Space
-- 📍 **Location:** Long Beach, California, United States
-- 🕒 **Posted:** 2026-11-17
-
-### [Recruiting Coordinator (Contract)](https://boards.greenhouse.io/relativity/jobs/7959730002?gh_jid=7959730002) — Relativity Space
-- 📍 **Location:** Long Beach, California, United States
+### [Business Development Associate - Transportation and Logistics](https://job-boards.greenhouse.io/geotab/jobs/5440939008) — Geotab
+- 📍 **Location:** Atlanta, Georgia - USA
 - 🕒 **Posted:** 2026-12-22
 
-### [Customer Success Manager](https://job-boards.greenhouse.io/reltio/jobs/6265729004) — Reltio
-- 📍 **Location:** New York, Boston, Washington DC, Atlanta, Tampa
-- 🕒 **Posted:** 2026-11-19
+### [Outbound Sales Development Representative](https://job-boards.greenhouse.io/geotab/jobs/5505216008) — Geotab
+- 📍 **Location:** Atlanta, Georgia - USA; Denver, Colorado - USA; Detroit, Michigan - USA; Las Vegas, Nevada - USA
+- 🕒 **Posted:** 2026-12-22
 
-### [Crypto Compliance Lead, Marketing Communications](https://boards.greenhouse.io/robinhood/jobs/8508235?t=gh_src=&gh_jid=8508235) — Robinhood
-- 📍 **Location:** Menlo Park, CA; New York, NY
+### [Manager, Account Management ](https://job-boards.greenhouse.io/getbuilt/jobs/4733976005) — Built Technologies
+- 📍 **Location:** Nashville, TN or  New York City 
+- 🕒 **Posted:** 2026-12-08
+
+### [Account Manager](https://job-boards.greenhouse.io/globalwebindex/jobs/8978102002) — Global Web Index
+- 📍 **Location:** New York City, USA
+- 🕒 **Posted:** 2026-12-09
+
+### [Sales Development Representative ](https://job-boards.greenhouse.io/globalwebindex/jobs/8863991002) — Global Web Index
+- 📍 **Location:** New York City, USA
+- 🕒 **Posted:** 2026-12-07
+
+### [Sales Development Representative - Future Opportunities](https://job-boards.greenhouse.io/globalwebindex/jobs/8388371002) — Global Web Index
+- 📍 **Location:** London, UK; New York City, USA
+- 🕒 **Posted:** 2026-11-27
+
+### [Executive Assistant](https://job-boards.greenhouse.io/glydways/jobs/5316536007) — Glydways
+- 📍 **Location:** Richmond, CA - Hybrid
+- 🕒 **Posted:** 2026-12-03
+
+### [Executive Assistant](https://job-boards.greenhouse.io/goodfire/jobs/5373349008) — Goodfire
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-01
+
+### [Sales Operations Manager](https://job-boards.greenhouse.io/gotion/jobs/8163096002) — Gotion
+- 📍 **Location:** Fremont, California
+- 🕒 **Posted:** 2026-10-21
+
+### [Associate Marketing Coordinator (Irvine, CA)](https://boards.greenhouse.io/guidepointsecurity/jobs/6242449004?gh_jid=6242449004) — GuidePoint Security
+- 📍 **Location:** Irvine, CA
+- 🕒 **Posted:** 2026-11-03
+
+### [Customer Account Manager - Mid Market](https://job-boards.greenhouse.io/hackerrank/jobs/8224639) — hackerrank
+- 📍 **Location:** Hybrid in Santa Clara or Mountain View, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Customer Account Manager - SMB](https://job-boards.greenhouse.io/hackerrank/jobs/7861045) — hackerrank
+- 📍 **Location:** Hybrid in Santa Clara or Mountain View, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [ Customer Account Manager - Strategic - West](https://job-boards.greenhouse.io/hackerrank/jobs/8078029) — hackerrank
+- 📍 **Location:** San Francisco Bay Area, New York, Los Angeles, Seattle, Salt Lake City, Phoenix, Denver
+- 🕒 **Posted:** 2026-12-23
+
+### [Account Manager](https://job-boards.greenhouse.io/hearst/jobs/4510713009) — Hearst
+- 📍 **Location:** New York, NY, United States
 - 🕒 **Posted:** 2026-12-21
 
-### [Crypto Operations Specialist](https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407) — Robinhood
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-04
+### [Account Manager](https://job-boards.greenhouse.io/hearst/jobs/4471575009) — Hearst
+- 📍 **Location:** New York, NY, United States
+- 🕒 **Posted:** 2026-12-21
 
-### [PeopleX Operations Specialist](https://boards.greenhouse.io/robinhood/jobs/8430344?t=gh_src=&gh_jid=8430344) — Robinhood
-- 📍 **Location:** Chicago, IL; Menlo Park, CA; New York, NY
-- 🕒 **Posted:** 2026-12-17
+### [Account Manager](https://job-boards.greenhouse.io/hearst/jobs/4510653009) — Hearst
+- 📍 **Location:** New York, NY, United States
+- 🕒 **Posted:** 2026-12-21
 
-### [Social Media Manager, Brand & Influencers](https://boards.greenhouse.io/robinhood/jobs/8211366?t=gh_src=&gh_jid=8211366) — Robinhood
-- 📍 **Location:** Menlo Park, CA; New York, NY
-- 🕒 **Posted:** 2026-11-24
+### [Business Development Representative (BDR)](https://job-boards.greenhouse.io/hearst/jobs/4562538009) — Hearst
+- 📍 **Location:** Atlanta, GA, United States
+- 🕒 **Posted:** 2026-12-21
 
-### [Workplace Operations Specialist](https://boards.greenhouse.io/robinhood/jobs/8477277?t=gh_src=&gh_jid=8477277) — Robinhood
-- 📍 **Location:** New York, NY
+### [Operations Coordinator](https://job-boards.greenhouse.io/hearst/jobs/4508818009) — Hearst
+- 📍 **Location:** New York, NY, United States
+- 🕒 **Posted:** 2026-12-21
+
+### [Post Production Coordinator](https://job-boards.greenhouse.io/hearst/jobs/4478304009) — Hearst
+- 📍 **Location:** New York, NY, United States
+- 🕒 **Posted:** 2026-12-21
+
+### [Production Coordinator ](https://job-boards.greenhouse.io/hearst/jobs/4467704009) — Hearst
+- 📍 **Location:** New York, NY, United States
+- 🕒 **Posted:** 2026-12-21
+
+### [Strategic Account Manager](https://job-boards.greenhouse.io/hearst/jobs/4517648009) — Hearst
+- 📍 **Location:** Carmel, IN, United States; South San Francisco, CA, United States
+- 🕒 **Posted:** 2026-12-21
+
+### [Technical Account Manager](https://job-boards.greenhouse.io/hearst/jobs/4560644009) — Hearst
+- 📍 **Location:** Atlanta, GA, United States
+- 🕒 **Posted:** 2026-12-21
+
+### [Executive Assistant (Onsite)](https://job-boards.greenhouse.io/heartflowinc/jobs/6261791004) — HeartFlow
+- 📍 **Location:** San Francisco, California
 - 🕒 **Posted:** 2026-12-18
 
-### [Client Success Associate](https://job-boards.greenhouse.io/sage49/jobs/6249807004) — sage49
-- 📍 **Location:** New York, New York, United States
-- 🕒 **Posted:** 2026-11-26
+### [Marketing Associate Contractor](https://job-boards.greenhouse.io/heartflowinc/jobs/6271440004) — HeartFlow
+- 📍 **Location:** Rohnert Park, California; San Francisco, California
+- 🕒 **Posted:** 2026-12-07
 
-### [Enterprise Account Manager](https://job-boards.greenhouse.io/sage49/jobs/6224075004) — sage49
-- 📍 **Location:** New York, New York, United States
-- 🕒 **Posted:** 2026-11-26
-
-### [Customer Success Renewals Manager (Hybrid Eligible - Costa Rica)](https://job-boards.greenhouse.io/smartsheet/jobs/8501900) — Smartsheet
-- 📍 **Location:** San Jose, CR
-- 🕒 **Posted:** 2026-12-23
-
-### [Facility Account Manager](https://jobs.lever.co/ableserve/d3d6f668-c96d-48a3-b657-70e43da4a08f) — ableserve
-- 📍 **Location:** Newport Beach, CA
-- 🕒 **Posted:** 2026-12-23
-
-### [Business Development Representative](https://jobs.lever.co/filevine/7ecac85b-c926-470b-a84d-1e12cd3576f1) — Filevine
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2024-08-28
-
-### [Event Operations Coordinator](https://jobs.lever.co/filevine/e4abb2f5-baa4-4f57-a48f-0c8d760d8dd2) — Filevine
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-10-02
-
-### [Manager, Field Marketing](https://jobs.lever.co/filevine/20398adc-1785-4a10-992a-de84b5dad3cc) — Filevine
-- 📍 **Location:** Los Angeles
-- 🕒 **Posted:** 2026-11-19
-
-### [Manager, Field Marketing](https://jobs.lever.co/filevine/36670bb3-0f90-4523-9b76-3704c6516eb7) — Filevine
+### [Territory Account Manager - Atlanta, GA](https://job-boards.greenhouse.io/heartflowinc/jobs/6185224004) — HeartFlow
 - 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-11-19
+- 🕒 **Posted:** 2026-12-07
 
-### [Manager, Field Marketing](https://jobs.lever.co/filevine/90af172e-5e19-4849-b32c-64adeb10793a) — Filevine
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-11-19
+### [Territory Account Manager - South Atlanta, GA](https://job-boards.greenhouse.io/heartflowinc/jobs/6278478004) — HeartFlow
+- 📍 **Location:** Atlanta
+- 🕒 **Posted:** 2026-12-07
 
-### [Sales Operations Salesforce Analyst](https://jobs.lever.co/penumbrainc/dadcd31c-787a-4cae-b438-cad465930522) — Penumbra Inc
+### [Partner Account Manager - Atlanta](https://job-boards.greenhouse.io/humaninterest/jobs/8165305) — Human Interest
+- 📍 **Location:** Atlanta, GA Remote
+- 🕒 **Posted:** 2026-12-17
+
+### [Partner Account Manager - New York City](https://job-boards.greenhouse.io/humaninterest/jobs/8165366) — Human Interest
+- 📍 **Location:** New York City, NY Remote
+- 🕒 **Posted:** 2026-12-17
+
+### [Corporate Finance, Revenue Operations - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8889716002) — iCapital Network
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-11-24
+
+### [Executive Assistant - Associate ](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8967206002) — iCapital Network
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-04
+
+### [Executive Assistant](https://job-boards.greenhouse.io/ieqcapital/jobs/8219745003) — IEQ Capital
+- 📍 **Location:** Los Angeles, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [Business Development Representative, Inbound](https://job-boards.greenhouse.io/impact/jobs/7882953002) — impact.com
+- 📍 **Location:** New York City
+- 🕒 **Posted:** 2026-10-13
+
+### [Client Account Manager](https://job-boards.greenhouse.io/impiricus/jobs/5450123008) — Impiricus
+- 📍 **Location:** New York, NY, Atlanta, GA, or Remote, USA
+- 🕒 **Posted:** 2026-11-24
+
+### [Business Development Representative ](https://job-boards.greenhouse.io/instalilyai/jobs/4356210009) — InstaLILY
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-10
+
+### [Executive Assistant, Founders’ Office](https://job-boards.greenhouse.io/instalilyai/jobs/4453334009) — InstaLILY
+- 📍 **Location:** New York City
+- 🕒 **Posted:** 2026-11-18
+
+### [Operations Coordinator, Founders' Office](https://job-boards.greenhouse.io/instalilyai/jobs/4509396009) — InstaLILY
+- 📍 **Location:** New York City
+- 🕒 **Posted:** 2026-12-23
+
+### [Business Development Representative](https://job-boards.greenhouse.io/intercom/jobs/7807496) — Fin
+- 📍 **Location:** Chicago, Illinois
+- 🕒 **Posted:** 2026-12-14
+
+### [Business Development Representative](https://job-boards.greenhouse.io/intercom/jobs/8038696) — Fin
+- 📍 **Location:** San Francisco, California
+- 🕒 **Posted:** 2026-12-14
+
+### [Customer Success Manager, Scale](https://job-boards.greenhouse.io/intercom/jobs/7370567) — Fin
+- 📍 **Location:** Chicago, Illinois
+- 🕒 **Posted:** 2026-12-14
+
+### [Sales Development Representative](https://job-boards.greenhouse.io/intercom/jobs/7994073) — Fin
+- 📍 **Location:** Chicago, Illinois
+- 🕒 **Posted:** 2026-12-14
+
+### [Account Manager - Experiential ](https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4539528009) — jackmortonworldwide
+- 📍 **Location:** San Francisco, California, United States
+- 🕒 **Posted:** 2026-12-21
+
+### [Legal Operations Specialist](https://www.janestreet.com/join-jane-street/apply/8324512002?gh_jid=8324512002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Operations Specialist](https://www.janestreet.com/join-jane-street/apply/8360490002?gh_jid=8360490002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Recruiting Coordinator](https://www.janestreet.com/join-jane-street/apply/8560087002?gh_jid=8560087002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Recruiting Operations Specialist](https://www.janestreet.com/join-jane-street/apply/8687964002?gh_jid=8687964002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Talent Development, Infrastructure and Operations Specialist](https://www.janestreet.com/join-jane-street/apply/8868904002?gh_jid=8868904002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Customer Onboarding Manager](https://boards.greenhouse.io/justworks/jobs/8404062?gh_jid=8404062) — Justworks
+- 📍 **Location:** New York, New York
+- 🕒 **Posted:** 2026-12-24
+
+### [Customer Success Manager](https://boards.greenhouse.io/justworks/jobs/5136582?gh_jid=5136582) — Justworks
+- 📍 **Location:** New York, New York
+- 🕒 **Posted:** 2026-12-23
+
+### [Manager, Customer Success](https://boards.greenhouse.io/justworks/jobs/8375325?gh_jid=8375325) — Justworks
+- 📍 **Location:** New York, New York
+- 🕒 **Posted:** 2026-12-23
+
+### [Sales Development Representative (SDR)](https://boards.greenhouse.io/justworks/jobs/4923006?gh_jid=4923006) — Justworks
+- 📍 **Location:** New York, New York
+- 🕒 **Posted:** 2026-12-23
+
+### [Production Coordinator ](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5325477008) — k2spacecorporation
+- 📍 **Location:** Los Angeles, CA
+- 🕒 **Posted:** 2026-10-30
+
+### [Executive Assistant](https://job-boards.greenhouse.io/kairospower/jobs/6229994004) — Kairos Power
 - 📍 **Location:** Alameda, CA
-- 🕒 **Posted:** 2025-09-09
+- 🕒 **Posted:** 2026-11-30
 
-### [Account Manager](https://jobs.lever.co/salesdemo-jr/f189ac3d-107d-4d97-87ed-b08172120089) — Parkdepot
+### [Product Operations Specialist](https://job-boards.greenhouse.io/kikoff/jobs/4524378009) — Kikoff
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-12-16
+
+### [Account Manager (ENT/Strategic) (Remote) (Chicago, Illinois)](https://job-boards.greenhouse.io/knowbe4/jobs/8868242002) — KnowBe4
+- 📍 **Location:** Chicago, Illinois
+- 🕒 **Posted:** 2026-11-25
+
+### [Product Strategy & Operations Associate](https://job-boards.greenhouse.io/kodiak/jobs/4418166009) — Kodiak Robotics
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-10-20
+
+### [Media Planner](https://mna.co/jobs?gh_jid=4666840006) — m+a
+- 📍 **Location:** New York, New York
+- 🕒 **Posted:** 2026-11-23
+
+### [Field Operations Specialist](https://job-boards.greenhouse.io/machindustries/jobs/4388039009) — Mach Industries
+- 📍 **Location:** Huntington Beach, California, United States
+- 🕒 **Posted:** 2026-12-07
+
+### [Production Coordinator ](https://job-boards.greenhouse.io/machindustries/jobs/4430565009) — Mach Industries
+- 📍 **Location:** Huntington Beach, California, United States
+- 🕒 **Posted:** 2026-12-07
+
+### [Production Coordinator - 2nd Shift](https://job-boards.greenhouse.io/machindustries/jobs/4488980009) — Mach Industries
+- 📍 **Location:** Huntington Beach, California, United States
+- 🕒 **Posted:** 2026-12-07
+
+### [Growth Marketing Lead (Harry's)](https://job-boards.greenhouse.io/mammothbrands/jobs/8292656) — Mammoth Brands
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2019-07-24
+- 🕒 **Posted:** 2026-10-27
 
-### [Recruiting Coordinator](https://jobs.lever.co/salesdemo-jr/0e6bbf88-0379-4a9f-b63d-c80d155c4127) — Parkdepot
+### [Client Success Operations Manager](https://job-boards.greenhouse.io/mavenclinic/jobs/8981446002) — Maven Clinic
+- 📍 **Location:** New York, NY; Remote, US (Hub cities)
+- 🕒 **Posted:** 2026-12-10
+
+### [Executive Assistant](https://job-boards.greenhouse.io/mavenclinic/jobs/8947884002) — Maven Clinic
+- 📍 **Location:** New York, NY; San Francisco, CA
+- 🕒 **Posted:** 2026-12-04
+
+### [Digital Marketing Manager](https://job-boards.greenhouse.io/mettel/jobs/4732235006) — MetTel
+- 📍 **Location:** Holmdel, New Jersey, United States; New York, New York, United States
+- 🕒 **Posted:** 2026-11-25
+
+### [Account Manager ](https://job-boards.greenhouse.io/moxxidigital/jobs/5494556008) — Moxxi Digital
+- 📍 **Location:** New York, New York 
+- 🕒 **Posted:** 2026-11-25
+
+### [Junior Operations Specialist](https://job-boards.greenhouse.io/moxxidigital/jobs/5457593008) — Moxxi Digital
+- 📍 **Location:** New York, New York 
+- 🕒 **Posted:** 2026-10-19
+
+### [Account Manager - Tech B2C](https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144425004) — MrBeast
+- 📍 **Location:** Greenville, NC / New York, NY 
+- 🕒 **Posted:** 2026-12-08
+
+### [Executive Assistant, Enterprise](https://job-boards.greenhouse.io/scaleai/jobs/4760224005) — Scale AI
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2019-07-24
+- 🕒 **Posted:** 2026-12-08
 
-### [Sales Operations Specialist](https://jobs.lever.co/salesdemo-jr/12e0fccb-10fb-4944-b5f5-0031c23e9bfb) — Parkdepot
+### [Revenue Operations Manager](https://job-boards.greenhouse.io/scaleai/jobs/4740043005) — Scale AI
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2019-07-24
+- 🕒 **Posted:** 2026-11-18
 
-### [Sales Development Representative](https://jobs.lever.co/saviynt/f55fb815-84c2-4db3-9795-7da9630a8172) — Saviynt
-- 📍 **Location:** Atlanta, USA
-- 🕒 **Posted:** 2026-11-17
+### [Executive Assistant](https://job-boards.greenhouse.io/superapp/jobs/8819375002) — SuperApp
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-22
 
-### [Sales Development Representative -](https://jobs.lever.co/saviynt/fa96a339-dfb8-4bd1-ade8-ea7b03a3d29c) — Saviynt
-- 📍 **Location:** Chicago
-- 🕒 **Posted:** 2026-11-10
+### [Inside Sales Representative](https://job-boards.greenhouse.io/taxrise/jobs/4524414009) — TaxRise
+- 📍 **Location:** Irvine, CA
+- 🕒 **Posted:** 2026-12-14
 
-### [Project Coordinator - Santa Fe Springs](https://jobs.lever.co/tangraminteriors/4b7f34d9-164a-4d6e-afb7-6f5942834cfe) — Tangram Interiors
-- 📍 **Location:** Los Angeles, California
-- 🕒 **Posted:** 2022-01-11
+### [Resolution Account Manager](https://job-boards.greenhouse.io/taxrise/jobs/4556815009) — TaxRise
+- 📍 **Location:** Irvine, CA
+- 🕒 **Posted:** 2026-12-16
+
+### [Event & Field Marketing Specialist](https://job-boards.greenhouse.io/togetherai/jobs/5279973007) — Together AI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-11-02
+
+### [Field Marketing & Community Manager](https://job-boards.greenhouse.io/togetherai/jobs/5255618007) — Together AI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-11-02
+
+### [Recruiting Coordinator](https://job-boards.greenhouse.io/togetherai/jobs/4550767007) — Together AI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-11-02
+
+### [Account Manager II, Intermodal ](https://job-boards.greenhouse.io/uberfreight/jobs/5446576008) — uberfreight
+- 📍 **Location:** Chicago, IL 60607, United States
+- 🕒 **Posted:** 2026-12-03
+
+### [Carrier Sales Representative I ](https://job-boards.greenhouse.io/uberfreight/jobs/5474323008) — uberfreight
+- 📍 **Location:** Chicago, IL 60607, United States
+- 🕒 **Posted:** 2026-12-02
+
+### [Manager, Account Management - Intermodal Operations](https://job-boards.greenhouse.io/uberfreight/jobs/5478169008) — uberfreight
+- 📍 **Location:** Brea, CA 92821, United States
+- 🕒 **Posted:** 2026-12-02
+
+### [OS&D Account Manager II](https://job-boards.greenhouse.io/uberfreight/jobs/5490654008) — uberfreight
+- 📍 **Location:** Chicago, IL 60607, United States
+- 🕒 **Posted:** 2026-12-18
+
+### [Strategic Account Manager, LTL](https://job-boards.greenhouse.io/uberfreight/jobs/5445473008) — uberfreight
+- 📍 **Location:** Chicago, IL 60607, United States
+- 🕒 **Posted:** 2026-12-02
+
+### [Sales Operations Manager, Transaction Advisory Services](https://jobs.lever.co/Aprio/ab3ce12e-0892-4a6b-b132-a5220ec6493b) — Aprio
+- 📍 **Location:** Atlanta, GA
+- 🕒 **Posted:** 2026-12-07
+
+### [Business Operations Manager](https://jobs.lever.co/arraylabs.io/2c06b202-5ec2-4262-b0d9-47d53dc8fdbd) — Array Labs
+- 📍 **Location:** Redwood City, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Executive Assistant](https://jobs.lever.co/arraylabs.io/f30a1776-c52b-4d59-b11f-1bdfbe889dc9) — Array Labs
+- 📍 **Location:** Redwood City, CA
+- 🕒 **Posted:** 2026-12-22
+
+### [Multicultural Media Planner/Strategist (McDonald's)](https://jobs.lever.co/canvasww/66dc65a4-5f79-47f5-98b6-eb28e505f928) — Canvas Worldwide
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-11-22
+
+### [Sales Development Representative](https://jobs.lever.co/CollectlyInc/ac9c8a4b-461c-435c-bd4a-c29870b51b19) — Collectly
+- 📍 **Location:** San Francisco, California
+- 🕒 **Posted:** 2026-10-05

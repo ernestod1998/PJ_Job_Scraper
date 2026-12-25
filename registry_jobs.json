@@ -1,8 +1,734 @@
 {
-  "scraped_at": "2026-12-24 19:42 UTC",
-  "total": 216,
-  "new_count": 58,
+  "scraped_at": "2026-12-25 19:28 UTC",
+  "total": 244,
+  "new_count": 84,
   "jobs": [
+    {
+      "company": "Geotab",
+      "title": "Business Development Associate - Transportation and Logistics",
+      "location": "Atlanta, Georgia - USA",
+      "url": "https://job-boards.greenhouse.io/geotab/jobs/5440939008",
+      "date_posted": "2026-12-22",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Geotab",
+      "title": "Outbound Sales Development Representative",
+      "location": "Atlanta, Georgia - USA; Denver, Colorado - USA; Detroit, Michigan - USA; Las Vegas, Nevada - USA",
+      "url": "https://job-boards.greenhouse.io/geotab/jobs/5505216008",
+      "date_posted": "2026-12-22",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Built Technologies",
+      "title": "Manager, Account Management ",
+      "location": "Nashville, TN or  New York City ",
+      "url": "https://job-boards.greenhouse.io/getbuilt/jobs/4733976005",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Global Web Index",
+      "title": "Account Manager",
+      "location": "New York City, USA",
+      "url": "https://job-boards.greenhouse.io/globalwebindex/jobs/8978102002",
+      "date_posted": "2026-12-09",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Global Web Index",
+      "title": "Sales Development Representative ",
+      "location": "New York City, USA",
+      "url": "https://job-boards.greenhouse.io/globalwebindex/jobs/8863991002",
+      "date_posted": "2026-12-07",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Global Web Index",
+      "title": "Sales Development Representative - Future Opportunities",
+      "location": "London, UK; New York City, USA",
+      "url": "https://job-boards.greenhouse.io/globalwebindex/jobs/8388371002",
+      "date_posted": "2026-11-27",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glydways",
+      "title": "Executive Assistant",
+      "location": "Richmond, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/glydways/jobs/5316536007",
+      "date_posted": "2026-12-03",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Goodfire",
+      "title": "Executive Assistant",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/goodfire/jobs/5373349008",
+      "date_posted": "2026-12-01",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Gotion",
+      "title": "Sales Operations Manager",
+      "location": "Fremont, California",
+      "url": "https://job-boards.greenhouse.io/gotion/jobs/8163096002",
+      "date_posted": "2026-10-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "GuidePoint Security",
+      "title": "Associate Marketing Coordinator (Irvine, CA)",
+      "location": "Irvine, CA",
+      "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6242449004?gh_jid=6242449004",
+      "date_posted": "2026-11-03",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "hackerrank",
+      "title": "Customer Account Manager - Mid Market",
+      "location": "Hybrid in Santa Clara or Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8224639",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "hackerrank",
+      "title": "Customer Account Manager - SMB",
+      "location": "Hybrid in Santa Clara or Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/hackerrank/jobs/7861045",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "hackerrank",
+      "title": " Customer Account Manager - Strategic - West",
+      "location": "San Francisco Bay Area, New York, Los Angeles, Seattle, Salt Lake City, Phoenix, Denver",
+      "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8078029",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hearst",
+      "title": "Account Manager",
+      "location": "New York, NY, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4510713009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hearst",
+      "title": "Account Manager",
+      "location": "New York, NY, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4471575009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hearst",
+      "title": "Account Manager",
+      "location": "New York, NY, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4510653009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hearst",
+      "title": "Business Development Representative (BDR)",
+      "location": "Atlanta, GA, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4562538009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hearst",
+      "title": "Operations Coordinator",
+      "location": "New York, NY, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4508818009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hearst",
+      "title": "Post Production Coordinator",
+      "location": "New York, NY, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4478304009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hearst",
+      "title": "Production Coordinator ",
+      "location": "New York, NY, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4467704009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hearst",
+      "title": "Strategic Account Manager",
+      "location": "Carmel, IN, United States; South San Francisco, CA, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4517648009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hearst",
+      "title": "Technical Account Manager",
+      "location": "Atlanta, GA, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4560644009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "HeartFlow",
+      "title": "Executive Assistant (Onsite)",
+      "location": "San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6261791004",
+      "date_posted": "2026-12-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "HeartFlow",
+      "title": "Marketing Associate Contractor",
+      "location": "Rohnert Park, California; San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6271440004",
+      "date_posted": "2026-12-07",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "HeartFlow",
+      "title": "Territory Account Manager - Atlanta, GA",
+      "location": "Atlanta, GA",
+      "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6185224004",
+      "date_posted": "2026-12-07",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "HeartFlow",
+      "title": "Territory Account Manager - South Atlanta, GA",
+      "location": "Atlanta",
+      "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6278478004",
+      "date_posted": "2026-12-07",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Human Interest",
+      "title": "Partner Account Manager - Atlanta",
+      "location": "Atlanta, GA Remote",
+      "url": "https://job-boards.greenhouse.io/humaninterest/jobs/8165305",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Human Interest",
+      "title": "Partner Account Manager - New York City",
+      "location": "New York City, NY Remote",
+      "url": "https://job-boards.greenhouse.io/humaninterest/jobs/8165366",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "iCapital Network",
+      "title": "Corporate Finance, Revenue Operations - Associate",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8889716002",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "iCapital Network",
+      "title": "Executive Assistant - Associate ",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8967206002",
+      "date_posted": "2026-12-04",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "IEQ Capital",
+      "title": "Executive Assistant",
+      "location": "Los Angeles, CA",
+      "url": "https://job-boards.greenhouse.io/ieqcapital/jobs/8219745003",
+      "date_posted": "2026-12-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "impact.com",
+      "title": "Business Development Representative, Inbound",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/impact/jobs/7882953002",
+      "date_posted": "2026-10-13",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Impiricus",
+      "title": "Client Account Manager",
+      "location": "New York, NY, Atlanta, GA, or Remote, USA",
+      "url": "https://job-boards.greenhouse.io/impiricus/jobs/5450123008",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "InstaLILY",
+      "title": "Business Development Representative ",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/instalilyai/jobs/4356210009",
+      "date_posted": "2026-12-10",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "InstaLILY",
+      "title": "Executive Assistant, Founders\u2019 Office",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/instalilyai/jobs/4453334009",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "InstaLILY",
+      "title": "Operations Coordinator, Founders' Office",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/instalilyai/jobs/4509396009",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "Business Development Representative",
+      "location": "Chicago, Illinois",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/7807496",
+      "date_posted": "2026-12-14",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "Business Development Representative",
+      "location": "San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8038696",
+      "date_posted": "2026-12-14",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "Customer Success Manager, Scale",
+      "location": "Chicago, Illinois",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/7370567",
+      "date_posted": "2026-12-14",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "Sales Development Representative",
+      "location": "Chicago, Illinois",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/7994073",
+      "date_posted": "2026-12-14",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "jackmortonworldwide",
+      "title": "Account Manager - Experiential ",
+      "location": "San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4539528009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Legal Operations Specialist",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8324512002?gh_jid=8324512002",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Operations Specialist",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8360490002?gh_jid=8360490002",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Recruiting Coordinator",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8560087002?gh_jid=8560087002",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Recruiting Operations Specialist",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8687964002?gh_jid=8687964002",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Talent Development, Infrastructure and Operations Specialist",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8868904002?gh_jid=8868904002",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Justworks",
+      "title": "Customer Onboarding Manager",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8404062?gh_jid=8404062",
+      "date_posted": "2026-12-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Justworks",
+      "title": "Customer Success Manager",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/5136582?gh_jid=5136582",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Justworks",
+      "title": "Manager, Customer Success",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8375325?gh_jid=8375325",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Justworks",
+      "title": "Sales Development Representative (SDR)",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/4923006?gh_jid=4923006",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "k2spacecorporation",
+      "title": "Production Coordinator ",
+      "location": "Los Angeles, CA",
+      "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5325477008",
+      "date_posted": "2026-10-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Kairos Power",
+      "title": "Executive Assistant",
+      "location": "Alameda, CA",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6229994004",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Kikoff",
+      "title": "Product Operations Specialist",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/kikoff/jobs/4524378009",
+      "date_posted": "2026-12-16",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "KnowBe4",
+      "title": "Account Manager (ENT/Strategic) (Remote) (Chicago, Illinois)",
+      "location": "Chicago, Illinois",
+      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8868242002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Kodiak Robotics",
+      "title": "Product Strategy & Operations Associate",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/kodiak/jobs/4418166009",
+      "date_posted": "2026-10-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "m+a",
+      "title": "Media Planner",
+      "location": "New York, New York",
+      "url": "https://mna.co/jobs?gh_jid=4666840006",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Mach Industries",
+      "title": "Field Operations Specialist",
+      "location": "Huntington Beach, California, United States",
+      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4388039009",
+      "date_posted": "2026-12-07",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Mach Industries",
+      "title": "Production Coordinator ",
+      "location": "Huntington Beach, California, United States",
+      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4430565009",
+      "date_posted": "2026-12-07",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Mach Industries",
+      "title": "Production Coordinator - 2nd Shift",
+      "location": "Huntington Beach, California, United States",
+      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4488980009",
+      "date_posted": "2026-12-07",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Mammoth Brands",
+      "title": "Growth Marketing Lead (Harry's)",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/mammothbrands/jobs/8292656",
+      "date_posted": "2026-10-27",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Maven Clinic",
+      "title": "Client Success Operations Manager",
+      "location": "New York, NY; Remote, US (Hub cities)",
+      "url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8981446002",
+      "date_posted": "2026-12-10",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Maven Clinic",
+      "title": "Executive Assistant",
+      "location": "New York, NY; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8947884002",
+      "date_posted": "2026-12-04",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "MetTel",
+      "title": "Digital Marketing Manager",
+      "location": "Holmdel, New Jersey, United States; New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/mettel/jobs/4732235006",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Moxxi Digital",
+      "title": "Account Manager ",
+      "location": "New York, New York ",
+      "url": "https://job-boards.greenhouse.io/moxxidigital/jobs/5494556008",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Moxxi Digital",
+      "title": "Junior Operations Specialist",
+      "location": "New York, New York ",
+      "url": "https://job-boards.greenhouse.io/moxxidigital/jobs/5457593008",
+      "date_posted": "2026-10-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "MrBeast",
+      "title": "Account Manager - Tech B2C",
+      "location": "Greenville, NC / New York, NY ",
+      "url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144425004",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
     {
       "company": "Natera",
       "title": "Logistics Coordinator 1 - Pleasanton, CA",
@@ -488,6 +1214,28 @@
       ]
     },
     {
+      "company": "Scale AI",
+      "title": "Executive Assistant, Enterprise",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4760224005",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Revenue Operations Manager",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4740043005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Scopely",
       "title": "Executive Talent Acquisition and Operations Coordinator",
       "location": "US - Culver City, United States",
@@ -655,8 +1403,8 @@
     {
       "company": "SpaceX",
       "title": "Client Account Manager",
-      "location": "Los Angeles, CA",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8954862002?gh_jid=8954862002",
+      "location": "New York City, NY",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8954865002?gh_jid=8954865002",
       "date_posted": "2026-12-12",
       "ats": "Greenhouse",
       "feeds": [
@@ -666,8 +1414,8 @@
     {
       "company": "SpaceX",
       "title": "Client Account Manager",
-      "location": "New York City, NY",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8954865002?gh_jid=8954865002",
+      "location": "Los Angeles, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8954862002?gh_jid=8954862002",
       "date_posted": "2026-12-12",
       "ats": "Greenhouse",
       "feeds": [
@@ -961,11 +1709,44 @@
       ]
     },
     {
+      "company": "SuperApp",
+      "title": "Executive Assistant",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/superapp/jobs/8819375002",
+      "date_posted": "2026-12-22",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Sustainable Talent",
       "title": "Consumer Marketing Specialist supporting Nvidia",
       "location": "Santa Clara, CA",
       "url": "https://job-boards.greenhouse.io/sustainabletalent/jobs/4730005005",
       "date_posted": "2026-11-11",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "TaxRise",
+      "title": "Inside Sales Representative",
+      "location": "Irvine, CA",
+      "url": "https://job-boards.greenhouse.io/taxrise/jobs/4524414009",
+      "date_posted": "2026-12-14",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "TaxRise",
+      "title": "Resolution Account Manager",
+      "location": "Irvine, CA",
+      "url": "https://job-boards.greenhouse.io/taxrise/jobs/4556815009",
+      "date_posted": "2026-12-16",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -1192,6 +1973,39 @@
       ]
     },
     {
+      "company": "Together AI",
+      "title": "Event & Field Marketing Specialist",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5279973007",
+      "date_posted": "2026-11-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Together AI",
+      "title": "Field Marketing & Community Manager",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5255618007",
+      "date_posted": "2026-11-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Together AI",
+      "title": "Recruiting Coordinator",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/4550767007",
+      "date_posted": "2026-11-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Trace3",
       "title": "Inside Sales Coordinator (Temp)",
       "location": "Irvine, CA, United States",
@@ -1241,6 +2055,61 @@
       "location": "Los Altos, CA",
       "url": "https://job-boards.greenhouse.io/uareai/jobs/4391176009",
       "date_posted": "2026-10-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "uberfreight",
+      "title": "Account Manager II, Intermodal ",
+      "location": "Chicago, IL 60607, United States",
+      "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5446576008",
+      "date_posted": "2026-12-03",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "uberfreight",
+      "title": "Carrier Sales Representative I ",
+      "location": "Chicago, IL 60607, United States",
+      "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5474323008",
+      "date_posted": "2026-12-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "uberfreight",
+      "title": "Manager, Account Management - Intermodal Operations",
+      "location": "Brea, CA 92821, United States",
+      "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5478169008",
+      "date_posted": "2026-12-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "uberfreight",
+      "title": "OS&D Account Manager II",
+      "location": "Chicago, IL 60607, United States",
+      "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5490654008",
+      "date_posted": "2026-12-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "uberfreight",
+      "title": "Strategic Account Manager, LTL",
+      "location": "Chicago, IL 60607, United States",
+      "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5445473008",
+      "date_posted": "2026-12-02",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -1643,6 +2512,39 @@
       ]
     },
     {
+      "company": "Aprio",
+      "title": "Sales Operations Manager, Transaction Advisory Services",
+      "location": "Atlanta, GA",
+      "url": "https://jobs.lever.co/Aprio/ab3ce12e-0892-4a6b-b132-a5220ec6493b",
+      "date_posted": "2026-12-07",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Array Labs",
+      "title": "Business Operations Manager",
+      "location": "Redwood City, CA",
+      "url": "https://jobs.lever.co/arraylabs.io/2c06b202-5ec2-4262-b0d9-47d53dc8fdbd",
+      "date_posted": "2026-12-23",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Array Labs",
+      "title": "Executive Assistant",
+      "location": "Redwood City, CA",
+      "url": "https://jobs.lever.co/arraylabs.io/f30a1776-c52b-4d59-b11f-1bdfbe889dc9",
+      "date_posted": "2026-12-22",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Bisnow",
       "title": "Business Development Representative",
       "location": "New York City",
@@ -1742,11 +2644,33 @@
       ]
     },
     {
+      "company": "Canvas Worldwide",
+      "title": "Multicultural Media Planner/Strategist (McDonald's)",
+      "location": "New York, NY",
+      "url": "https://jobs.lever.co/canvasww/66dc65a4-5f79-47f5-98b6-eb28e505f928",
+      "date_posted": "2026-11-22",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Certik",
       "title": "IT Operations Specialist",
       "location": "New York, New York",
       "url": "https://jobs.lever.co/certik/5191720e-c026-4f53-b58a-094e0ec049f6",
       "date_posted": "2026-05-15",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Collectly",
+      "title": "Sales Development Representative",
+      "location": "San Francisco, California",
+      "url": "https://jobs.lever.co/CollectlyInc/ac9c8a4b-461c-435c-bd4a-c29870b51b19",
+      "date_posted": "2026-10-05",
       "ats": "Lever",
       "feeds": [
         "general"
@@ -1762,817 +2686,47 @@
       "feeds": [
         "general"
       ]
-    },
-    {
-      "company": "Dutch",
-      "title": "Public Relations Manager",
-      "location": "Oakland, California",
-      "url": "https://jobs.lever.co/dutch/45f8a8fd-0253-44a8-af8f-16497b702602",
-      "date_posted": "2026-12-17",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Filevine",
-      "title": "Business Development Representative",
-      "location": "Chicago, IL",
-      "url": "https://jobs.lever.co/filevine/7ecac85b-c926-470b-a84d-1e12cd3576f1",
-      "date_posted": "2024-08-28",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Filevine",
-      "title": "Event Operations Coordinator",
-      "location": "Chicago, IL",
-      "url": "https://jobs.lever.co/filevine/e4abb2f5-baa4-4f57-a48f-0c8d760d8dd2",
-      "date_posted": "2026-10-02",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Filevine",
-      "title": "Manager, Field Marketing",
-      "location": "Los Angeles",
-      "url": "https://jobs.lever.co/filevine/20398adc-1785-4a10-992a-de84b5dad3cc",
-      "date_posted": "2026-11-19",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Filevine",
-      "title": "Manager, Field Marketing",
-      "location": "Atlanta, GA",
-      "url": "https://jobs.lever.co/filevine/36670bb3-0f90-4523-9b76-3704c6516eb7",
-      "date_posted": "2026-11-19",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Filevine",
-      "title": "Manager, Field Marketing",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/filevine/90af172e-5e19-4849-b32c-64adeb10793a",
-      "date_posted": "2026-11-19",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FinQuery",
-      "title": "Sales Development Representative (SDR)",
-      "location": "Atlanta, GA",
-      "url": "https://jobs.lever.co/finquery/763b1be4-025b-4289-a8d4-ec0727fa7a78",
-      "date_posted": "2025-09-08",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Greenlight",
-      "title": "Business Development Representative",
-      "location": "Atlanta, GA",
-      "url": "https://jobs.lever.co/greenlight/0cad9e47-c7e8-4ce6-8e62-9afb17a04ed0",
-      "date_posted": "2026-06-12",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hive",
-      "title": "Business Operations Analyst",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/hive/26937957-8c78-4835-bc10-bdb3c8d78931",
-      "date_posted": "2026-10-15",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hive",
-      "title": "Business Operations Associate",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/hive/f8d74d93-d64c-43fe-83c6-7f5525b8bfe1",
-      "date_posted": "2026-10-15",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hive",
-      "title": "Business Operations Manager",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/hive/93c73b0b-a965-411a-916e-422c2f02287d",
-      "date_posted": "2026-10-15",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hive",
-      "title": "Customer Success Lead",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/hive/bfe54a80-2736-4c44-868a-79971a11d599",
-      "date_posted": "2026-10-15",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hive",
-      "title": "Growth Marketing Lead",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/hive/b39022b8-15bc-4a82-bb49-bc7b7ad6a6b2",
-      "date_posted": "2026-10-15",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hive",
-      "title": "Growth Strategy & Operations Associate",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/hive/b000e904-0c59-4c81-b7ad-a6f2844a94d6",
-      "date_posted": "2026-11-18",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hive",
-      "title": "Marketing Associate",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/hive/9fc928a8-9423-4183-a047-b79096f2c792",
-      "date_posted": "2026-10-15",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hive",
-      "title": "Recruiting Coordinator",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/hive/714e298e-c550-450c-9c1d-c573c9f538ae",
-      "date_posted": "2026-10-15",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hive",
-      "title": "Sales Development Representative",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/hive/f6ebe0aa-ba07-4b9b-86f6-8f40ca652a8d",
-      "date_posted": "2026-10-15",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hive",
-      "title": "Sales Operations Analyst",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/hive/9af1a013-7bc9-471f-bf9f-431478e1fbbc",
-      "date_posted": "2026-10-15",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hive",
-      "title": "Sales Operations Manager",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/hive/9930f25f-3a6d-4bd3-81b7-51969089f71c",
-      "date_posted": "2026-10-15",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tinder",
-      "title": "Business Development Operations Specialist",
-      "location": "Los Angeles, California",
-      "url": "https://jobs.lever.co/matchgroup/230733db-0bff-4381-bb96-ae7320b54411",
-      "date_posted": "2026-10-20",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Metergy Solutions",
-      "title": "Client Success Specialist",
-      "location": "New York, New York",
-      "url": "https://jobs.lever.co/metergysolutions/3961cde6-c651-44ac-806f-64e4fdc98ace",
-      "date_posted": "2026-12-17",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Palantir",
-      "title": "Forward Deployed Enablement Engineer - Customer Success",
-      "location": "New York, NY",
-      "url": "https://jobs.lever.co/palantir/4cba9c95-d16f-440d-83e7-2352480f689f",
-      "date_posted": "2024-11-13",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Palantir",
-      "title": "Legal Operations Specialist",
-      "location": "New York, NY",
-      "url": "https://jobs.lever.co/palantir/18383723-04a2-44ae-ae58-1166a76f0859",
-      "date_posted": "2025-02-24",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Palantir",
-      "title": "Legal Operations Specialist",
-      "location": "Palo Alto, CA",
-      "url": "https://jobs.lever.co/palantir/3c0c9552-f4ae-4467-b032-5809d2d62724",
-      "date_posted": "2026-09-03",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Palantir",
-      "title": "Talent Coordinator",
-      "location": "New York, NY",
-      "url": "https://jobs.lever.co/palantir/4186c7e2-1fc4-4049-81fb-fa98efb9d1de",
-      "date_posted": "2024-12-16",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Penumbra Inc",
-      "title": "Sales Operations Salesforce Analyst",
-      "location": "Alameda, CA",
-      "url": "https://jobs.lever.co/penumbrainc/dadcd31c-787a-4cae-b438-cad465930522",
-      "date_posted": "2025-09-09",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pigment",
-      "title": "Customer Success Lead - San Francisco",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/pigment/104912fb-cc2b-4199-8d04-504d06ba4f5c",
-      "date_posted": "2026-11-04",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pigment",
-      "title": "Customer Success Manager, EPM  - San Francisco",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/pigment/f5471302-f110-4940-a509-f18ece1bdd3d",
-      "date_posted": "2026-05-13",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pigment",
-      "title": "Technical Account Manager, Success Advisory - San Francisco",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/pigment/c52b57cb-aec0-44c9-ad32-eee814affcb0",
-      "date_posted": "2026-07-14",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PlusAI",
-      "title": "Vehicle Operations Specialist",
-      "location": "Fremont, CA",
-      "url": "https://jobs.lever.co/plus-2/4afbf05b-6448-4e2b-b607-10383aca103f",
-      "date_posted": "2026-10-05",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Regal",
-      "title": "Business Development Representative",
-      "location": "New York, New York",
-      "url": "https://jobs.lever.co/regal.ai/8eaa923d-f4a1-4f8c-80b2-fbb9471dfda0",
-      "date_posted": "2026-05-26",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Regal",
-      "title": "Executive Assistant",
-      "location": "New York, New York",
-      "url": "https://jobs.lever.co/regal.ai/5c232fad-a050-4efb-8b5d-0f2d715fa622",
-      "date_posted": "2026-11-24",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Parkdepot",
-      "title": "Account Manager",
-      "location": "New York, NY",
-      "url": "https://jobs.lever.co/salesdemo-jr/f189ac3d-107d-4d97-87ed-b08172120089",
-      "date_posted": "2019-07-24",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Parkdepot",
-      "title": "Recruiting Coordinator",
-      "location": "San Francisco, CA",
-      "url": "https://jobs.lever.co/salesdemo-jr/0e6bbf88-0379-4a9f-b63d-c80d155c4127",
-      "date_posted": "2019-07-24",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Parkdepot",
-      "title": "Sales Operations Specialist",
-      "location": "San Francisco, CA",
-      "url": "https://jobs.lever.co/salesdemo-jr/12e0fccb-10fb-4944-b5f5-0031c23e9bfb",
-      "date_posted": "2019-07-24",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Saviynt",
-      "title": "Sales Development Representative",
-      "location": "Atlanta, USA",
-      "url": "https://jobs.lever.co/saviynt/f55fb815-84c2-4db3-9795-7da9630a8172",
-      "date_posted": "2026-11-17",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Saviynt",
-      "title": "Sales Development Representative -",
-      "location": "Chicago",
-      "url": "https://jobs.lever.co/saviynt/fa96a339-dfb8-4bd1-ade8-ea7b03a3d29c",
-      "date_posted": "2026-11-10",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ServiceRocket",
-      "title": "Enterprise Account Manager",
-      "location": "Palo Alto, United States",
-      "url": "https://jobs.lever.co/servicerocket/d8947b7b-1618-4909-9b4a-bcb428d82040",
-      "date_posted": "2026-08-27",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Side",
-      "title": "Sales Development Representative",
-      "location": "San Francisco, California",
-      "url": "https://jobs.lever.co/sideinc/e2ac5cd8-5dff-4f14-83f4-617fbbc862dd",
-      "date_posted": "2026-10-20",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SunSource",
-      "title": "Account Manager - Instrumentation & Valves Products",
-      "location": "Atlanta, GA 30360",
-      "url": "https://jobs.lever.co/sunsrce/ce0e90e7-c7c0-40f6-9f8e-82bba5286222",
-      "date_posted": "2026-07-31",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SunSource",
-      "title": "CA - Field Sales Representative - Fluid Control, Filtration and Handling - Long Beach/Los Angeles, CA",
-      "location": "Los Angeles, CA 90012",
-      "url": "https://jobs.lever.co/sunsrce/d7384da4-d2f9-464b-bb90-4c266fed2f52",
-      "date_posted": "2026-12-22",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SunSource",
-      "title": "Field Sales Representative - Fluid Handling Solutions - San Jose, CA",
-      "location": "San Jose, CA 95131",
-      "url": "https://jobs.lever.co/sunsrce/3059795e-2c6a-4db1-8661-e68e30cada48",
-      "date_posted": "2026-10-20",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SunSource",
-      "title": "Industrial Sales Account Manager Trainee \u2013 Development Program",
-      "location": "Chicago, IL 60601",
-      "url": "https://jobs.lever.co/sunsrce/c57bad59-59c3-4e84-ad2c-6efcc1e83957",
-      "date_posted": "2026-05-04",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SunSource",
-      "title": "Inside Sales Representative - Instrumentation Products",
-      "location": "Marietta, GA 30067",
-      "url": "https://jobs.lever.co/sunsrce/a4da977d-36e1-47a3-b4d4-1d5719722eb5",
-      "date_posted": "2026-09-04",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tangram Interiors",
-      "title": "Project Coordinator - Santa Fe Springs",
-      "location": "Los Angeles, California",
-      "url": "https://jobs.lever.co/tangraminteriors/4b7f34d9-164a-4d6e-afb7-6f5942834cfe",
-      "date_posted": "2022-01-11",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AHEAD",
-      "title": "Executive Assistant",
-      "location": "Chicago, Illinois",
-      "url": "https://jobs.lever.co/thinkahead/a38ebbfd-c54b-4888-886e-d29a4757e0f8",
-      "date_posted": "2026-11-20",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AHEAD",
-      "title": "Field Marketing Manager, West",
-      "location": "Los Angeles, California",
-      "url": "https://jobs.lever.co/thinkahead/96907b42-8e2d-4fc4-b731-01c384ec0bcc",
-      "date_posted": "2026-08-12",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Toyota Research Institute",
-      "title": "Executive Assistant",
-      "location": "Los Altos, CA",
-      "url": "https://jobs.lever.co/tri/70c2f0c5-c1e0-452e-9f57-82fc7e08d7bd",
-      "date_posted": "2026-08-24",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Veeva Systems",
-      "title": "Associate Manager - Field Marketing",
-      "location": "New York - New York City",
-      "url": "https://jobs.lever.co/veeva/666b1017-7c2a-46a4-8d42-6ae69970d93f",
-      "date_posted": "2026-10-06",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Veeva Systems",
-      "title": "Customer Success Manager - Quality",
-      "location": "Illinois - Chicago",
-      "url": "https://jobs.lever.co/veeva/579e0618-1cf5-46d7-a6cd-3360c66103f9",
-      "date_posted": "2026-10-08",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Veeva Systems",
-      "title": "Field Marketing - Associate Manager / Manager",
-      "location": "New York - New York City",
-      "url": "https://jobs.lever.co/veeva/86e1b928-00f4-4991-ad4c-b33e88d59d24",
-      "date_posted": "2021-06-04",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Veeva Systems",
-      "title": "Marketing Analytics - Client Services Associate - July 2027 Start Date - ADP",
-      "location": "New York - New York City",
-      "url": "https://jobs.lever.co/veeva/2d2cce21-bba9-42e7-b1b8-e5cf83ebe4c2",
-      "date_posted": "2023-08-15",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Veeva Systems",
-      "title": "Product Marketing Associate Manager - Commercial Content",
-      "location": "New York - New York City",
-      "url": "https://jobs.lever.co/veeva/9e66f563-e3ea-4587-a691-80ca3b3836de",
-      "date_posted": "2026-09-04",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Waabi",
-      "title": "Executive Assistant, Office of the CEO",
-      "location": "San Francisco, CA",
-      "url": "https://jobs.lever.co/waabi/110093da-f6eb-4421-b8ea-0f07737e1678",
-      "date_posted": "2026-09-30",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Xsolla",
-      "title": "Experiential Marketing Event Manager",
-      "location": "Los Angeles, United States",
-      "url": "https://jobs.lever.co/xsolla/3499bb12-7f11-4d84-9057-89252e1f9432",
-      "date_posted": "2026-10-07",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Xsolla",
-      "title": "Field Marketing Manager, Americas",
-      "location": "Los Angeles, United States",
-      "url": "https://jobs.lever.co/xsolla/774add71-dde5-42f9-9b25-11618d7b60d8",
-      "date_posted": "2026-11-19",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
     }
   ],
   "new_jobs": [
     {
-      "company": "Natera",
-      "title": "Logistics Coordinator 1 - Pleasanton, CA",
-      "location": "Pleasanton, CA",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6291545004",
-      "date_posted": "2026-12-18",
+      "company": "Geotab",
+      "title": "Business Development Associate - Transportation and Logistics",
+      "location": "Atlanta, Georgia - USA",
+      "url": "https://job-boards.greenhouse.io/geotab/jobs/5440939008",
+      "date_posted": "2026-12-22",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Neros Technologies",
-      "title": "Flight Test Operations Specialist",
-      "location": "Torrance, California, United States",
-      "url": "https://www.neros.tech/role?gh_jid=5276787007",
-      "date_posted": "2026-12-17",
+      "company": "Geotab",
+      "title": "Outbound Sales Development Representative",
+      "location": "Atlanta, Georgia - USA; Denver, Colorado - USA; Detroit, Michigan - USA; Las Vegas, Nevada - USA",
+      "url": "https://job-boards.greenhouse.io/geotab/jobs/5505216008",
+      "date_posted": "2026-12-22",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Neros Technologies",
-      "title": "Media Relations Manager",
-      "location": "Torrance, California, United States",
-      "url": "https://www.neros.tech/role?gh_jid=5197722007",
-      "date_posted": "2026-12-17",
+      "company": "Built Technologies",
+      "title": "Manager, Account Management ",
+      "location": "Nashville, TN or  New York City ",
+      "url": "https://job-boards.greenhouse.io/getbuilt/jobs/4733976005",
+      "date_posted": "2026-12-08",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "NewsBreak",
-      "title": "Account Manager, Local Ads",
-      "location": "Mountain View, California, United States",
-      "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4733555006",
-      "date_posted": "2026-12-18",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "obexp",
-      "title": "Event Operations Coordinator",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/obexp/jobs/8926165002",
-      "date_posted": "2026-10-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "obexp",
-      "title": "Field Marketing Operations Support (Embedded)",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/obexp/jobs/8926157002",
-      "date_posted": "2026-10-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Oklo",
-      "title": "Operations Associate",
-      "location": "Santa Clara, CA or Remote",
-      "url": "https://job-boards.greenhouse.io/oklo/jobs/6239167004",
-      "date_posted": "2026-12-21",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ooma",
-      "title": "Inside Sales Representative",
-      "location": "Newark, California",
-      "url": "https://job-boards.greenhouse.io/ooma/jobs/5326711007",
-      "date_posted": "2026-12-18",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "OpenTable",
-      "title": "Sales Development Representative (Hybrid)",
-      "location": "Chicago, IL",
-      "url": "https://job-boards.greenhouse.io/opentable/jobs/8927353002",
-      "date_posted": "2026-11-09",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Oscar Health",
-      "title": "Operations Specialist, Risk Adjustment",
-      "location": "New York, New York, United States",
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8303591",
-      "date_posted": "2026-12-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Otter",
-      "title": "Customer Success Associate",
-      "location": "Los Angeles, CA",
-      "url": "https://job-boards.greenhouse.io/otter/jobs/8922491002",
-      "date_posted": "2026-12-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PagerDuty",
-      "title": "Business Development Representative - ATL",
-      "location": "Atlanta",
-      "url": "https://job-boards.greenhouse.io/pagerduty/jobs/5831509004",
-      "date_posted": "2026-08-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PagerDuty",
-      "title": "Business Development Representative - SF",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/pagerduty/jobs/5831506004",
-      "date_posted": "2026-08-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PagerDuty",
-      "title": "Event Marketing Manager",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6293828004",
-      "date_posted": "2026-12-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PagerDuty",
-      "title": "Future Openings - Business Development Representative",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6283156004",
-      "date_posted": "2026-12-07",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pallet",
-      "title": "Field & Event Marketing Manager",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/pallet/jobs/5303668007",
-      "date_posted": "2026-12-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Peregrine",
-      "title": "Post-Sales Operations Manager",
-      "location": "San Francisco, California, United States",
-      "url": "https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4764326005",
-      "date_posted": "2026-12-15",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PitchBook",
+      "company": "Global Web Index",
       "title": "Account Manager",
-      "location": "New York, New York, United States",
-      "url": "https://job-boards.greenhouse.io/pitchbookdata/jobs/4727798006",
+      "location": "New York City, USA",
+      "url": "https://job-boards.greenhouse.io/globalwebindex/jobs/8978102002",
       "date_posted": "2026-12-09",
       "ats": "Greenhouse",
       "feeds": [
@@ -2580,54 +2734,76 @@
       ]
     },
     {
-      "company": "Planet",
-      "title": "Customer Success Manager II, Commercial Markets",
-      "location": "San Francisco, CA; Denver, CO",
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8334402",
-      "date_posted": "2026-12-18",
+      "company": "Global Web Index",
+      "title": "Sales Development Representative ",
+      "location": "New York City, USA",
+      "url": "https://job-boards.greenhouse.io/globalwebindex/jobs/8863991002",
+      "date_posted": "2026-12-07",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Planet",
-      "title": "Intern, Content Marketing (Customer Storytelling)",
+      "company": "Global Web Index",
+      "title": "Sales Development Representative - Future Opportunities",
+      "location": "London, UK; New York City, USA",
+      "url": "https://job-boards.greenhouse.io/globalwebindex/jobs/8388371002",
+      "date_posted": "2026-11-27",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glydways",
+      "title": "Executive Assistant",
+      "location": "Richmond, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/glydways/jobs/5316536007",
+      "date_posted": "2026-12-03",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Goodfire",
+      "title": "Executive Assistant",
       "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460727",
-      "date_posted": "2026-12-18",
+      "url": "https://job-boards.greenhouse.io/goodfire/jobs/5373349008",
+      "date_posted": "2026-12-01",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Point72",
-      "title": "Security Operations Specialist",
-      "location": "New York, NY ",
-      "url": "https://boards.greenhouse.io/point72/jobs/8773510002?gh_jid=8773510002",
-      "date_posted": "2026-12-18",
+      "company": "Gotion",
+      "title": "Sales Operations Manager",
+      "location": "Fremont, California",
+      "url": "https://job-boards.greenhouse.io/gotion/jobs/8163096002",
+      "date_posted": "2026-10-21",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Pure Storage",
-      "title": "Communications Specialist, Global Sales Communications, PMO",
-      "location": "Santa Clara, California",
-      "url": "https://job-boards.greenhouse.io/purestorage/jobs/8484978",
-      "date_posted": "2026-12-17",
+      "company": "GuidePoint Security",
+      "title": "Associate Marketing Coordinator (Irvine, CA)",
+      "location": "Irvine, CA",
+      "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6242449004?gh_jid=6242449004",
+      "date_posted": "2026-11-03",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Pure Storage",
-      "title": "Customer Success Manager ",
-      "location": "Raleigh, North Carolina; Santa Clara, California",
-      "url": "https://job-boards.greenhouse.io/purestorage/jobs/8300846",
+      "company": "hackerrank",
+      "title": "Customer Account Manager - Mid Market",
+      "location": "Hybrid in Santa Clara or Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8224639",
       "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
@@ -2635,164 +2811,32 @@
       ]
     },
     {
-      "company": "Pure Storage",
-      "title": "Lead HR Operations Specialist, AMER",
-      "location": "Santa Clara, California",
-      "url": "https://job-boards.greenhouse.io/purestorage/jobs/8353214",
-      "date_posted": "2026-11-17",
+      "company": "hackerrank",
+      "title": "Customer Account Manager - SMB",
+      "location": "Hybrid in Santa Clara or Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/hackerrank/jobs/7861045",
+      "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Pure Storage",
-      "title": "Lifecycle Account Manager",
-      "location": "Chicago, Illinois; New York, New York",
-      "url": "https://job-boards.greenhouse.io/purestorage/jobs/8325140",
-      "date_posted": "2026-12-15",
+      "company": "hackerrank",
+      "title": " Customer Account Manager - Strategic - West",
+      "location": "San Francisco Bay Area, New York, Los Angeles, Seattle, Salt Lake City, Phoenix, Denver",
+      "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8078029",
+      "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Pure Storage",
-      "title": "Lifecycle Account Manager",
-      "location": "Atlanta, Georgia; Chicago, Illinois; New York, New York",
-      "url": "https://job-boards.greenhouse.io/purestorage/jobs/8439627",
-      "date_posted": "2026-12-05",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pure Storage",
-      "title": "Partner Account Manager - Bay Area ",
-      "location": "Santa Clara, California",
-      "url": "https://job-boards.greenhouse.io/purestorage/jobs/8289985",
-      "date_posted": "2026-11-13",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pure Storage",
-      "title": "Recruiting Coordinator (12 month contract) In Person - Santa Clara, CA",
-      "location": "Santa Clara, California",
-      "url": "https://job-boards.greenhouse.io/purestorage/jobs/7270980",
-      "date_posted": "2026-12-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pure Storage",
-      "title": "Sales Development Representative",
-      "location": "Chicago, Illinois",
-      "url": "https://job-boards.greenhouse.io/purestorage/jobs/8412378",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pure Storage",
-      "title": "Sales Operations Manager, Commercial",
-      "location": "Chicago, Illinois",
-      "url": "https://job-boards.greenhouse.io/purestorage/jobs/8327227",
-      "date_posted": "2026-12-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pure Storage",
-      "title": "Sales Operations Manager, Enterprise ",
-      "location": "New York, New York",
-      "url": "https://job-boards.greenhouse.io/purestorage/jobs/8318747",
-      "date_posted": "2026-12-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Real Chemistry",
-      "title": "Account Manager (Healthcare Communications)",
-      "location": "Boston - Massachusetts; Carmel - Indiana; Chicago - Illinois; Lambertville - New Jersey; Remote - USA",
-      "url": "https://job-boards.greenhouse.io/realchemistry/jobs/5498322008",
-      "date_posted": "2026-12-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Real Chemistry",
-      "title": "Account Manager (Healthcare Communications)",
-      "location": "Boston - Massachusetts; Carmel - Indiana; Chicago - Illinois; Lambertville - New Jersey; Remote - USA",
-      "url": "https://job-boards.greenhouse.io/realchemistry/jobs/5458526008",
-      "date_posted": "2026-12-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Real Chemistry",
-      "title": "Account Manager (Healthcare Communications)",
-      "location": "Boston - Massachusetts; Carmel - Indiana; Chicago - Illinois; Lambertville - New Jersey; Remote - USA",
-      "url": "https://job-boards.greenhouse.io/realchemistry/jobs/5498320008",
-      "date_posted": "2026-12-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Relativity Space",
-      "title": "Event Coordinator (Contractor) ",
-      "location": "Long Beach, California, United States",
-      "url": "https://boards.greenhouse.io/relativity/jobs/8943551002?gh_jid=8943551002",
-      "date_posted": "2026-11-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Relativity Space",
-      "title": "Recruiting Coordinator (Contract)",
-      "location": "Long Beach, California, United States",
-      "url": "https://boards.greenhouse.io/relativity/jobs/7959730002?gh_jid=7959730002",
-      "date_posted": "2026-12-22",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Reltio",
-      "title": "Customer Success Manager",
-      "location": "New York, Boston, Washington DC, Atlanta, Tampa",
-      "url": "https://job-boards.greenhouse.io/reltio/jobs/6265729004",
-      "date_posted": "2026-11-19",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Robinhood",
-      "title": "Crypto Compliance Lead, Marketing Communications",
-      "location": "Menlo Park, CA; New York, NY",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8508235?t=gh_src=&gh_jid=8508235",
+      "company": "Hearst",
+      "title": "Account Manager",
+      "location": "New York, NY, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4510713009",
       "date_posted": "2026-12-21",
       "ats": "Greenhouse",
       "feeds": [
@@ -2800,43 +2844,98 @@
       ]
     },
     {
-      "company": "Robinhood",
-      "title": "Crypto Operations Specialist",
-      "location": "New York, NY",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407",
-      "date_posted": "2026-12-04",
+      "company": "Hearst",
+      "title": "Account Manager",
+      "location": "New York, NY, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4471575009",
+      "date_posted": "2026-12-21",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Robinhood",
-      "title": "PeopleX Operations Specialist",
-      "location": "Chicago, IL; Menlo Park, CA; New York, NY",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8430344?t=gh_src=&gh_jid=8430344",
-      "date_posted": "2026-12-17",
+      "company": "Hearst",
+      "title": "Account Manager",
+      "location": "New York, NY, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4510653009",
+      "date_posted": "2026-12-21",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Robinhood",
-      "title": "Social Media Manager, Brand & Influencers",
-      "location": "Menlo Park, CA; New York, NY",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8211366?t=gh_src=&gh_jid=8211366",
-      "date_posted": "2026-11-24",
+      "company": "Hearst",
+      "title": "Business Development Representative (BDR)",
+      "location": "Atlanta, GA, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4562538009",
+      "date_posted": "2026-12-21",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Robinhood",
-      "title": "Workplace Operations Specialist",
-      "location": "New York, NY",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8477277?t=gh_src=&gh_jid=8477277",
+      "company": "Hearst",
+      "title": "Operations Coordinator",
+      "location": "New York, NY, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4508818009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hearst",
+      "title": "Post Production Coordinator",
+      "location": "New York, NY, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4478304009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hearst",
+      "title": "Production Coordinator ",
+      "location": "New York, NY, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4467704009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hearst",
+      "title": "Strategic Account Manager",
+      "location": "Carmel, IN, United States; South San Francisco, CA, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4517648009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hearst",
+      "title": "Technical Account Manager",
+      "location": "Atlanta, GA, United States",
+      "url": "https://job-boards.greenhouse.io/hearst/jobs/4560644009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "HeartFlow",
+      "title": "Executive Assistant (Onsite)",
+      "location": "San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6261791004",
       "date_posted": "2026-12-18",
       "ats": "Greenhouse",
       "feeds": [
@@ -2844,176 +2943,671 @@
       ]
     },
     {
-      "company": "sage49",
-      "title": "Client Success Associate",
-      "location": "New York, New York, United States",
-      "url": "https://job-boards.greenhouse.io/sage49/jobs/6249807004",
-      "date_posted": "2026-11-26",
+      "company": "HeartFlow",
+      "title": "Marketing Associate Contractor",
+      "location": "Rohnert Park, California; San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6271440004",
+      "date_posted": "2026-12-07",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "sage49",
-      "title": "Enterprise Account Manager",
-      "location": "New York, New York, United States",
-      "url": "https://job-boards.greenhouse.io/sage49/jobs/6224075004",
-      "date_posted": "2026-11-26",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Smartsheet",
-      "title": "Customer Success Renewals Manager (Hybrid Eligible - Costa Rica)",
-      "location": "San Jose, CR",
-      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8501900",
-      "date_posted": "2026-12-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ableserve",
-      "title": "Facility Account Manager",
-      "location": "Newport Beach, CA",
-      "url": "https://jobs.lever.co/ableserve/d3d6f668-c96d-48a3-b657-70e43da4a08f",
-      "date_posted": "2026-12-23",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Filevine",
-      "title": "Business Development Representative",
-      "location": "Chicago, IL",
-      "url": "https://jobs.lever.co/filevine/7ecac85b-c926-470b-a84d-1e12cd3576f1",
-      "date_posted": "2024-08-28",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Filevine",
-      "title": "Event Operations Coordinator",
-      "location": "Chicago, IL",
-      "url": "https://jobs.lever.co/filevine/e4abb2f5-baa4-4f57-a48f-0c8d760d8dd2",
-      "date_posted": "2026-10-02",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Filevine",
-      "title": "Manager, Field Marketing",
-      "location": "Los Angeles",
-      "url": "https://jobs.lever.co/filevine/20398adc-1785-4a10-992a-de84b5dad3cc",
-      "date_posted": "2026-11-19",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Filevine",
-      "title": "Manager, Field Marketing",
+      "company": "HeartFlow",
+      "title": "Territory Account Manager - Atlanta, GA",
       "location": "Atlanta, GA",
-      "url": "https://jobs.lever.co/filevine/36670bb3-0f90-4523-9b76-3704c6516eb7",
-      "date_posted": "2026-11-19",
-      "ats": "Lever",
+      "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6185224004",
+      "date_posted": "2026-12-07",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Filevine",
-      "title": "Manager, Field Marketing",
-      "location": "San Francisco",
-      "url": "https://jobs.lever.co/filevine/90af172e-5e19-4849-b32c-64adeb10793a",
-      "date_posted": "2026-11-19",
-      "ats": "Lever",
+      "company": "HeartFlow",
+      "title": "Territory Account Manager - South Atlanta, GA",
+      "location": "Atlanta",
+      "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6278478004",
+      "date_posted": "2026-12-07",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Penumbra Inc",
-      "title": "Sales Operations Salesforce Analyst",
-      "location": "Alameda, CA",
-      "url": "https://jobs.lever.co/penumbrainc/dadcd31c-787a-4cae-b438-cad465930522",
-      "date_posted": "2025-09-09",
-      "ats": "Lever",
+      "company": "Human Interest",
+      "title": "Partner Account Manager - Atlanta",
+      "location": "Atlanta, GA Remote",
+      "url": "https://job-boards.greenhouse.io/humaninterest/jobs/8165305",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Parkdepot",
-      "title": "Account Manager",
-      "location": "New York, NY",
-      "url": "https://jobs.lever.co/salesdemo-jr/f189ac3d-107d-4d97-87ed-b08172120089",
-      "date_posted": "2019-07-24",
-      "ats": "Lever",
+      "company": "Human Interest",
+      "title": "Partner Account Manager - New York City",
+      "location": "New York City, NY Remote",
+      "url": "https://job-boards.greenhouse.io/humaninterest/jobs/8165366",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Parkdepot",
-      "title": "Recruiting Coordinator",
-      "location": "San Francisco, CA",
-      "url": "https://jobs.lever.co/salesdemo-jr/0e6bbf88-0379-4a9f-b63d-c80d155c4127",
-      "date_posted": "2019-07-24",
-      "ats": "Lever",
+      "company": "iCapital Network",
+      "title": "Corporate Finance, Revenue Operations - Associate",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8889716002",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Parkdepot",
-      "title": "Sales Operations Specialist",
-      "location": "San Francisco, CA",
-      "url": "https://jobs.lever.co/salesdemo-jr/12e0fccb-10fb-4944-b5f5-0031c23e9bfb",
-      "date_posted": "2019-07-24",
-      "ats": "Lever",
+      "company": "iCapital Network",
+      "title": "Executive Assistant - Associate ",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8967206002",
+      "date_posted": "2026-12-04",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Saviynt",
+      "company": "IEQ Capital",
+      "title": "Executive Assistant",
+      "location": "Los Angeles, CA",
+      "url": "https://job-boards.greenhouse.io/ieqcapital/jobs/8219745003",
+      "date_posted": "2026-12-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "impact.com",
+      "title": "Business Development Representative, Inbound",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/impact/jobs/7882953002",
+      "date_posted": "2026-10-13",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Impiricus",
+      "title": "Client Account Manager",
+      "location": "New York, NY, Atlanta, GA, or Remote, USA",
+      "url": "https://job-boards.greenhouse.io/impiricus/jobs/5450123008",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "InstaLILY",
+      "title": "Business Development Representative ",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/instalilyai/jobs/4356210009",
+      "date_posted": "2026-12-10",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "InstaLILY",
+      "title": "Executive Assistant, Founders\u2019 Office",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/instalilyai/jobs/4453334009",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "InstaLILY",
+      "title": "Operations Coordinator, Founders' Office",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/instalilyai/jobs/4509396009",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "Business Development Representative",
+      "location": "Chicago, Illinois",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/7807496",
+      "date_posted": "2026-12-14",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "Business Development Representative",
+      "location": "San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8038696",
+      "date_posted": "2026-12-14",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "Customer Success Manager, Scale",
+      "location": "Chicago, Illinois",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/7370567",
+      "date_posted": "2026-12-14",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
       "title": "Sales Development Representative",
-      "location": "Atlanta, USA",
-      "url": "https://jobs.lever.co/saviynt/f55fb815-84c2-4db3-9795-7da9630a8172",
-      "date_posted": "2026-11-17",
+      "location": "Chicago, Illinois",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/7994073",
+      "date_posted": "2026-12-14",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "jackmortonworldwide",
+      "title": "Account Manager - Experiential ",
+      "location": "San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4539528009",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Legal Operations Specialist",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8324512002?gh_jid=8324512002",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Operations Specialist",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8360490002?gh_jid=8360490002",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Recruiting Coordinator",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8560087002?gh_jid=8560087002",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Recruiting Operations Specialist",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8687964002?gh_jid=8687964002",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Talent Development, Infrastructure and Operations Specialist",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8868904002?gh_jid=8868904002",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Justworks",
+      "title": "Customer Onboarding Manager",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8404062?gh_jid=8404062",
+      "date_posted": "2026-12-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Justworks",
+      "title": "Customer Success Manager",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/5136582?gh_jid=5136582",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Justworks",
+      "title": "Manager, Customer Success",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8375325?gh_jid=8375325",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Justworks",
+      "title": "Sales Development Representative (SDR)",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/4923006?gh_jid=4923006",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "k2spacecorporation",
+      "title": "Production Coordinator ",
+      "location": "Los Angeles, CA",
+      "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5325477008",
+      "date_posted": "2026-10-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Kairos Power",
+      "title": "Executive Assistant",
+      "location": "Alameda, CA",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6229994004",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Kikoff",
+      "title": "Product Operations Specialist",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/kikoff/jobs/4524378009",
+      "date_posted": "2026-12-16",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "KnowBe4",
+      "title": "Account Manager (ENT/Strategic) (Remote) (Chicago, Illinois)",
+      "location": "Chicago, Illinois",
+      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8868242002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Kodiak Robotics",
+      "title": "Product Strategy & Operations Associate",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/kodiak/jobs/4418166009",
+      "date_posted": "2026-10-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "m+a",
+      "title": "Media Planner",
+      "location": "New York, New York",
+      "url": "https://mna.co/jobs?gh_jid=4666840006",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Mach Industries",
+      "title": "Field Operations Specialist",
+      "location": "Huntington Beach, California, United States",
+      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4388039009",
+      "date_posted": "2026-12-07",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Mach Industries",
+      "title": "Production Coordinator ",
+      "location": "Huntington Beach, California, United States",
+      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4430565009",
+      "date_posted": "2026-12-07",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Mach Industries",
+      "title": "Production Coordinator - 2nd Shift",
+      "location": "Huntington Beach, California, United States",
+      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4488980009",
+      "date_posted": "2026-12-07",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Mammoth Brands",
+      "title": "Growth Marketing Lead (Harry's)",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/mammothbrands/jobs/8292656",
+      "date_posted": "2026-10-27",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Maven Clinic",
+      "title": "Client Success Operations Manager",
+      "location": "New York, NY; Remote, US (Hub cities)",
+      "url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8981446002",
+      "date_posted": "2026-12-10",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Maven Clinic",
+      "title": "Executive Assistant",
+      "location": "New York, NY; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8947884002",
+      "date_posted": "2026-12-04",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "MetTel",
+      "title": "Digital Marketing Manager",
+      "location": "Holmdel, New Jersey, United States; New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/mettel/jobs/4732235006",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Moxxi Digital",
+      "title": "Account Manager ",
+      "location": "New York, New York ",
+      "url": "https://job-boards.greenhouse.io/moxxidigital/jobs/5494556008",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Moxxi Digital",
+      "title": "Junior Operations Specialist",
+      "location": "New York, New York ",
+      "url": "https://job-boards.greenhouse.io/moxxidigital/jobs/5457593008",
+      "date_posted": "2026-10-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "MrBeast",
+      "title": "Account Manager - Tech B2C",
+      "location": "Greenville, NC / New York, NY ",
+      "url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144425004",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Executive Assistant, Enterprise",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4760224005",
+      "date_posted": "2026-12-08",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Revenue Operations Manager",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4740043005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SuperApp",
+      "title": "Executive Assistant",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/superapp/jobs/8819375002",
+      "date_posted": "2026-12-22",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "TaxRise",
+      "title": "Inside Sales Representative",
+      "location": "Irvine, CA",
+      "url": "https://job-boards.greenhouse.io/taxrise/jobs/4524414009",
+      "date_posted": "2026-12-14",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "TaxRise",
+      "title": "Resolution Account Manager",
+      "location": "Irvine, CA",
+      "url": "https://job-boards.greenhouse.io/taxrise/jobs/4556815009",
+      "date_posted": "2026-12-16",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Together AI",
+      "title": "Event & Field Marketing Specialist",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5279973007",
+      "date_posted": "2026-11-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Together AI",
+      "title": "Field Marketing & Community Manager",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5255618007",
+      "date_posted": "2026-11-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Together AI",
+      "title": "Recruiting Coordinator",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/4550767007",
+      "date_posted": "2026-11-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "uberfreight",
+      "title": "Account Manager II, Intermodal ",
+      "location": "Chicago, IL 60607, United States",
+      "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5446576008",
+      "date_posted": "2026-12-03",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "uberfreight",
+      "title": "Carrier Sales Representative I ",
+      "location": "Chicago, IL 60607, United States",
+      "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5474323008",
+      "date_posted": "2026-12-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "uberfreight",
+      "title": "Manager, Account Management - Intermodal Operations",
+      "location": "Brea, CA 92821, United States",
+      "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5478169008",
+      "date_posted": "2026-12-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "uberfreight",
+      "title": "OS&D Account Manager II",
+      "location": "Chicago, IL 60607, United States",
+      "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5490654008",
+      "date_posted": "2026-12-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "uberfreight",
+      "title": "Strategic Account Manager, LTL",
+      "location": "Chicago, IL 60607, United States",
+      "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5445473008",
+      "date_posted": "2026-12-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Aprio",
+      "title": "Sales Operations Manager, Transaction Advisory Services",
+      "location": "Atlanta, GA",
+      "url": "https://jobs.lever.co/Aprio/ab3ce12e-0892-4a6b-b132-a5220ec6493b",
+      "date_posted": "2026-12-07",
       "ats": "Lever",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Saviynt",
-      "title": "Sales Development Representative -",
-      "location": "Chicago",
-      "url": "https://jobs.lever.co/saviynt/fa96a339-dfb8-4bd1-ade8-ea7b03a3d29c",
-      "date_posted": "2026-11-10",
+      "company": "Array Labs",
+      "title": "Business Operations Manager",
+      "location": "Redwood City, CA",
+      "url": "https://jobs.lever.co/arraylabs.io/2c06b202-5ec2-4262-b0d9-47d53dc8fdbd",
+      "date_posted": "2026-12-23",
       "ats": "Lever",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Tangram Interiors",
-      "title": "Project Coordinator - Santa Fe Springs",
-      "location": "Los Angeles, California",
-      "url": "https://jobs.lever.co/tangraminteriors/4b7f34d9-164a-4d6e-afb7-6f5942834cfe",
-      "date_posted": "2022-01-11",
+      "company": "Array Labs",
+      "title": "Executive Assistant",
+      "location": "Redwood City, CA",
+      "url": "https://jobs.lever.co/arraylabs.io/f30a1776-c52b-4d59-b11f-1bdfbe889dc9",
+      "date_posted": "2026-12-22",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Canvas Worldwide",
+      "title": "Multicultural Media Planner/Strategist (McDonald's)",
+      "location": "New York, NY",
+      "url": "https://jobs.lever.co/canvasww/66dc65a4-5f79-47f5-98b6-eb28e505f928",
+      "date_posted": "2026-11-22",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Collectly",
+      "title": "Sales Development Representative",
+      "location": "San Francisco, California",
+      "url": "https://jobs.lever.co/CollectlyInc/ac9c8a4b-461c-435c-bd4a-c29870b51b19",
+      "date_posted": "2026-10-05",
       "ats": "Lever",
       "feeds": [
         "general"
