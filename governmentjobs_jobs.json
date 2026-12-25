@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-24 21:21 UTC",
+  "scraped_at": "2026-12-25 21:23 UTC",
   "total": 4,
-  "new_count": 0,
+  "new_count": 1,
   "jobs": [
     {
       "company": "County of San Mateo",
@@ -16,12 +16,12 @@
       ]
     },
     {
-      "company": "City of Pasadena",
-      "title": "Program Coordinator II (Public Health \u2013 Community Engagement Programs \u2013 Limited Term)",
-      "location": "City of Pasadena, CA",
-      "url": "https://www.governmentjobs.com/jobs/5574252-0/program-coordinator-ii-public-health-community-engagement-programs-limited-t",
+      "company": "Los Angeles County Office of Education",
+      "title": "Program Coordinator, Foster Youth Technical Assistance Program",
+      "location": "Downey, CA",
+      "url": "https://www.governmentjobs.com/jobs/5581817-0/program-coordinator-foster-youth-technical-assistance-program",
       "date_posted": "",
-      "salary": "$97,269.00 - $121,586.00 Annually",
+      "salary": "$135,948.00 - $168,432.00 Annually",
       "ats": "NEOGOV",
       "feeds": [
         "general"
@@ -52,7 +52,20 @@
       ]
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "Los Angeles County Office of Education",
+      "title": "Program Coordinator, Foster Youth Technical Assistance Program",
+      "location": "Downey, CA",
+      "url": "https://www.governmentjobs.com/jobs/5581817-0/program-coordinator-foster-youth-technical-assistance-program",
+      "date_posted": "",
+      "salary": "$135,948.00 - $168,432.00 Annually",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
