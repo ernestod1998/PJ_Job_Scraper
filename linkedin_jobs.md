@@ -1,52 +1,58 @@
 # 🔥 LinkedIn — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-12-26 00:39 UTC*
+*Last updated: 2026-12-26 07:10 UTC*
 
-**12 new role(s)** since last run · 27 total in last 4h
+**13 new role(s)** since last run · 13 total in last 4h
 
-### [Outside Sales Representative](https://www.linkedin.com/jobs/view/4505280049/) — Coulter Services
-- 📍 **Location:** Los Angeles, CA
+### [Eye Care Operations Coordinator](https://www.linkedin.com/jobs/view/4504287573/) — Warby Parker
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $43,750.00/yr - $50,000.00/yr
 - 🕒 **Posted:** 2026-12-25
 
-### [Account Manager - Platform Sales](https://www.linkedin.com/jobs/view/4457375622/) — AMC Global Media
+### [Events Coordinator - Undergraduate Admissions, Division of Enrollment Management](https://www.linkedin.com/jobs/view/4494184134/) — Stevens Institute of Technology
+- 📍 **Location:** Hoboken, NJ
+- 🕒 **Posted:** 2026-12-25
+
+### [Advertising Operations Coordinator [AQ-32439]](https://www.linkedin.com/jobs/view/4504252840/) — Aquent
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $28.00/hr - $35.00/hr
+- 🕒 **Posted:** 2026-12-25
+
+### [Intermediary Account Manager - Growth Markets](https://www.linkedin.com/jobs/view/4464161032/) — PIMCO
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-25
 
-### [Executive Assistant II](https://www.linkedin.com/jobs/view/4498763956/) — SCP Health
+### [GYN Sales Representative - New York](https://www.linkedin.com/jobs/view/4500855413/) — Medtronic
+- 📍 **Location:** Manhattan, NY
+- 🕒 **Posted:** 2026-12-25
+
+### [Associate Sales Representative, Acute Care (Atlanta Territory),](https://www.linkedin.com/jobs/view/4506391168/) — Baxter International Inc.
 - 📍 **Location:** Atlanta, GA
 - 🕒 **Posted:** 2026-12-25
 
-### [Business Development Associate](https://www.linkedin.com/jobs/view/4505265600/) — TSP Talent
-- 📍 **Location:** Atlanta, GA
+### [National Account Manager](https://www.linkedin.com/jobs/view/4506399147/) — Cogent Communications
+- 📍 **Location:** Atlanta Metropolitan Area
 - 🕒 **Posted:** 2026-12-25
 
-### [Sales Representative](https://www.linkedin.com/jobs/view/4505260830/) — HomeWell Care Services
-- 📍 **Location:** Lawrenceville, GA
+### [Global Account Manager](https://www.linkedin.com/jobs/view/4506378937/) — Cogent Communications
+- 📍 **Location:** Atlanta Metropolitan Area
 - 🕒 **Posted:** 2026-12-25
 
-### [Outside Sales Representative](https://www.linkedin.com/jobs/view/4505275203/) — Coulter Services
-- 📍 **Location:** Johns Creek, GA
+### [Service Inside Sales Representative](https://www.linkedin.com/jobs/view/4504288365/) — Vantive
+- 📍 **Location:** Deerfield, IL
 - 🕒 **Posted:** 2026-12-25
 
-### [Business Development Representative](https://www.linkedin.com/jobs/view/4505267575/) — Blexity
+### [Service Inside Sales Representative](https://www.linkedin.com/jobs/view/4504294089/) — Vantive
+- 📍 **Location:** Deerfield, IL
+- 🕒 **Posted:** 2026-12-25
+
+### [Global Account Manager](https://www.linkedin.com/jobs/view/4500877310/) — Panduit
 - 📍 **Location:** Chicago, IL
 - 🕒 **Posted:** 2026-12-25
 
-### [Service Inside Sales Representative](https://www.linkedin.com/jobs/view/4505274178/) — Vantive
-- 📍 **Location:** Deerfield, IL
+### [Account Manager, Customer Success - Uber Direct](https://www.linkedin.com/jobs/view/4506376847/) — Uber
+- 📍 **Location:** Chicago, IL
 - 🕒 **Posted:** 2026-12-25
 
-### [Service Inside Sales Representative](https://www.linkedin.com/jobs/view/4505265592/) — Vantive
-- 📍 **Location:** Deerfield, IL
-- 🕒 **Posted:** 2026-12-25
-
-### [Service Inside Sales Representative](https://www.linkedin.com/jobs/view/4505258799/) — Vantive
-- 📍 **Location:** Deerfield, IL
-- 🕒 **Posted:** 2026-12-25
-
-### [Service Inside Sales Representative](https://www.linkedin.com/jobs/view/4505266584/) — Vantive
-- 📍 **Location:** Deerfield, IL
-- 🕒 **Posted:** 2026-12-25
-
-### [Neuroscience Pharmaceutical Sales Representative](https://www.linkedin.com/jobs/view/4505262658/) — TSP Talent
+### [Territory Account Manager 2 (Chicago)](https://www.linkedin.com/jobs/view/4499458904/) — Panduit
 - 📍 **Location:** Chicago, IL
 - 🕒 **Posted:** 2026-12-25

@@ -1,24 +1,25 @@
 {
-  "scraped_at": "2026-12-26 00:39 UTC",
-  "total": 27,
-  "new_count": 12,
+  "scraped_at": "2026-12-26 07:10 UTC",
+  "total": 13,
+  "new_count": 13,
   "jobs": [
     {
-      "company": "Coulter Services",
-      "title": "Outside Sales Representative",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505280049/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AMC Global Media",
-      "title": "Account Manager - Platform Sales",
+      "company": "Warby Parker",
+      "title": "Eye Care Operations Coordinator",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4457375622/",
+      "url": "https://www.linkedin.com/jobs/view/4504287573/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$43,750.00/yr - $50,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Stevens Institute of Technology",
+      "title": "Events Coordinator - Undergraduate Admissions, Division of Enrollment Management",
+      "location": "Hoboken, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4494184134/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -26,166 +27,22 @@
       ]
     },
     {
-      "company": "SCP Health",
-      "title": "Executive Assistant II",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4498763956/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TSP Talent",
-      "title": "Business Development Associate",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505265600/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "HomeWell Care Services",
-      "title": "Sales Representative",
-      "location": "Lawrenceville, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505260830/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Coulter Services",
-      "title": "Outside Sales Representative",
-      "location": "Johns Creek, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505275203/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Blexity",
-      "title": "Business Development Representative",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505267575/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505274178/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505265592/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505258799/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505266584/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TSP Talent",
-      "title": "Neuroscience Pharmaceutical Sales Representative",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505262658/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DOT Security",
-      "title": "Channel Account Manager (Cybersecurity)",
-      "location": "Culver City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506378209/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "salary": "$90,000.00/yr - $110,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Gilead Sciences",
-      "title": "Administrative Coordinator",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4498607404/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ATOP Corporation",
-      "title": "Sales Account Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505265524/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Amphenol Communications Solutions",
-      "title": "Account Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498277005/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "salary": "$68,320.00/yr - $104,400.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hospital for Special Surgery",
-      "title": "Program Coordinator, Patient Education",
+      "company": "Aquent",
+      "title": "Advertising Operations Coordinator [AQ-32439]",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4498219314/",
+      "url": "https://www.linkedin.com/jobs/view/4504252840/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$28.00/hr - $35.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PIMCO",
+      "title": "Intermediary Account Manager - Growth Markets",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4464161032/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -193,21 +50,10 @@
       ]
     },
     {
-      "company": "Hospital for Special Surgery",
-      "title": "Program Coordinator, Service Line Education",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4498221260/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Edwards Lifesciences",
-      "title": "Associate Cardiovascular Sales Representative, NYC, Surgical Structural Heart",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504269566/",
+      "company": "Medtronic",
+      "title": "GYN Sales Representative - New York",
+      "location": "Manhattan, NY",
+      "url": "https://www.linkedin.com/jobs/view/4500855413/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -218,7 +64,7 @@
       "company": "Baxter International Inc.",
       "title": "Associate Sales Representative, Acute Care (Atlanta Territory),",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4506364663/",
+      "url": "https://www.linkedin.com/jobs/view/4506391168/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -226,22 +72,54 @@
       ]
     },
     {
-      "company": "Nextep",
-      "title": "Outside Sales Representative - Atlanta",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4506370568/",
+      "company": "Cogent Communications",
+      "title": "National Account Manager",
+      "location": "Atlanta Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4506399147/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
-      "salary": "$75,000.00/yr - $75,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "The HistoryMakers",
-      "title": "Producing, Travel and Logistics Coordinator",
+      "company": "Cogent Communications",
+      "title": "Global Account Manager",
+      "location": "Atlanta Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4506378937/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Vantive",
+      "title": "Service Inside Sales Representative",
+      "location": "Deerfield, IL",
+      "url": "https://www.linkedin.com/jobs/view/4504288365/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Vantive",
+      "title": "Service Inside Sales Representative",
+      "location": "Deerfield, IL",
+      "url": "https://www.linkedin.com/jobs/view/4504294089/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Panduit",
+      "title": "Global Account Manager",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4495883682/",
+      "url": "https://www.linkedin.com/jobs/view/4500877310/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -249,60 +127,23 @@
       ]
     },
     {
-      "company": "CyberCoders",
-      "title": "Application Support Specialist/Business Operations Associate",
+      "company": "Uber",
+      "title": "Account Manager, Customer Success - Uber Direct",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504272539/",
+      "url": "https://www.linkedin.com/jobs/view/4506376847/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
-      "salary": "$75,000.00/yr - $115,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "\u7f8e\u56fdTSI\u96c6\u56e2\u4e2d\u56fd\u516c\u53f8",
-      "title": "North America OEM Account Manager",
+      "company": "Panduit",
+      "title": "Territory Account Manager 2 (Chicago)",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4506380047/",
+      "url": "https://www.linkedin.com/jobs/view/4499458904/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Impact Networking, LLC",
-      "title": "Technical Account Manager",
-      "location": "Bolingbrook, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505270226/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "salary": "$95,000.00/yr - $120,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Ceded Reinsurance Account Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504276329/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "salary": "$90,000.00/yr - $110,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Impact Networking, LLC",
-      "title": "Technical Account Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505270227/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "salary": "$95,000.00/yr - $120,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -310,21 +151,22 @@
   ],
   "new_jobs": [
     {
-      "company": "Coulter Services",
-      "title": "Outside Sales Representative",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505280049/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AMC Global Media",
-      "title": "Account Manager - Platform Sales",
+      "company": "Warby Parker",
+      "title": "Eye Care Operations Coordinator",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4457375622/",
+      "url": "https://www.linkedin.com/jobs/view/4504287573/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$43,750.00/yr - $50,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Stevens Institute of Technology",
+      "title": "Events Coordinator - Undergraduate Admissions, Division of Enrollment Management",
+      "location": "Hoboken, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4494184134/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -332,10 +174,44 @@
       ]
     },
     {
-      "company": "SCP Health",
-      "title": "Executive Assistant II",
+      "company": "Aquent",
+      "title": "Advertising Operations Coordinator [AQ-32439]",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4504252840/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "salary": "$28.00/hr - $35.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PIMCO",
+      "title": "Intermediary Account Manager - Growth Markets",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4464161032/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Medtronic",
+      "title": "GYN Sales Representative - New York",
+      "location": "Manhattan, NY",
+      "url": "https://www.linkedin.com/jobs/view/4500855413/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Baxter International Inc.",
+      "title": "Associate Sales Representative, Acute Care (Atlanta Territory),",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4498763956/",
+      "url": "https://www.linkedin.com/jobs/view/4506391168/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -343,10 +219,10 @@
       ]
     },
     {
-      "company": "TSP Talent",
-      "title": "Business Development Associate",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505265600/",
+      "company": "Cogent Communications",
+      "title": "National Account Manager",
+      "location": "Atlanta Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4506399147/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -354,10 +230,10 @@
       ]
     },
     {
-      "company": "HomeWell Care Services",
-      "title": "Sales Representative",
-      "location": "Lawrenceville, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505260830/",
+      "company": "Cogent Communications",
+      "title": "Global Account Manager",
+      "location": "Atlanta Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4506378937/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -365,10 +241,10 @@
       ]
     },
     {
-      "company": "Coulter Services",
-      "title": "Outside Sales Representative",
-      "location": "Johns Creek, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505275203/",
+      "company": "Vantive",
+      "title": "Service Inside Sales Representative",
+      "location": "Deerfield, IL",
+      "url": "https://www.linkedin.com/jobs/view/4504288365/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -376,10 +252,21 @@
       ]
     },
     {
-      "company": "Blexity",
-      "title": "Business Development Representative",
+      "company": "Vantive",
+      "title": "Service Inside Sales Representative",
+      "location": "Deerfield, IL",
+      "url": "https://www.linkedin.com/jobs/view/4504294089/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Panduit",
+      "title": "Global Account Manager",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505267575/",
+      "url": "https://www.linkedin.com/jobs/view/4500877310/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -387,54 +274,21 @@
       ]
     },
     {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505274178/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505265592/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505258799/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505266584/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TSP Talent",
-      "title": "Neuroscience Pharmaceutical Sales Representative",
+      "company": "Uber",
+      "title": "Account Manager, Customer Success - Uber Direct",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505262658/",
+      "url": "https://www.linkedin.com/jobs/view/4506376847/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Panduit",
+      "title": "Territory Account Manager 2 (Chicago)",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4499458904/",
       "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
@@ -446,7 +300,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 8,
+    "location": 3,
     "stale": 0
   }
 }
