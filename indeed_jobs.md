@@ -1,14 +1,23 @@
 # 🟦 Indeed — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-12-26 07:46 UTC*
+*Last updated: 2026-12-26 19:03 UTC*
 
-**2 new role(s)** since last run · 6 total in last 24h
+**4 new role(s)** since last run · 8 total in last 24h
 
-### [Revenue Operations Manager, Field Operations](https://www.indeed.com/viewjob?jk=a5b5af7c64837b3b) — Legora
+### [Project Coordinator](https://www.indeed.com/viewjob?jk=1acca9913ee3b039) — Webcor
+- 📍 **Location:** Alameda, CA, USA
+- 💰 **Salary:** $35–$40/hr
+- 🕒 **Posted:** 2026-12-26
+
+### [B2B Sales Representative](https://www.indeed.com/viewjob?jk=354f164ce7a0e810) — STARCAR
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $170k–$200k/yr
-- 🕒 **Posted:** 2026-12-25
+- 💰 **Salary:** $47k–$60k/yr
+- 🕒 **Posted:** 2026-12-26
 
-### [Revenue Operations Manager, Field Operations - SMB](https://www.indeed.com/viewjob?jk=1cb3a9344b570c40) — Legora
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $170k–$200k/yr
-- 🕒 **Posted:** 2026-12-25
+### [Marketing & Administrative Coordinator](https://www.indeed.com/viewjob?jk=f1abf7dea86c88a2) — Whisk Breakfast & Brunch
+- 📍 **Location:** Atlanta, GA, USA
+- 💰 **Salary:** $50k–$62k/yr
+- 🕒 **Posted:** 2026-12-26
+
+### [Sales Representative](https://www.indeed.com/viewjob?jk=7657c1ad9955cdb7) — Nationwide Studios
+- 📍 **Location:** Atlanta, GA, USA
+- 🕒 **Posted:** 2026-12-26
