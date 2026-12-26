@@ -1,20 +1,16 @@
 # 🎬 Entertainment — Studios / Agencies / Labels (direct ATS + LinkedIn allowlist)
-*Last updated: 2026-12-25 10:32 UTC*
+*Last updated: 2026-12-26 09:59 UTC*
 
-**4 new role(s)** since last run · 20 total in last 24h
+**3 new role(s)** since last run · 10 total in last 24h
 
-### [Production Coordinator - Kids TV, Animation - NY](https://spe.wd1.myworkdayjobs.com/SonyPicturesEntertainment/job/New-York-New-York/Production-Coordinator_JR114875) — Sony Pictures Entertainment
-- 📍 **Location:** New York, New York
+### [Seasonal Sales Coordinator](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Salt-Lake-City-UT-USA/Seasonal-Sales-Coordinator_JR-88798) — Live Nation Entertainment
+- 📍 **Location:** Beverly Hills, CA
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Executive Assistant (contract/temp role)](https://wmg.wd1.myworkdayjobs.com/WMGUS/job/USA---Los-Angeles---777-S-Santa-Fe-Ave/Executive-Assistant_R-028925) — Warner Music Group
-- 📍 **Location:** USA - Los Angeles - 777 S. Santa Fe Ave
-- 🕒 **Posted:** Posted 23 Days Ago
+### [Production Coordinator - Kids TV, Animation - NY](https://www.linkedin.com/jobs/view/4483191431/) — Sony Pictures Entertainment
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-26
 
-### [Executive Assistant, A&R](https://wmg.wd1.myworkdayjobs.com/WMGUS/job/USA---Los-Angeles---777-S-Santa-Fe-Ave/Executive-Assistant--A-R_R-028798) — Warner Music Group
-- 📍 **Location:** USA - Los Angeles - 777 S. Santa Fe Ave
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Social Media Manager](https://www.linkedin.com/jobs/view/4474106751/) — iHeartMedia
-- 📍 **Location:** Burbank, CA
-- 🕒 **Posted:** 2026-12-24
+### [Executive Assistant, Fox Alternative Entertainment Production](https://www.linkedin.com/jobs/view/4498261021/) — Fox Entertainment
+- 📍 **Location:** Los Angeles, CA
+- 🕒 **Posted:** 2026-12-25
