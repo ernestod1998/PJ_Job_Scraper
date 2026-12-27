@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-26 23:33 UTC",
-  "total": 20,
-  "new_count": 20,
+  "scraped_at": "2026-12-27 00:09 UTC",
+  "total": 23,
+  "new_count": 3,
   "jobs": [
     {
       "company": "Calion Wealth Group",
@@ -28,6 +28,28 @@
       ]
     },
     {
+      "company": "The KINN",
+      "title": "Growth Marketing Lead",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505292863/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Moximed",
+      "title": "Facilities and Operations Specialist",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505507271/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "California Trout",
       "title": "Communications Specialist",
       "location": "San Francisco Bay Area",
@@ -79,6 +101,7 @@
       "url": "https://www.linkedin.com/jobs/view/4505509154/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
+      "salary": "$50,000.00/yr - $250,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -90,7 +113,6 @@
       "url": "https://www.linkedin.com/jobs/view/4505290968/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -102,6 +124,7 @@
       "url": "https://www.linkedin.com/jobs/view/4505293811/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
+      "salary": "$50,000.00/yr - $250,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -111,6 +134,41 @@
       "title": "Entry Level  Marketing Assistant",
       "location": "New York, NY",
       "url": "https://www.linkedin.com/jobs/view/4503671811/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Idesco Corporation",
+      "title": "Inside Sales Representative",
+      "location": "New York City Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4477236736/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "salary": "$70,000.00/yr - $80,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "NextPlay Business Services",
+      "title": "Customer Success Advisor",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4505508200/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "salary": "$67,000.00/yr - $87,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Dog is Human",
+      "title": "Sales Representative",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4505512022/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "feeds": [
@@ -129,35 +187,13 @@
       ]
     },
     {
-      "company": "Idesco Corporation",
-      "title": "Inside Sales Representative",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4477236736/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NextPlay Business Services",
-      "title": "Customer Success Advisor",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505508200/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$67,000.00/yr - $87,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Calion Wealth Group",
       "title": "Junior Sales Representative - Work from Home",
       "location": "Johns Creek, GA",
       "url": "https://www.linkedin.com/jobs/view/4505500515/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
+      "salary": "$50,000.00/yr - $250,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -193,7 +229,6 @@
       "url": "https://www.linkedin.com/jobs/view/4505501551/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -217,7 +252,6 @@
       "url": "https://www.linkedin.com/jobs/view/4504719209/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
-      "salary": "$90,000.00/yr - $110,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -237,34 +271,10 @@
   ],
   "new_jobs": [
     {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Lakewood, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505293824/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Tustin, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505294719/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "California Trout",
-      "title": "Communications Specialist",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500523167/",
+      "company": "The KINN",
+      "title": "Growth Marketing Lead",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505292863/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "feeds": [
@@ -272,10 +282,10 @@
       ]
     },
     {
-      "company": "Confidential Startup SaaS Company",
-      "title": "Sales Development Representative",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503397332/",
+      "company": "Moximed",
+      "title": "Facilities and Operations Specialist",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505507271/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "feeds": [
@@ -283,186 +293,12 @@
       ]
     },
     {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505299628/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Alameda County, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505506433/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505509154/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Milpitas, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505290968/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505293811/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "GSP Campaigns",
-      "title": "Entry Level  Marketing Assistant",
+      "company": "Dog is Human",
+      "title": "Sales Representative",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4503671811/",
+      "url": "https://www.linkedin.com/jobs/view/4505512022/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Confidential Startup SaaS Company",
-      "title": "Sales Development Representative",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4503357995/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Idesco Corporation",
-      "title": "Inside Sales Representative",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4477236736/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NextPlay Business Services",
-      "title": "Customer Success Advisor",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505508200/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$67,000.00/yr - $87,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Johns Creek, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505500515/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Application Support Specialist/Business Operations Associate",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504701875/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$75,000.00/yr - $115,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NextPlay Business Services",
-      "title": "Client Onboarding Associate",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505295737/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$67,000.00/yr - $87,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Evanston, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505501551/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Arlington Heights, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505298652/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Ceded Reinsurance Account Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504719209/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$90,000.00/yr - $110,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Schaumburg, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505513028/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $250,000.00/yr",
       "feeds": [
         "general"
       ]
