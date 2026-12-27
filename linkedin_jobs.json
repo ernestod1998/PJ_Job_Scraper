@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-27 07:01 UTC",
+  "scraped_at": "2026-12-27 07:50 UTC",
   "total": 14,
-  "new_count": 14,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Morgan, Lewis & Bockius LLP",
@@ -91,6 +91,7 @@
       "url": "https://www.linkedin.com/jobs/view/4504294736/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
+      "salary": "$34.00/hr - $35.00/hr",
       "feeds": [
         "general"
       ]
@@ -162,166 +163,7 @@
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Morgan, Lewis & Bockius LLP",
-      "title": "Legal Administrative Coordinator - Labor & Employment",
-      "location": "Orange County, CA",
-      "url": "https://www.linkedin.com/jobs/view/4473685896/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Morgan, Lewis & Bockius LLP",
-      "title": "Legal Administrative Coordinator - Corporate Business Transactions/Finance/Litigation",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4445541484/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Aquent",
-      "title": "Marketing Manager (III) | Social Media &amp; Community Manager [AQ-32596]",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504292859/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$89.00/hr - $109.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hospital for Special Surgery",
-      "title": "Program Coordinator, Patient Education",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4498219314/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Skill",
-      "title": "Project Coordinator \u2013 EV Charging &amp; Utility Infrastructure [SK-32623]",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504706215/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$36.00/hr - $44.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Aquent",
-      "title": "Account Manager [AQ-32521]",
-      "location": "Hoboken, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4504703341/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$44.00/hr - $49.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Skill",
-      "title": "Marketing Assistant/Coordinator [SK-32545]",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504710072/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$39.00/hr - $43.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Aquent",
-      "title": "Junior Community Manager [AQ-32572]",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4504294736/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Georgia Institute of Technology",
-      "title": "TEMP-Business Operations Support",
-      "location": "Atlanta Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4506630443/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Baxter International Inc.",
-      "title": "Associate Sales Representative, Acute Care (Atlanta Territory),",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4506627500/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cogent Communications",
-      "title": "National Account Manager",
-      "location": "Atlanta Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4506625863/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cogent Communications",
-      "title": "Global Account Manager",
-      "location": "Atlanta Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4506628777/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504714943/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vantive",
-      "title": "Service Inside Sales Representative",
-      "location": "Deerfield, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504716755/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
