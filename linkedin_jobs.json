@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-27 18:53 UTC",
-  "total": 62,
-  "new_count": 62,
+  "scraped_at": "2026-12-27 19:13 UTC",
+  "total": 57,
+  "new_count": 4,
   "jobs": [
     {
       "company": "STV",
@@ -74,40 +74,7 @@
       "company": "Universal Music Group",
       "title": "Executive Assistant",
       "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506655150/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Universal Music Group",
-      "title": "Executive Assistant",
-      "location": "Los Angeles, CA",
       "url": "https://www.linkedin.com/jobs/view/4503423230/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Universal Music Group",
-      "title": "Executive Assistant",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501581284/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Universal Music Group",
-      "title": "Executive Assistant",
-      "location": "Santa Monica, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499415819/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -160,17 +127,6 @@
       ]
     },
     {
-      "company": "Universal Music Group",
-      "title": "Executive Assistant",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499430443/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "CoreWeave",
       "title": "Executive Assistant",
       "location": "San Francisco, CA",
@@ -208,28 +164,6 @@
       "title": "Account Manager, SMC",
       "location": "San Francisco, CA",
       "url": "https://www.linkedin.com/jobs/view/4474360570/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ciena",
-      "title": "Account Manager, Strategic Accounts - Meta",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489886790/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EY",
-      "title": "Client Technology - Technical Customer Success Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4472553422/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -283,17 +217,6 @@
       ]
     },
     {
-      "company": "DLA Piper",
-      "title": "Legal Executive Assistant",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4483101951/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "FF Inc",
       "title": "Marketing Communications Associate",
       "location": "Jersey City, NJ",
@@ -330,12 +253,48 @@
     },
     {
       "company": "FF Inc",
-      "title": "Community Outreach Specialist",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505532170/",
+      "title": "Brand Coordinator",
+      "location": "Jersey City, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4505529439/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
-      "salary": "$51,500.00/yr - $65,000.00/yr",
+      "salary": "$49,000.00/yr - $65,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "FF Inc",
+      "title": "Marketing Assistant",
+      "location": "Hoboken, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4505518808/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "salary": "$50,000.00/yr - $65,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "FF Inc",
+      "title": "Marketing Specialist",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4505529433/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "salary": "$50,000.00/yr - $65,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "FF Inc",
+      "title": "Customer Communications Specialist",
+      "location": "Queens, NY",
+      "url": "https://www.linkedin.com/jobs/view/4505526485/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "salary": "$50,000.00/yr - $65,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -354,71 +313,24 @@
     },
     {
       "company": "FF Inc",
-      "title": "Event Marketing Assistant",
+      "title": "Community Outreach Specialist",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505523632/",
+      "url": "https://www.linkedin.com/jobs/view/4505532170/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $65,000.00/yr",
+      "salary": "$51,500.00/yr - $65,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
       "company": "FF Inc",
-      "title": "Brand Coordinator",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4505529439/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$49,000.00/yr - $65,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FF Inc",
-      "title": "Marketing Specialist",
+      "title": "Client Relations Specialist",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505529433/",
+      "url": "https://www.linkedin.com/jobs/view/4505514946/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $65,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Elastic",
-      "title": "Sales Development Representative - New York",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4483132862/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$46,200.00/yr - $73,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Account Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4474357683/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FF Inc",
-      "title": "Marketing Assistant",
-      "location": "Hoboken, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4505518808/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $65,000.00/yr",
+      "salary": "$51,000.00/yr - $64,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -448,10 +360,10 @@
       ]
     },
     {
-      "company": "Westlake",
+      "company": "Snap Inc.",
       "title": "Account Manager",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4442691842/",
+      "url": "https://www.linkedin.com/jobs/view/4474357683/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -470,13 +382,12 @@
       ]
     },
     {
-      "company": "FF Inc",
-      "title": "Client Relations Specialist",
+      "company": "Westlake",
+      "title": "Account Manager",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505514946/",
+      "url": "https://www.linkedin.com/jobs/view/4442691842/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
-      "salary": "$51,000.00/yr - $64,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -488,6 +399,18 @@
       "url": "https://www.linkedin.com/jobs/view/4472546774/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Elastic",
+      "title": "Sales Development Representative - New York",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4483132862/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "salary": "$46,200.00/yr - $73,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -582,21 +505,10 @@
       ]
     },
     {
-      "company": "Tidewater Inc.",
-      "title": "Entry Level Account Manager",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505512846/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EY",
-      "title": "Client Technology - Technical Customer Success Manager",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4472552417/",
+      "company": "Higginbotham",
+      "title": "Commercial Lines Account Manager - Oil & Gas",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4429592407/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -615,10 +527,43 @@
       ]
     },
     {
-      "company": "Higginbotham",
-      "title": "Commercial Lines Account Manager - Oil & Gas",
+      "company": "Cogent Communications",
+      "title": "National Account Manager",
+      "location": "Atlanta Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4506650865/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "EY",
+      "title": "Client Technology - Technical Customer Success Manager",
+      "location": "Alpharetta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4472552417/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Eaton Insurance Group",
+      "title": "Insurance Sales Representative \u2013 Training Provided",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4429592407/",
+      "url": "https://www.linkedin.com/jobs/view/4505526619/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Tidewater Inc.",
+      "title": "Entry Level Account Manager",
+      "location": "Alpharetta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4505512846/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -650,12 +595,13 @@
       ]
     },
     {
-      "company": "Tidewater Inc.",
-      "title": "Brand Marketing Advocate",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505536030/",
+      "company": "Kennesaw State University",
+      "title": "Lead Dining Operations Associate - Stingers",
+      "location": "Kennesaw, GA",
+      "url": "https://www.linkedin.com/jobs/view/4506659093/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
+      "salary": "$18.00/hr - $19.00/hr",
       "feeds": [
         "general"
       ]
@@ -672,10 +618,10 @@
       ]
     },
     {
-      "company": "Viral Nation",
-      "title": "Account Manager, Influencer Marketing",
+      "company": "Mars",
+      "title": "Manager, Sales Operations (Food Services)",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4446873139/",
+      "url": "https://www.linkedin.com/jobs/view/4472853749/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -683,10 +629,10 @@
       ]
     },
     {
-      "company": "Mars",
-      "title": "Manager, Sales Operations (Food Services)",
+      "company": "Viral Nation",
+      "title": "Account Manager, Influencer Marketing",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4472853749/",
+      "url": "https://www.linkedin.com/jobs/view/4446873139/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -707,266 +653,10 @@
   ],
   "new_jobs": [
     {
-      "company": "STV",
-      "title": "Project Engineer/Assistant Project Manager - Education",
-      "location": "Los Angeles Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4414350539/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Silvus Technologies",
-      "title": "Operations Coordinator",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4466024627/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Motorola Solutions",
-      "title": "Operations Coordinator",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4466012727/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DLA Piper",
-      "title": "Legal Executive Assistant - Litigation",
-      "location": "Los Angeles Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4465699980/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Universal Music Group",
-      "title": "Coordinator, Digital Marketing",
-      "location": "West Hollywood, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500473196/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "HEALTH ATLAST WEST LA INC",
-      "title": "Sales & Marketing Coordinator Healthcare",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504750132/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$18.00/hr - $25.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Universal Music Group",
-      "title": "Executive Assistant",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506655150/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Universal Music Group",
-      "title": "Executive Assistant",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503423230/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Universal Music Group",
-      "title": "Executive Assistant",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501581284/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Universal Music Group",
-      "title": "Executive Assistant",
-      "location": "Santa Monica, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499415819/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "C.H. Robinson",
-      "title": "Client Relations Specialist",
-      "location": "Orange, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497777018/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "C.H. Robinson",
-      "title": "Client Relations Specialist - Fast Track Opportunity to Freight Broker",
-      "location": "Orange, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497767457/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tractian",
-      "title": "Technical Account Manager",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505526674/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TCWGlobal",
-      "title": "Jr Human Resources Operations Specialist",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496661479/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$35.00/hr - $45.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Universal Music Group",
-      "title": "Executive Assistant",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499430443/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CoreWeave",
-      "title": "Executive Assistant",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4488958538/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Universal Music Group",
-      "title": "Executive Assistant",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499422630/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FutureTech Insights",
-      "title": "Business Development Representative",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504747179/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Account Manager, SMC",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474360570/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ciena",
-      "title": "Account Manager, Strategic Accounts - Meta",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489886790/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EY",
-      "title": "Client Technology - Technical Customer Success Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4472553422/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "LOFT",
-      "title": "Product Development & Production Coordinator",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4496956727/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "FF Inc",
-      "title": "Marketing Coordinator",
+      "title": "Customer Communications Specialist",
       "location": "Queens, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505515927/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$49,000.00/yr - $62,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FF Inc",
-      "title": "Event Coordinator",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4505519677/",
+      "url": "https://www.linkedin.com/jobs/view/4505526485/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "salary": "$50,000.00/yr - $65,000.00/yr",
@@ -975,10 +665,10 @@
       ]
     },
     {
-      "company": "iHeartMedia",
-      "title": "Sales Coordinator",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4419521724/",
+      "company": "Cogent Communications",
+      "title": "National Account Manager",
+      "location": "Atlanta Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4506650865/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -986,232 +676,10 @@
       ]
     },
     {
-      "company": "DLA Piper",
-      "title": "Legal Executive Assistant",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4483101951/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FF Inc",
-      "title": "Marketing Communications Associate",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4505523636/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$52,000.00/yr - $63,500.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FF Inc",
-      "title": "Communications Coordinator",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505527452/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$52,000.00/yr - $64,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Core Elite",
-      "title": "Entry level Marketing Assistant",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4505526589/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FF Inc",
-      "title": "Community Outreach Specialist",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505532170/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$51,500.00/yr - $65,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FF Inc",
-      "title": "Marketing Associate",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505524542/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $65,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FF Inc",
-      "title": "Event Marketing Assistant",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505523632/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $65,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FF Inc",
-      "title": "Brand Coordinator",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4505529439/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$49,000.00/yr - $65,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FF Inc",
-      "title": "Marketing Specialist",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505529433/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $65,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Elastic",
-      "title": "Sales Development Representative - New York",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4483132862/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$46,200.00/yr - $73,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Account Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4474357683/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FF Inc",
-      "title": "Marketing Assistant",
-      "location": "Hoboken, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4505518808/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $65,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FF Inc",
-      "title": "Customer Success Coordinator",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505521631/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$50,000.00/yr - $65,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FF Inc",
-      "title": "Client Services Associate",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4505530366/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$50,250.00/yr - $64,500.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Westlake",
-      "title": "Account Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4442691842/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ovative Group",
-      "title": "Account Manager, Client Services",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4481002131/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FF Inc",
-      "title": "Client Relations Specialist",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505514946/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$51,000.00/yr - $64,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EY",
-      "title": "Client Technology - Technical Customer Success Manager",
-      "location": "Secaucus, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4472546774/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TBG | The Bachrach Group",
-      "title": "Executive Assistant - Private Equity",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501169747/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$100.00/yr - $120.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Skanska",
-      "title": "Assistant Project Manager",
+      "company": "Eaton Insurance Group",
+      "title": "Insurance Sales Representative \u2013 Training Provided",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4488998005/",
+      "url": "https://www.linkedin.com/jobs/view/4505526619/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -1219,190 +687,13 @@
       ]
     },
     {
-      "company": "NAPA Auto Parts",
-      "title": "Commercial Sales Operations Intern - Summer 2027",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4483164873/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Boston Consulting Group (BCG)",
-      "title": "Global Change & Communications Specialist \u2013 Digital Products",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4481390144/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fleet Feet",
-      "title": "Community Outreach Manager",
-      "location": "Peachtree City, GA",
-      "url": "https://www.linkedin.com/jobs/view/4498961608/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tidewater Inc.",
-      "title": "Junior Marketing Coordinator",
-      "location": "Roswell, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505516868/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fleet Feet",
-      "title": "Community Outreach Manager",
+      "company": "Kennesaw State University",
+      "title": "Lead Dining Operations Associate - Stingers",
       "location": "Kennesaw, GA",
-      "url": "https://www.linkedin.com/jobs/view/4498958666/",
+      "url": "https://www.linkedin.com/jobs/view/4506659093/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Baxter International Inc.",
-      "title": "Associate Sales Representative, Acute Care (Atlanta Territory),",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4506654195/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tidewater Inc.",
-      "title": "Entry Level Account Manager",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505512846/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EY",
-      "title": "Client Technology - Technical Customer Success Manager",
-      "location": "Alpharetta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4472552417/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Trojan Technologies",
-      "title": "Regional Account Manager- AMPS - Southeast US - Municipal",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4483111833/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Higginbotham",
-      "title": "Commercial Lines Account Manager - Oil & Gas",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4429592407/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Southern National Roofing",
-      "title": "Entry Level Sales Representative",
-      "location": "Duluth, GA",
-      "url": "https://www.linkedin.com/jobs/view/4506636985/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$40,000.00/yr - $70,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Southern National Roofing",
-      "title": "Entry Level Sales Representative",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4506644787/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$40,000.00/yr - $70,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tidewater Inc.",
-      "title": "Brand Marketing Advocate",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4505536030/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fleet Feet",
-      "title": "Community Outreach Manager",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4498948928/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Viral Nation",
-      "title": "Account Manager, Influencer Marketing",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4446873139/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Mars",
-      "title": "Manager, Sales Operations (Food Services)",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4472853749/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EY",
-      "title": "Client Technology - Technical Customer Success Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4472561038/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
+      "salary": "$18.00/hr - $19.00/hr",
       "feeds": [
         "general"
       ]
@@ -1412,7 +703,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 9,
+    "location": 8,
     "stale": 0
   }
 }
