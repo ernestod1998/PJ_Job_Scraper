@@ -1,46 +1,31 @@
 # 🔥 LinkedIn — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-12-27 23:41 UTC*
+*Last updated: 2026-12-28 00:20 UTC*
 
-**10 new role(s)** since last run · 10 total in last 4h
+**6 new role(s)** since last run · 16 total in last 4h
 
-### [Recruiting Coordinator](https://www.linkedin.com/jobs/view/4497348857/) — Bain & Company
+### [Private Equity Business Development Associate | Technology](https://www.linkedin.com/jobs/view/4506674205/) — Delmar Nord
+- 📍 **Location:** Atlanta, GA
+- 💰 **Salary:** $130,000.00/yr - $160,000.00/yr
+- 🕒 **Posted:** 2026-12-27
+
+### [Sales Representative](https://www.linkedin.com/jobs/view/4505536461/) — Angel Financial Group
+- 📍 **Location:** Atlanta, GA
+- 💰 **Salary:** $90,000.00/yr - $140,000.00/yr
+- 🕒 **Posted:** 2026-12-27
+
+### [Assistant Project Manager - Multifamily Construction](https://www.linkedin.com/jobs/view/4506374348/) — Hays
 - 📍 **Location:** Los Angeles, CA
 - 🕒 **Posted:** 2026-12-27
 
-### [Field Sales Representative II](https://www.linkedin.com/jobs/view/4506664527/) — Arrow Electronics
-- 📍 **Location:** Irvine, CA
+### [Content Specialist (Harlem YMCA)](https://www.linkedin.com/jobs/view/4506664514/) — YMCA of Greater New York
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-27
 
-### [Network Operations Coordinator](https://www.linkedin.com/jobs/view/4505541102/) — Beginning with Children
-- 📍 **Location:** Brooklyn, NY
-- 🕒 **Posted:** 2026-12-27
-
-### [Purchasing Coordinator](https://www.linkedin.com/jobs/view/4505520880/) — Beginning with Children
-- 📍 **Location:** Brooklyn, NY
-- 🕒 **Posted:** 2026-12-27
-
-### [EOC Administrative Coordinator - Finance Office (BEOC)](https://www.linkedin.com/jobs/view/4506659680/) — The City University of New York
-- 📍 **Location:** Brooklyn, NY
-- 🕒 **Posted:** 2026-12-27
-
-### [Student Career Program Specialist](https://www.linkedin.com/jobs/view/4505523897/) — CUNY Hostos Community College
-- 📍 **Location:** Bronx, NY
-- 🕒 **Posted:** 2026-12-27
-
-### [Human Resources Operations Specialist](https://www.linkedin.com/jobs/view/4504738850/) — Soho Square Solutions
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-27
-
-### [Sales Representative](https://www.linkedin.com/jobs/view/4506667417/) — Southern National Roofing
-- 📍 **Location:** Duluth, GA
+### [Sales Representative](https://www.linkedin.com/jobs/view/4506675009/) — Southern National Roofing
+- 📍 **Location:** Alpharetta, GA
 - 💰 **Salary:** $80,000.00/yr - $160,000.00/yr
 - 🕒 **Posted:** 2026-12-27
 
-### [Sales Representative](https://www.linkedin.com/jobs/view/4506655752/) — Southern National Roofing
-- 📍 **Location:** Atlanta, GA
-- 💰 **Salary:** $80,000.00/yr - $160,000.00/yr
-- 🕒 **Posted:** 2026-12-27
-
-### [Application Support Specialist/Business Operations Associate](https://www.linkedin.com/jobs/view/4504746542/) — CyberCoders
+### [North America OEM Account Manager](https://www.linkedin.com/jobs/view/4506655588/) — 美国TSI集团中国公司
 - 📍 **Location:** Chicago, IL
 - 🕒 **Posted:** 2026-12-27

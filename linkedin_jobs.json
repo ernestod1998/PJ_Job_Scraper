@@ -1,8 +1,43 @@
 {
-  "scraped_at": "2026-12-27 23:41 UTC",
-  "total": 10,
-  "new_count": 10,
+  "scraped_at": "2026-12-28 00:20 UTC",
+  "total": 16,
+  "new_count": 6,
   "jobs": [
+    {
+      "company": "Delmar Nord",
+      "title": "Private Equity Business Development Associate | Technology",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4506674205/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "salary": "$130,000.00/yr - $160,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Angel Financial Group",
+      "title": "Sales Representative",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4505536461/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "salary": "$90,000.00/yr - $140,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hays",
+      "title": "Assistant Project Manager - Multifamily Construction",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506374348/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
     {
       "company": "Bain & Company",
       "title": "Recruiting Coordinator",
@@ -37,10 +72,32 @@
       ]
     },
     {
-      "company": "Beginning with Children",
-      "title": "Purchasing Coordinator",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505520880/",
+      "company": "CUNY Hostos Community College",
+      "title": "Student Career Program Specialist",
+      "location": "Bronx, NY",
+      "url": "https://www.linkedin.com/jobs/view/4505523897/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "YMCA of Greater New York",
+      "title": "Content Specialist (Harlem YMCA)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4506664514/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Soho Square Solutions",
+      "title": "Human Resources Operations Specialist",
+      "location": "New York City Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4504738850/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -59,21 +116,10 @@
       ]
     },
     {
-      "company": "CUNY Hostos Community College",
-      "title": "Student Career Program Specialist",
-      "location": "Bronx, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505523897/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Soho Square Solutions",
-      "title": "Human Resources Operations Specialist",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4504738850/",
+      "company": "Beginning with Children",
+      "title": "Purchasing Coordinator",
+      "location": "Brooklyn, NY",
+      "url": "https://www.linkedin.com/jobs/view/4505520880/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -99,7 +145,29 @@
       "url": "https://www.linkedin.com/jobs/view/4506655752/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Southern National Roofing",
+      "title": "Sales Representative",
+      "location": "Alpharetta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4506675009/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
       "salary": "$80,000.00/yr - $160,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "\u7f8e\u56fdTSI\u96c6\u56e2\u4e2d\u56fd\u516c\u53f8",
+      "title": "North America OEM Account Manager",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/4506655588/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
@@ -111,6 +179,7 @@
       "url": "https://www.linkedin.com/jobs/view/4504746542/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
+      "salary": "$75,000.00/yr - $115,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -118,99 +187,56 @@
   ],
   "new_jobs": [
     {
-      "company": "Bain & Company",
-      "title": "Recruiting Coordinator",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497348857/",
+      "company": "Delmar Nord",
+      "title": "Private Equity Business Development Associate | Technology",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4506674205/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
+      "salary": "$130,000.00/yr - $160,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Arrow Electronics",
-      "title": "Field Sales Representative II",
-      "location": "Irvine, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506664527/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Beginning with Children",
-      "title": "Network Operations Coordinator",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505541102/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Beginning with Children",
-      "title": "Purchasing Coordinator",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505520880/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "The City University of New York",
-      "title": "EOC Administrative Coordinator - Finance Office (BEOC)",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4506659680/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CUNY Hostos Community College",
-      "title": "Student Career Program Specialist",
-      "location": "Bronx, NY",
-      "url": "https://www.linkedin.com/jobs/view/4505523897/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Soho Square Solutions",
-      "title": "Human Resources Operations Specialist",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4504738850/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Southern National Roofing",
-      "title": "Sales Representative",
-      "location": "Duluth, GA",
-      "url": "https://www.linkedin.com/jobs/view/4506667417/",
-      "date_posted": "2026-12-27",
-      "ats": "LinkedIn",
-      "salary": "$80,000.00/yr - $160,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Southern National Roofing",
+      "company": "Angel Financial Group",
       "title": "Sales Representative",
       "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4506655752/",
+      "url": "https://www.linkedin.com/jobs/view/4505536461/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "salary": "$90,000.00/yr - $140,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hays",
+      "title": "Assistant Project Manager - Multifamily Construction",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506374348/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "YMCA of Greater New York",
+      "title": "Content Specialist (Harlem YMCA)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4506664514/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Southern National Roofing",
+      "title": "Sales Representative",
+      "location": "Alpharetta, GA",
+      "url": "https://www.linkedin.com/jobs/view/4506675009/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "salary": "$80,000.00/yr - $160,000.00/yr",
@@ -219,10 +245,10 @@
       ]
     },
     {
-      "company": "CyberCoders",
-      "title": "Application Support Specialist/Business Operations Associate",
+      "company": "\u7f8e\u56fdTSI\u96c6\u56e2\u4e2d\u56fd\u516c\u53f8",
+      "title": "North America OEM Account Manager",
       "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4504746542/",
+      "url": "https://www.linkedin.com/jobs/view/4506655588/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -234,7 +260,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 4,
+    "location": 5,
     "stale": 0
   }
 }
