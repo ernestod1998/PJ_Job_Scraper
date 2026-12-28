@@ -1,34 +1,29 @@
 # 🟦 Indeed — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2026-12-28 00:11 UTC*
+*Last updated: 2026-12-28 08:46 UTC*
 
-**6 new role(s)** since last run · 9 total in last 24h
+**5 new role(s)** since last run · 13 total in last 24h
 
-### [Janitorial Operations / Account Manager – Government Contracts – South Los Angeles (Partner Track)](https://www.indeed.com/viewjob?jk=a7880b1aaf3b0160) — Yae Team LLC
-- 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $55k–$67k/yr
+### [Transportation Program Coordinator](https://www.indeed.com/viewjob?jk=4722d3aea84c24e0) — Center for Independent Living
+- 📍 **Location:** Berkeley, CA, USA
+- 💰 **Salary:** $36.11/hr
 - 🕒 **Posted:** 2026-12-27
 
-### [Inside Sales Representative](https://www.indeed.com/viewjob?jk=541162f63fe9606e) — Teledyne FLIR
-- 📍 **Location:** Hawthorne, CA, USA
-- 💰 **Salary:** $63k–$84k/yr
-- 🕒 **Posted:** 2026-12-27
+### [Field Trainer and Sales Representative](https://www.indeed.com/viewjob?jk=2466e05d1a1bdd46) — Cleft of the Rock, Inc.
+- 📍 **Location:** Norcross, GA, USA
+- 💰 **Salary:** $85k–$105k/yr
+- 🕒 **Posted:** 2026-12-28
 
-### [Marketing Coordinator or Manager](https://www.indeed.com/viewjob?jk=e0cb08733b4c8bf4) — Blackhawk Plastic Surgery
-- 📍 **Location:** Danville, CA, USA
-- 💰 **Salary:** $58k–$80k/yr
-- 🕒 **Posted:** 2026-12-27
+### [Outside Sales Representative and Trainer](https://www.indeed.com/viewjob?jk=33e87f6254a8fe40) — Cleft of the Rock, Inc.
+- 📍 **Location:** Alpharetta, GA, USA
+- 💰 **Salary:** $85k–$105k/yr
+- 🕒 **Posted:** 2026-12-28
 
-### [Business Development Representative](https://www.indeed.com/viewjob?jk=85b21150e3713681) — CLERA
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $70k–$80k/yr
-- 🕒 **Posted:** 2026-12-27
+### [Key Account Manager (Remote)](https://www.indeed.com/viewjob?jk=648865c3c446ef99) — Kayem Foods, Inc.
+- 📍 **Location:** Chicago, IL, USA
+- 💰 **Salary:** $110k–$120k/yr
+- 🕒 **Posted:** 2026-12-28
 
-### [Child Care Program Specialist](https://www.indeed.com/viewjob?jk=2f6cf5d3c1810e75) — ZAMMILY HOUSE LLC
-- 📍 **Location:** Brooklyn, NY, USA
-- 💰 **Salary:** $16.50–$19.50/hr
-- 🕒 **Posted:** 2026-12-27
-
-### [Community & Social Media Marketing Coordinator Hybrid | Chicago & Suburbs](https://www.indeed.com/viewjob?jk=827a722690b17c5c) — First Dental
-- 📍 **Location:** Naperville, IL, USA
-- 💰 **Salary:** $44k–$59k/yr
-- 🕒 **Posted:** 2026-12-27
+### [Commercial Property Manager & Executive Assistant to Ownership](https://www.indeed.com/viewjob?jk=113d66d83c79a0a9) — Meshkat Properties
+- 📍 **Location:** Downers Grove, IL, USA
+- 💰 **Salary:** $25–$30/hr
+- 🕒 **Posted:** 2026-12-28
