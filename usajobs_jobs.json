@@ -1,20 +1,8 @@
 {
-  "scraped_at": "2026-12-30 21:36 UTC",
-  "total": 2,
+  "scraped_at": "2026-12-31 21:29 UTC",
+  "total": 1,
   "new_count": 0,
   "jobs": [
-    {
-      "company": "Veterans Health Administration",
-      "title": "Health Science Specialist- Research Project Coordinator",
-      "location": "Los Angeles, California",
-      "url": "https://www.usajobs.gov/job/897812100",
-      "date_posted": "2026-12-23",
-      "salary": "Starting at $71,957 Per year (GS 9)",
-      "ats": "USAJOBS",
-      "feeds": [
-        "general"
-      ]
-    },
     {
       "company": "Veterans Health Administration",
       "title": "Social Worker (Program Coordinator)-HPACT",
@@ -33,7 +21,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 13,
+    "location": 11,
     "stale": 0
   }
 }
