@@ -1,64 +1,60 @@
 # 🎬 Entertainment — Studios / Agencies / Labels (direct ATS + LinkedIn allowlist)
-*Last updated: 2026-12-30 10:50 UTC*
+*Last updated: 2026-12-31 10:53 UTC*
 
-**15 new role(s)** since last run · 26 total in last 24h
+**14 new role(s)** since last run · 28 total in last 24h
 
-### [Project Coordinator, Finance Transformation](https://spe.wd1.myworkdayjobs.com/SonyPicturesEntertainment/job/Culver-City-California/Project-Coordinator--Finance-Transformation_JR115483) — Sony Pictures Entertainment
-- 📍 **Location:** Culver City, California
-- 🕒 **Posted:** Posted 13 Days Ago
+### [Executive Assistant (contract/temp role)](https://wmg.wd1.myworkdayjobs.com/WMGUS/job/USA---Los-Angeles---777-S-Santa-Fe-Ave/Executive-Assistant_R-028925) — Warner Music Group
+- 📍 **Location:** USA - Los Angeles - 777 S. Santa Fe Ave
+- 🕒 **Posted:** Posted 29 Days Ago
 
-### [Production Coordinator - Kids TV, Animation - NY](https://spe.wd1.myworkdayjobs.com/SonyPicturesEntertainment/job/New-York-New-York/Production-Coordinator_JR114875) — Sony Pictures Entertainment
-- 📍 **Location:** New York, New York
+### [Coordinator, Digital Marketing](https://wmg.wd1.myworkdayjobs.com/WMGUS/job/USA---Los-Angeles---777-S-Santa-Fe-Ave/Coordinator--Digital-Marketing_R-028931) — Warner Music Group
+- 📍 **Location:** USA - Los Angeles - 777 S. Santa Fe Ave
+- 🕒 **Posted:** Posted 21 Days Ago
+
+### [Executive Assistant, A&R](https://wmg.wd1.myworkdayjobs.com/WMGUS/job/USA---Los-Angeles---777-S-Santa-Fe-Ave/Executive-Assistant--A-R_R-028798) — Warner Music Group
+- 📍 **Location:** USA - Los Angeles - 777 S. Santa Fe Ave
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Account Manager -Brand Consulting](https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Account-Manager---Sports--Brand-Consulting_JR9432) — Creative Artists Agency
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** Posted 30+ Days Ago
+### [Executive Assistant](https://umusic.wd5.myworkdayjobs.com/UMGUS/job/Los-Angeles-California/Executive-Assistant_UMG-28509) — Universal Music Group
+- 📍 **Location:** Los Angeles, California
+- 🕒 **Posted:** Posted 15 Days Ago
 
-### [Account Manager - Sports - Brand Consulting](https://caa.wd1.myworkdayjobs.com/Careers/job/New-York-NY/Account-Manager---Sports---Brand-Consulting_JR9435) — Creative Artists Agency
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Seasonal Sales Coordinator](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Salt-Lake-City-UT-USA/Seasonal-Sales-Coordinator_JR-88798) — Live Nation Entertainment
-- 📍 **Location:** Beverly Hills, CA
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Lead Production Coordinator- PT- Gramercy](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Lead-Production-Coordinator--PT--Gramercy_JR-94674-3) — Live Nation Entertainment
-- 📍 **Location:** New York, NY, USA
-- 🕒 **Posted:** Posted 28 Days Ago
-
-### [Insomniac - Paid Spring Public Relations Intern](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Paid-Spring-Public-Relations-Intern_JR-93565-1) — Live Nation Entertainment
+### [Insomniac - Social Media Coordinator, Tiktok](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Social-Media-Coordinator_JR-84019-2) — Live Nation Entertainment
 - 📍 **Location:** Calabasas, CA, USA
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Production Assistant- The Belasco](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Los-Angeles-CA-USA/Production-Assistant--The-Belasco_JR-91563) — Live Nation Entertainment
-- 📍 **Location:** Los Angeles, CA, USA
+### [LN Concerts, Executive Assistant](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/LN-Concerts--Executive-Assistant_JR-94212-2) — Live Nation Entertainment
+- 📍 **Location:** Beverly Hills, CA, USA
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Content Operations Coordinator](https://www.linkedin.com/jobs/view/4500045843/) — NBCUniversal
-- 📍 **Location:** New York, NY
+### [Jr. Day-to-Day Manager / Executive Assistant](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Jr-Day-to-Day-Manager---Executive-Assistant_JR-89956) — Live Nation Entertainment
+- 📍 **Location:** Beverly Hills, CA, USA
+- 🕒 **Posted:** Posted 21 Days Ago
+
+### [Insomniac - Executive Assistant](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Calabasas-CA-USA/Insomniac---Executive-Assistant_JR-88780-1) — Live Nation Entertainment
+- 📍 **Location:** Calabasas, CA, USA
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Insomniac - Seasonal Production Coordinator (Procurement) 2026](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/San-Bernardino-CA-USA/Insomniac---Seasonal-Procurement-Coordinator-2025_JR-76514-1) — Live Nation Entertainment
+- 📍 **Location:** Beverly Hills, CA
+- 🕒 **Posted:** Posted 22 Days Ago
+
+### [LN Concerts | Production Assistant](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/San-Francisco-CA-USA/LN-Concerts---Production-Assistant_JR-73919) — Live Nation Entertainment
+- 📍 **Location:** San Francisco, CA, USA
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Production Assistant](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Atlanta-GA-USA/Production-Assistant_JR-90189) — Live Nation Entertainment
+- 📍 **Location:** Atlanta, GA, USA
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Executive Assistant](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Executive-Assistant_JR-94436-2) — Live Nation Entertainment
+- 📍 **Location:** New York, NY, USA
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Executive Assistant to President](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Executive-Assistant_JR-95139) — Live Nation Entertainment
+- 📍 **Location:** Beverly Hills, CA, USA
+- 🕒 **Posted:** Posted 13 Days Ago
+
+### [Assistant, Publicity, Talent Relations & Corporate Communications](https://www.linkedin.com/jobs/view/4498252599/) — Fox Entertainment
+- 📍 **Location:** Los Angeles, CA
 - 🕒 **Posted:** 2026-12-30
-
-### [Insomniac - Social Media Coordinator, Tiktok](https://www.linkedin.com/jobs/view/4311183491/) — Live Nation Entertainment
-- 📍 **Location:** Calabasas, CA
-- 🕒 **Posted:** 2026-12-29
-
-### [LA Galaxy, Digital Marketing Specialist](https://www.linkedin.com/jobs/view/4499812087/) — AEG
-- 📍 **Location:** Carson, CA
-- 🕒 **Posted:** 2026-12-29
-
-### [Sales Coordinator](https://www.linkedin.com/jobs/view/4483756605/) — iHeartMedia
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-29
-
-### [Digital Account Coordinator](https://www.linkedin.com/jobs/view/4183501918/) — iHeartMedia
-- 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-29
-
-### [HR Operations Specialist - Graduate (HR Operations-AMS) - 2027 Start](https://www.linkedin.com/jobs/view/4506269079/) — TikTok
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-29
-
-### [Executive Assistant, National Programming & Artist Relations](https://www.linkedin.com/jobs/view/4439365361/) — iHeartMedia
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-29
