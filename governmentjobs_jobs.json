@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-31 21:58 UTC",
-  "total": 3,
-  "new_count": 0,
+  "scraped_at": "2027-01-01 22:21 UTC",
+  "total": 4,
+  "new_count": 1,
   "jobs": [
     {
       "company": "County of San Mateo",
@@ -38,9 +38,34 @@
       "feeds": [
         "general"
       ]
+    },
+    {
+      "company": "City of South San Francisco",
+      "title": "Recreation & Community Services Program Coordinator - Aquatics (Part-Time/Regular)",
+      "location": "South San Francisco, CA",
+      "url": "https://www.governmentjobs.com/jobs/154864-1/recreation-community-services-program-coordinator-aquatics-part-time-regular",
+      "date_posted": "",
+      "salary": "$42,816.00 - $52,041.00 Annually",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "City of South San Francisco",
+      "title": "Recreation & Community Services Program Coordinator - Aquatics (Part-Time/Regular)",
+      "location": "South San Francisco, CA",
+      "url": "https://www.governmentjobs.com/jobs/154864-1/recreation-community-services-program-coordinator-aquatics-part-time-regular",
+      "date_posted": "",
+      "salary": "$42,816.00 - $52,041.00 Annually",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
