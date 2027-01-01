@@ -1,24 +1,25 @@
 {
-  "scraped_at": "2027-01-01 02:38 UTC",
-  "total": 33,
-  "new_count": 33,
+  "scraped_at": "2027-01-01 03:18 UTC",
+  "total": 18,
+  "new_count": 2,
   "jobs": [
-    {
-      "company": "South Orange County Community College District",
-      "title": "Project Specialist (SC - Surgical Tech./ LVN) Saddleback College - Mission Viejo, CA",
-      "location": "Mission Viejo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506773027/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
     {
       "company": "HEALTH ATLAST WEST LA INC",
       "title": "Sales & Marketing Coordinator Healthcare",
       "location": "Los Angeles, CA",
       "url": "https://www.linkedin.com/jobs/view/4505771290/",
+      "date_posted": "2026-12-31",
+      "ats": "LinkedIn",
+      "salary": "$18.00/hr - $25.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "South Orange County Community College District",
+      "title": "Project Specialist (SC - Surgical Tech./ LVN) Saddleback College - Mission Viejo, CA",
+      "location": "Mission Viejo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506773027/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -76,7 +77,6 @@
       "url": "https://www.linkedin.com/jobs/view/4506759676/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
-      "salary": "$110,000.00/yr - $140,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -86,29 +86,6 @@
       "title": "Account Manager - Platform Sales",
       "location": "New York, NY",
       "url": "https://www.linkedin.com/jobs/view/4457375622/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Perplexity",
-      "title": "Enterprise Account Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4506764276/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "salary": "$200,000.00/yr - $370,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Perplexity",
-      "title": "Commercial Account Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4506763311/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -127,61 +104,6 @@
       ]
     },
     {
-      "company": "LussoATL",
-      "title": "Custom Cabinet Sales Representative",
-      "location": "Norcross, GA",
-      "url": "https://www.linkedin.com/jobs/view/4507853057/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Chowbus",
-      "title": "Key Account Customer Success Associate_Chineses Vertical",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4507858041/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Ceded Reinsurance Account Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505762877/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Long Beach, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506745894/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Irvine, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506759513/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Divergent",
       "title": "Program Management Operations Specialist",
       "location": "Los Angeles, CA",
@@ -193,10 +115,10 @@
       ]
     },
     {
-      "company": "SoFi",
-      "title": "Recruiting Coordinator (Contract)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4507840590/",
+      "company": "Planned Parenthood Mar Monte",
+      "title": "Development Operations Associate",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506762331/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -204,21 +126,10 @@
       ]
     },
     {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506755665/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Goodwin Recruiting",
-      "title": "Account Manager JN -122026-184595",
-      "location": "Walnut Creek, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499799369/",
+      "company": "Crate & Barrel",
+      "title": "Operations Associate",
+      "location": "Vacaville, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507313646/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -237,35 +148,13 @@
       ]
     },
     {
-      "company": "Atlantic Group",
-      "title": "Executive Assistant (Financial Services)",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4507834746/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "salary": "$100,000.00/yr - $150,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "24 Seven Talent",
       "title": "Media Planner, Social (temp)",
       "location": "New York City Metropolitan Area",
       "url": "https://www.linkedin.com/jobs/view/4506762343/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Retensa Employee Retention",
-      "title": "SaaS Customer Success Lead (Remote)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4506747862/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
+      "salary": "$34.00/yr - $37.00/yr",
       "feeds": [
         "general"
       ]
@@ -293,17 +182,6 @@
       ]
     },
     {
-      "company": "National Corporate Housing",
-      "title": "Business Development Representative",
-      "location": "Marietta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4507837742/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Clients Blackbox, Inc.",
       "title": "Performance Marketing Specialist",
       "location": "Atlanta, GA",
@@ -321,51 +199,6 @@
       "url": "https://www.linkedin.com/jobs/view/4502797442/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Panduit",
-      "title": "Global Account Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4500877310/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Endeavor Health",
-      "title": "Supply Chain Operations Specialist",
-      "location": "Evanston, IL",
-      "url": "https://www.linkedin.com/jobs/view/4507545170/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Endeavor Health",
-      "title": "Supply Chain Operations Specialist",
-      "location": "Glenview, IL",
-      "url": "https://www.linkedin.com/jobs/view/4507531843/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Application Support Specialist/Business Operations Associate",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505764492/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "salary": "$75,000.00/yr - $115,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -373,10 +206,10 @@
   ],
   "new_jobs": [
     {
-      "company": "South Orange County Community College District",
-      "title": "Project Specialist (SC - Surgical Tech./ LVN) Saddleback College - Mission Viejo, CA",
-      "location": "Mission Viejo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506773027/",
+      "company": "Planned Parenthood Mar Monte",
+      "title": "Development Operations Associate",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506762331/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -384,357 +217,12 @@
       ]
     },
     {
-      "company": "HEALTH ATLAST WEST LA INC",
-      "title": "Sales & Marketing Coordinator Healthcare",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505771290/",
+      "company": "Crate & Barrel",
+      "title": "Operations Associate",
+      "location": "Vacaville, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507313646/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "HR Advisors, Inc.",
-      "title": "Executive Assistant",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506756870/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CommerceWest Bank",
-      "title": "Account Manager",
-      "location": "Irvine, CA",
-      "url": "https://www.linkedin.com/jobs/view/4507857025/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AppleOne Employment Services",
-      "title": "Logistics Coordinator",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4507850549/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "XL Construction",
-      "title": "Assistant Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506873536/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Greptile",
-      "title": "Sales Development Representative",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506759676/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "salary": "$110,000.00/yr - $140,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AMC Global Media",
-      "title": "Account Manager - Platform Sales",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4457375622/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Perplexity",
-      "title": "Enterprise Account Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4506764276/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "salary": "$200,000.00/yr - $370,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Perplexity",
-      "title": "Commercial Account Manager",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4506763311/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Service Corporation International",
-      "title": "Sales Professional - Inside Sales",
-      "location": "College Park, GA",
-      "url": "https://www.linkedin.com/jobs/view/4506295630/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "LussoATL",
-      "title": "Custom Cabinet Sales Representative",
-      "location": "Norcross, GA",
-      "url": "https://www.linkedin.com/jobs/view/4507853057/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Chowbus",
-      "title": "Key Account Customer Success Associate_Chineses Vertical",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4507858041/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Ceded Reinsurance Account Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505762877/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Long Beach, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506745894/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Irvine, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506759513/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Divergent",
-      "title": "Program Management Operations Specialist",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503532672/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SoFi",
-      "title": "Recruiting Coordinator (Contract)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4507840590/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calion Wealth Group",
-      "title": "Junior Sales Representative - Work from Home",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506755665/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Goodwin Recruiting",
-      "title": "Account Manager JN -122026-184595",
-      "location": "Walnut Creek, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499799369/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hospital for Special Surgery",
-      "title": "Program Coordinator, Patient Education",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4498219314/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Atlantic Group",
-      "title": "Executive Assistant (Financial Services)",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4507834746/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "salary": "$100,000.00/yr - $150,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "24 Seven Talent",
-      "title": "Media Planner, Social (temp)",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4506762343/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Retensa Employee Retention",
-      "title": "SaaS Customer Success Lead (Remote)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4506747862/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Wert Group",
-      "title": "Sales Representative",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4506748805/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Gwinnett County Government",
-      "title": "Public Relations Manager",
-      "location": "Lawrenceville, GA",
-      "url": "https://www.linkedin.com/jobs/view/4507851162/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "National Corporate Housing",
-      "title": "Business Development Representative",
-      "location": "Marietta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4507837742/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Clients Blackbox, Inc.",
-      "title": "Performance Marketing Specialist",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4507841699/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ann & Robert H. Lurie Children's Hospital of Chicago",
-      "title": "Program Coordinator-Office of Clinical & Community Trials",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4502797442/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Panduit",
-      "title": "Global Account Manager",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4500877310/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Endeavor Health",
-      "title": "Supply Chain Operations Specialist",
-      "location": "Evanston, IL",
-      "url": "https://www.linkedin.com/jobs/view/4507545170/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Endeavor Health",
-      "title": "Supply Chain Operations Specialist",
-      "location": "Glenview, IL",
-      "url": "https://www.linkedin.com/jobs/view/4507531843/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Application Support Specialist/Business Operations Associate",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4505764492/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "salary": "$75,000.00/yr - $115,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -744,7 +232,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 16,
+    "location": 12,
     "stale": 0
   }
 }
