@@ -1,48 +1,69 @@
 # 🟦 Indeed — Marketing / Account Mgmt / Coordinator Roles (LA · SF Bay Area · NYC · Atlanta · Chicago)
-*Last updated: 2027-01-02 02:53 UTC*
+*Last updated: 2027-01-02 19:38 UTC*
 
-**9 new role(s)** since last run · 25 total in last 24h
+**13 new role(s)** since last run · 24 total in last 24h
 
-### [Operations Coordinator](https://www.indeed.com/viewjob?jk=6557da73b293b9bd) — Essex Property Trust
+### [Social Media Specialist](https://www.indeed.com/viewjob?jk=d40f9bebecca421a) — Jacques Marie Mage
 - 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $24.26–$29.96/hr
+- 💰 **Salary:** $70k–$75k/yr
+- 🕒 **Posted:** 2027-01-02
+
+### [Spa Receptionist & Social Media Manager](https://www.indeed.com/viewjob?jk=cc4b6006d6c03ca3) — ResetSpot Inc
+- 📍 **Location:** Burbank, CA, USA
+- 💰 **Salary:** $19–$21/hr
+- 🕒 **Posted:** 2027-01-02
+
+### [Transaction Manager/Transaction Coordinator | Real Estate](https://www.indeed.com/viewjob?jk=49a7e7bcfd0d5104) — EVERGREEN CAPITAL
+- 📍 **Location:** Fountain Valley, CA, USA
+- 💰 **Salary:** $85k–$125k/yr
 - 🕒 **Posted:** 2027-01-01
 
-### [Inside Sales Representative, Leasing](https://www.indeed.com/viewjob?jk=98c303685d10c3a2) — Essex Property Trust
-- 📍 **Location:** Irvine, CA, USA
-- 💰 **Salary:** $23/hr
-- 🕒 **Posted:** 2027-01-01
+### [Business Operations Manager – Wholesale Distribution & E-Commerce](https://www.indeed.com/viewjob?jk=ab9ad42e5575317c) — Celebrate Festival Inc - Restaurant Equipment Company
+- 📍 **Location:** Fremont, CA, USA
+- 💰 **Salary:** $74k–$89k/yr
+- 🕒 **Posted:** 2027-01-02
 
-### [Operations Coordinator](https://www.indeed.com/viewjob?jk=b93c62895c85816a) — Essex Property Trust
-- 📍 **Location:** Laguna Niguel, CA, USA
-- 💰 **Salary:** $24.26–$29.96/hr
-- 🕒 **Posted:** 2027-01-01
+### [Cleaning Supervisor/Account Coordinator](https://www.indeed.com/viewjob?jk=c5dde017e6ab31ac) — imperial cleaning
+- 📍 **Location:** Queens, NY, USA
+- 💰 **Salary:** $43k–$54k/yr
+- 🕒 **Posted:** 2027-01-02
 
-### [Transaction Coordinator & Assistant Manager](https://www.indeed.com/viewjob?jk=9b9cf31eb77407f1) — Coldwell Banker
-- 📍 **Location:** Los Altos, CA, USA
-- 💰 **Salary:** $30–$48/hr
-- 🕒 **Posted:** 2027-01-01
+### [Strategic Account Manager](https://www.indeed.com/viewjob?jk=90ef4a6f459b169e) — GlobalData PLC
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $130k/yr
+- 🕒 **Posted:** 2027-01-02
 
-### [Operations Coordinator](https://www.indeed.com/viewjob?jk=1ab8edbab567a0b0) — Essex Property Trust
-- 📍 **Location:** Foster City, CA, USA
-- 💰 **Salary:** $27.73–$32.19/hr
-- 🕒 **Posted:** 2027-01-01
+### [Business Development Representative](https://www.indeed.com/viewjob?jk=f48bf335e66ecfc2) — GlobalData PLC
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $65k/yr
+- 🕒 **Posted:** 2027-01-02
 
-### [Entry Level Project Coordinator](https://www.indeed.com/viewjob?jk=bb6ad7dbe637536f) — PAE Consulting Engineers Inc.
-- 📍 **Location:** Manhattan, NY, USA
-- 💰 **Salary:** $60k–$71k/yr
-- 🕒 **Posted:** 2027-01-01
+### [Medical Aesthetic Sales Representative – Independent Contractor (1099)](https://www.indeed.com/viewjob?jk=6dc8d70287d16b30) — Face Med Store
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $60k/yr
+- 🕒 **Posted:** 2027-01-02
 
-### [Verizon Business to Business Sales Representative](https://www.indeed.com/viewjob?jk=7fca3f5e28f10bfb) — Empire Sales Group
+### [Executive Operations Assistant to CEO @ The Trump Building](https://www.indeed.com/viewjob?jk=3e637111d7722c2c) — SAME DAY DEALER LLC
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $5195–$7280/mo
+- 🕒 **Posted:** 2027-01-02
+
+### [Door-to-Door Roofing Sales Representative – Metro Atlanta](https://www.indeed.com/viewjob?jk=bb1db0ee9cfd1993) — PBJ Consultant LLC
 - 📍 **Location:** Atlanta, GA, USA
-- 🕒 **Posted:** 2027-01-01
+- 💰 **Salary:** $90k–$130k/yr
+- 🕒 **Posted:** 2027-01-02
 
-### [Consumer Research Assistant](https://www.indeed.com/viewjob?jk=e469398aed46a92e) — Newell Brands
-- 📍 **Location:** Sandy Springs, GA, USA
-- 💰 **Salary:** $29.02–$35.13/hr
-- 🕒 **Posted:** 2027-01-01
-
-### [Sales Representative](https://www.indeed.com/viewjob?jk=3452f358d8460efa) — Elev8 Energy
+### [Operations Coordinator](https://www.indeed.com/viewjob?jk=fcf3e990dce037b5) — SASMAR
 - 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $32k–$107k/yr
-- 🕒 **Posted:** 2027-01-01
+- 💰 **Salary:** $27.13–$32.68/hr
+- 🕒 **Posted:** 2027-01-02
+
+### [Part-Time Event Operations & Services Manager](https://www.indeed.com/viewjob?jk=44dfefee9c997585) — Gallo Business Media
+- 📍 **Location:** Skokie, IL, USA
+- 💰 **Salary:** $25–$30/hr
+- 🕒 **Posted:** 2027-01-02
+
+### [Operations Coordinator](https://www.indeed.com/viewjob?jk=ea628ea4e2c02f99) — Safe Places Coaching & Development LLC
+- 📍 **Location:** Chicago, IL, USA
+- 💰 **Salary:** $50k–$57k/yr
+- 🕒 **Posted:** 2027-01-02
